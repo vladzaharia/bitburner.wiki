@@ -47,6 +47,8 @@ run /helpers/backdor.js [host0] ... [hostn]
 
 Connect to a host chain using `route` and backdoor the last server.
 
+**`alpha`** Does not currently backdoor, only prints out route.
+
 #### Parameters
 
 | Name | Type | Description |
@@ -60,4 +62,4 @@ Connect to a host chain using `route` and backdoor the last server.
 
 #### Defined in
 
-[helpers/backdoor.ts:43](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/backdoor.ts#L43)
+[helpers/backdoor.ts:44](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/backdoor.ts#L44)
