@@ -15,6 +15,8 @@
 
 Backdoor a host using the Terminal.
 
+**`alpha`** Does not currently backdoor, only prints out route.
+
 **`example`** Backdoor single passed in host.
 ```shell
 run /helpers/backdoor.js [host0]
@@ -37,7 +39,7 @@ run /helpers/backdor.js [host0] ... [hostn]
 
 #### Defined in
 
-[helpers/backdoor.ts:20](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/backdoor.ts#L20)
+[helpers/backdoor.ts:21](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/backdoor.ts#L21)
 
 ## Importable
 
@@ -62,4 +64,4 @@ Connect to a host chain using `route` and backdoor the last server.
 
 #### Defined in
 
-[helpers/backdoor.ts:44](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/backdoor.ts#L44)
+[helpers/backdoor.ts:45](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/backdoor.ts#L45)
