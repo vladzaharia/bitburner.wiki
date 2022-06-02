@@ -32,4 +32,4 @@ run /sync.js http://1.2.3.4:8123
 
 #### Defined in
 
-[sync.ts:19](https://github.com/vladzaharia/bitburner/blob/main/src/sync.ts#L19)
+[sync.ts:21](https://github.com/vladzaharia/bitburner/blob/main/src/sync.ts#L21)

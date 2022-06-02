@@ -36,4 +36,4 @@ run /node/ps-control-purchaser.js
 
 #### Defined in
 
-[node/ps-control-purchaser.ts:28](https://github.com/vladzaharia/bitburner/blob/main/src/node/ps-control-purchaser.ts#L28)
+[node/ps-control-purchaser.ts:27](https://github.com/vladzaharia/bitburner/blob/main/src/node/ps-control-purchaser.ts#L27)
