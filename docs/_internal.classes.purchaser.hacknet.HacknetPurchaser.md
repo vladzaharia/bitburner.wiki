@@ -241,7 +241,7 @@ Whether this transaction is possible.
 
 #### Defined in
 
-[_internal/classes/purchaser/base.ts:55](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/purchaser/base.ts#L55)
+[_internal/classes/purchaser/base.ts:56](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/purchaser/base.ts#L56)
 
 ___
 
@@ -263,7 +263,7 @@ Available money according to `this._budget`.
 
 #### Defined in
 
-[_internal/classes/purchaser/base.ts:37](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/purchaser/base.ts#L37)
+[_internal/classes/purchaser/base.ts:38](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/purchaser/base.ts#L38)
 
 ___
 
@@ -321,7 +321,7 @@ Whether the transaction was successful.
 
 #### Defined in
 
-[_internal/classes/purchaser/base.ts:77](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/purchaser/base.ts#L77)
+[_internal/classes/purchaser/base.ts:78](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/purchaser/base.ts#L78)
 
 ___
 

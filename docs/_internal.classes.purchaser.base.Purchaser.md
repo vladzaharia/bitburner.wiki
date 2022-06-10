@@ -62,7 +62,7 @@ Abstract class representing an entity capable of purchasing using parameters `pa
 
 #### Defined in
 
-[_internal/classes/purchaser/base.ts:27](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/purchaser/base.ts#L27)
+[_internal/classes/purchaser/base.ts:28](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/purchaser/base.ts#L28)
 
 ## Properties
 
@@ -72,12 +72,13 @@ Abstract class representing an entity capable of purchasing using parameters `pa
 
 Budget available to this purchaser.
 
-If > 1, interpreted as exact budget.
-If < 1, interpreted as percentage of available money, use 0 for none.
+- If > 1, interpreted as exact budget.
+- If < 1, interpreted as percentage of available money.
+- Use 0 to disable purchasing.
 
 #### Defined in
 
-[_internal/classes/purchaser/base.ts:20](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/purchaser/base.ts#L20)
+[_internal/classes/purchaser/base.ts:21](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/purchaser/base.ts#L21)
 
 ___
 
@@ -115,7 +116,7 @@ Whether the transaction was successful.
 
 #### Defined in
 
-[_internal/classes/purchaser/base.ts:96](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/purchaser/base.ts#L96)
+[_internal/classes/purchaser/base.ts:97](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/purchaser/base.ts#L97)
 
 ___
 
@@ -143,7 +144,7 @@ Whether this transaction is possible.
 
 #### Defined in
 
-[_internal/classes/purchaser/base.ts:55](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/purchaser/base.ts#L55)
+[_internal/classes/purchaser/base.ts:56](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/purchaser/base.ts#L56)
 
 ___
 
@@ -165,7 +166,7 @@ Available money according to `this._budget`.
 
 #### Defined in
 
-[_internal/classes/purchaser/base.ts:37](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/purchaser/base.ts#L37)
+[_internal/classes/purchaser/base.ts:38](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/purchaser/base.ts#L38)
 
 ___
 
@@ -195,7 +196,7 @@ Cost of the transaction.
 
 #### Defined in
 
-[_internal/classes/purchaser/base.ts:67](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/purchaser/base.ts#L67)
+[_internal/classes/purchaser/base.ts:68](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/purchaser/base.ts#L68)
 
 ___
 
@@ -223,4 +224,4 @@ Whether the transaction was successful.
 
 #### Defined in
 
-[_internal/classes/purchaser/base.ts:77](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/purchaser/base.ts#L77)
+[_internal/classes/purchaser/base.ts:78](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/purchaser/base.ts#L78)
