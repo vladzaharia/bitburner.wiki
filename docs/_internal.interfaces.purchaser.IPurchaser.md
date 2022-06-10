@@ -8,9 +8,9 @@ Represents a class capable of purchasing, with a percentage of available money a
 
 ## Type parameters
 
-| Name |
-| :------ |
-| `T` |
+| Name | Description |
+| :------ | :------ |
+| `T` | The transaction parameters for implementing classes. |
 
 ## Implemented by
 

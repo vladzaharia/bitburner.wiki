@@ -4,11 +4,13 @@
 
 Abstract class representing an entity capable of purchasing using parameters `params`.
 
+**`abstract`**
+
 ## Type parameters
 
-| Name |
-| :------ |
-| `T` |
+| Name | Description |
+| :------ | :------ |
+| `T` | The transaction parameters for implementing classes. |
 
 ## Hierarchy
 
