@@ -4,6 +4,7 @@
 
 ### Functions
 
+- [canHack](../wiki/helpers.discover#canhack)
 - [getControlServers](../wiki/helpers.discover#getcontrolservers)
 - [getCrackableHosts](../wiki/helpers.discover#getcrackablehosts)
 - [getHackableHosts](../wiki/helpers.discover#gethackablehosts)
@@ -21,6 +22,8 @@
 ▸ **main**(`ns`): `Promise`<`string`[]\>
 
 Get all available and crackable hosts via Terminal, to a default depth of 5.
+
+**`export`**
 
 **`example`** Discover hosts to depth of 5.
 ```shell
@@ -44,7 +47,7 @@ run /helpers/discover.js [depth]
 
 #### Defined in
 
-[helpers/discover.ts:22](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/discover.ts#L22)
+[helpers/discover.ts:28](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/discover.ts#L28)
 
 ## Importable
 
@@ -54,7 +57,7 @@ run /helpers/discover.js [depth]
 
 Get list of all personal Control servers.
 
-**`async`**
+**`export`**
 
 **`deprecated`** Control servers have been superceded by scripts running on "home"
 
@@ -72,7 +75,7 @@ All Control servers available from "home".
 
 #### Defined in
 
-[helpers/discover.ts:86](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/discover.ts#L86)
+[helpers/discover.ts:92](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/discover.ts#L92)
 
 ___
 
@@ -82,9 +85,9 @@ ___
 
 Get list of crackable hosts from "home".
 
-**`async`**
+**`export`**
 
-**`see`** "crackable" - Can crack using current hacking level and port openers.
+**`see`** "crackable" - Can crack using current port openers.
 
 #### Parameters
 
@@ -102,7 +105,7 @@ All crackable hosts available from "home".
 
 #### Defined in
 
-[helpers/discover.ts:123](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/discover.ts#L123)
+[helpers/discover.ts:129](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/discover.ts#L129)
 
 ___
 
@@ -112,9 +115,9 @@ ___
 
 Get list of hackable hosts from "home".
 
-**`async`**
+**`export`**
 
-**`see`** "hackable" - Is rooted and has max money > 0.
+**`see`** "hackable" - Is rooted, lower level than hacking level, and has max money > 0.
 
 #### Parameters
 
@@ -132,7 +135,7 @@ All hackable hosts available from "home".
 
 #### Defined in
 
-[helpers/discover.ts:201](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/discover.ts#L201)
+[helpers/discover.ts:187](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/discover.ts#L187)
 
 ___
 
@@ -142,7 +145,7 @@ ___
 
 Get available hosts to a specified `depth`.
 
-**`async`**
+**`export`**
 
 #### Parameters
 
@@ -159,7 +162,7 @@ All hosts available from "home" to `depth`.
 
 #### Defined in
 
-[helpers/discover.ts:43](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/discover.ts#L43)
+[helpers/discover.ts:49](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/discover.ts#L49)
 
 ___
 
@@ -169,7 +172,7 @@ ___
 
 Get a list of all personal servers.
 
-**`async`**
+**`export`**
 
 #### Parameters
 
@@ -185,7 +188,7 @@ All personal servers available from "home".
 
 #### Defined in
 
-[helpers/discover.ts:64](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/discover.ts#L64)
+[helpers/discover.ts:70](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/discover.ts#L70)
 
 ___
 
@@ -195,7 +198,7 @@ ___
 
 Get list of rooted hosts from "home".
 
-**`async`**
+**`export`**
 
 **`see`** "rooted" - Was successfully cracked via `/helpers/crack.js`.
 
@@ -215,7 +218,7 @@ All rooted hosts available from "home".
 
 #### Defined in
 
-[helpers/discover.ts:163](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/discover.ts#L163)
+[helpers/discover.ts:158](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/discover.ts#L158)
 
 ___
 
@@ -225,7 +228,7 @@ ___
 
 Get route from "home" to `hostname`.
 
-**`async`**
+**`export`**
 
 #### Parameters
 
@@ -242,7 +245,7 @@ Either the path to the host from home, or false if no path is found.
 
 #### Defined in
 
-[helpers/discover.ts:238](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/discover.ts#L238)
+[helpers/discover.ts:214](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/discover.ts#L214)
 
 ___
 
@@ -252,7 +255,7 @@ ___
 
 Get list of all personal Worker servers.
 
-**`async`**
+**`export`**
 
 #### Parameters
 
@@ -268,4 +271,31 @@ All Worker servers available from "home".
 
 #### Defined in
 
-[helpers/discover.ts:103](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/discover.ts#L103)
+[helpers/discover.ts:109](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/discover.ts#L109)
+
+## Other
+
+### canHack
+
+▸ **canHack**(`ns`, `hostname`): `boolean`
+
+Check if `hostname` can be hacked by current hacking level.
+
+**`export`**
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `ns` | `NS` | The Netscript object. |
+| `hostname` | `string` | The hostname to check. |
+
+#### Returns
+
+`boolean`
+
+Whether `hostname` can be cracked.
+
+#### Defined in
+
+[helpers/discover.ts:325](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/discover.ts#L325)

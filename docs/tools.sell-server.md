@@ -14,6 +14,8 @@
 
 Sell servers from the Terminal.
 
+**`export`**
+
 **`example`** Sell a single server with given hostname.
 ```shell
 run /tools/sell-server.js [host]
@@ -36,4 +38,4 @@ run /tools/sell-server.js [host0] ... [hostn]
 
 #### Defined in
 
-[tools/sell-server.ts:19](https://github.com/vladzaharia/bitburner/blob/main/src/tools/sell-server.ts#L19)
+[tools/sell-server.ts:20](https://github.com/vladzaharia/bitburner/blob/main/src/tools/sell-server.ts#L20)

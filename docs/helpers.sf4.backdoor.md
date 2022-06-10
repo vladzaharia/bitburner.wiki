@@ -1,11 +1,11 @@
-# Module: helpers/backdoor
+# Module: helpers/sf4/backdoor
 
 ## Table of contents
 
 ### Functions
 
-- [backdoor](../wiki/helpers.backdoor#backdoor)
-- [main](../wiki/helpers.backdoor#main)
+- [backdoor](../wiki/helpers.sf4.backdoor#backdoor)
+- [main](../wiki/helpers.sf4.backdoor#main)
 
 ## Executable
 
@@ -39,7 +39,7 @@ run /helpers/backdor.js [host0] ... [hostn]
 
 #### Defined in
 
-[helpers/backdoor.ts:21](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/backdoor.ts#L21)
+[helpers/sf4/backdoor.ts:23](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/sf4/backdoor.ts#L23)
 
 ## Importable
 
@@ -50,6 +50,10 @@ run /helpers/backdor.js [host0] ... [hostn]
 Connect to a host chain using `route` and backdoor the last server.
 
 **`alpha`** Does not currently backdoor, only prints out route.
+
+**`export`**
+
+**`async`**
 
 #### Parameters
 
@@ -64,4 +68,4 @@ Connect to a host chain using `route` and backdoor the last server.
 
 #### Defined in
 
-[helpers/backdoor.ts:45](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/backdoor.ts#L45)
+[helpers/sf4/backdoor.ts:45](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/sf4/backdoor.ts#L45)

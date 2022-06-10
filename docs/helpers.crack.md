@@ -16,6 +16,8 @@
 
 Crack host(s) from Terminal.
 
+**`export`**
+
 **`example`** Crack single passed in host.
 ```shell
 run /helpers/crack.js [host0]
@@ -38,7 +40,7 @@ run /helpers/crack.js [host0] ... [hostn]
 
 #### Defined in
 
-[helpers/crack.ts:27](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/crack.ts#L27)
+[helpers/crack.ts:22](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/crack.ts#L22)
 
 ## Importable
 
@@ -47,6 +49,8 @@ run /helpers/crack.js [host0] ... [hostn]
 ▸ **crack**(`ns`, `hostname`): `void`
 
 Crack given host using available port openers and nuke.
+
+**`export`**
 
 #### Parameters
 
@@ -61,7 +65,7 @@ Crack given host using available port openers and nuke.
 
 #### Defined in
 
-[helpers/crack.ts:50](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/crack.ts#L50)
+[helpers/crack.ts:41](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/crack.ts#L41)
 
 ___
 
@@ -70,6 +74,8 @@ ___
 ▸ **getPortOpeners**(`ns`): `string`[]
 
 Get available port openers.
+
+**`export`**
 
 #### Parameters
 
@@ -85,4 +91,4 @@ Port openers available.
 
 #### Defined in
 
-[helpers/crack.ts:71](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/crack.ts#L71)
+[helpers/crack.ts:63](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/crack.ts#L63)

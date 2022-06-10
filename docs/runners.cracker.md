@@ -1,10 +1,10 @@
-# Module: node/ps-control-watcher
+# Module: runners/cracker
 
 ## Table of contents
 
 ### Functions
 
-- [main](../wiki/node.ps-control-watcher#main)
+- [main](../wiki/runners.cracker#main)
 
 ## Executable
 
@@ -12,11 +12,13 @@
 
 ▸ **main**(`ns`): `Promise`<`void`\>
 
-Automatically report on hackable and personal servers.
+Automatically crack all available hosts.
+
+**`export`**
 
 **`example`**
 ```shell
-run /node/ps-control-watcher.js
+run /node/ps-control-cracker.js
 ```
 
 #### Parameters
@@ -31,4 +33,4 @@ run /node/ps-control-watcher.js
 
 #### Defined in
 
-[node/ps-control-watcher.ts:15](https://github.com/vladzaharia/bitburner/blob/main/src/node/ps-control-watcher.ts#L15)
+[runners/cracker.ts:23](https://github.com/vladzaharia/bitburner/blob/main/src/runners/cracker.ts#L23)

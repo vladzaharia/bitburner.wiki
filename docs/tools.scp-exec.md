@@ -14,6 +14,8 @@
 
 Copy and execute a given file on a given host.
 
+**`export`**
+
 **`example`** Copy and execute /helpers/hack-weaken-grow.js on all personal and rooted servers.
 ```shell
 run /tools/scp-exec.js
@@ -46,4 +48,4 @@ run /tools/scp-exec.js [host] [path-to-script] [threads] [arg0] ... [argn]
 
 #### Defined in
 
-[tools/scp-exec.ts:38](https://github.com/vladzaharia/bitburner/blob/main/src/tools/scp-exec.ts#L38)
+[tools/scp-exec.ts:40](https://github.com/vladzaharia/bitburner/blob/main/src/tools/scp-exec.ts#L40)

@@ -14,6 +14,8 @@
 
 Purchase new servers from the Terminal.
 
+**`export`**
+
 **`example`** Purchase a single server with given RAM.
 ```shell
 run /tools/purchase-server.js [ram] [host0]
@@ -36,4 +38,4 @@ run /tools/purchase-server.js [ram] [host0] ... [hostn]
 
 #### Defined in
 
-[tools/purchase-server.ts:19](https://github.com/vladzaharia/bitburner/blob/main/src/tools/purchase-server.ts#L19)
+[tools/purchase-server.ts:20](https://github.com/vladzaharia/bitburner/blob/main/src/tools/purchase-server.ts#L20)

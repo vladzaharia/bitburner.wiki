@@ -1,10 +1,10 @@
-# Module: tools/legacy/ps-control-scheduler-eg
+# Module: runners/scheduler
 
 ## Table of contents
 
 ### Functions
 
-- [main](../wiki/tools.legacy.ps-control-scheduler-eg#main)
+- [main](../wiki/runners.scheduler#main)
 
 ## Executable
 
@@ -24,8 +24,12 @@ Pools:
  - Rooted server pools, with `HOSTS_PER_POOL`
  - ["home"]
 
+**`export`**
+
 **`example`**
+```shell
 run /node/ps-control-scheduler.js
+```
 
 #### Parameters
 
@@ -39,4 +43,4 @@ run /node/ps-control-scheduler.js
 
 #### Defined in
 
-[tools/legacy/ps-control-scheduler-eg.ts:42](https://github.com/vladzaharia/bitburner/blob/main/src/tools/legacy/ps-control-scheduler-eg.ts#L42)
+[runners/scheduler.ts:59](https://github.com/vladzaharia/bitburner/blob/main/src/runners/scheduler.ts#L59)

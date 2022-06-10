@@ -15,6 +15,8 @@
 
 Grow host(s) from Terminal.
 
+**`export`**
+
 **`example`** Grow single passed in host.
 ```shell
 run /helpers/grow.js [host0]
@@ -37,7 +39,7 @@ run /helpers/grow.js [host0] ... [hostn]
 
 #### Defined in
 
-[helpers/grow.ts:19](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/grow.ts#L19)
+[helpers/grow.ts:20](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/grow.ts#L20)
 
 ## Importable
 
@@ -46,6 +48,8 @@ run /helpers/grow.js [host0] ... [hostn]
 ▸ **grow**(`ns`, `hostname`): `Promise`<`number`\>
 
 Grow host on `hostname`.
+
+**`export`**
 
 **`async`**
 
@@ -64,4 +68,4 @@ Grow host on `hostname`.
 
 #### Defined in
 
-[helpers/grow.ts:42](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/grow.ts#L42)
+[helpers/grow.ts:44](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/grow.ts#L44)

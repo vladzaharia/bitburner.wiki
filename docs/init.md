@@ -12,7 +12,9 @@
 
 ▸ **main**(`ns`): `Promise`<`void`\>
 
-Execute all node/* scripts on "home"
+Execute set of automated scripts, based on `RUNNERS`.
+
+**`export`**
 
 #### Parameters
 
@@ -26,4 +28,4 @@ Execute all node/* scripts on "home"
 
 #### Defined in
 
-[init.ts:9](https://github.com/vladzaharia/bitburner/blob/main/src/init.ts#L9)
+[init.ts:22](https://github.com/vladzaharia/bitburner/blob/main/src/init.ts#L22)

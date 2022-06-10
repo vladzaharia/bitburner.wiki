@@ -15,6 +15,8 @@
 
 Weaken host(s) from Terminal.
 
+**`export`**
+
 **`example`** Weaken single passed in host.
 ```shell
 run /helpers/weaken.js [host0]
@@ -37,7 +39,7 @@ run /helpers/weaken.js [host0] ... [hostn]
 
 #### Defined in
 
-[helpers/weaken.ts:19](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/weaken.ts#L19)
+[helpers/weaken.ts:20](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/weaken.ts#L20)
 
 ## Importable
 
@@ -46,6 +48,8 @@ run /helpers/weaken.js [host0] ... [hostn]
 ▸ **weaken**(`ns`, `hostname`): `Promise`<`number`\>
 
 Weaken host at `hostname`.
+
+**`export`**
 
 **`async`**
 
@@ -64,4 +68,4 @@ The amount by which the server's security level was decreased.
 
 #### Defined in
 
-[helpers/weaken.ts:42](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/weaken.ts#L42)
+[helpers/weaken.ts:44](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/weaken.ts#L44)

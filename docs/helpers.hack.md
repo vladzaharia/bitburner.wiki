@@ -15,6 +15,8 @@
 
 Hack host(s) from Terminal.
 
+**`export`**
+
 **`example`** Hack single passed in host.
 ```shell
 run /helpers/hack.js [host0]
@@ -37,7 +39,7 @@ run /helpers/hack.js [host0] ... [hostn]
 
 #### Defined in
 
-[helpers/hack.ts:20](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/hack.ts#L20)
+[helpers/hack.ts:21](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/hack.ts#L21)
 
 ## Importable
 
@@ -46,6 +48,8 @@ run /helpers/hack.js [host0] ... [hostn]
 ▸ **hack**(`ns`, `hostname`): `Promise`<`number`\>
 
 Hack host at `hostname`.
+
+**`export`**
 
 **`async`**
 
@@ -64,4 +68,4 @@ The amount of money that was hacked.
 
 #### Defined in
 
-[helpers/hack.ts:43](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/hack.ts#L43)
+[helpers/hack.ts:45](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/hack.ts#L45)

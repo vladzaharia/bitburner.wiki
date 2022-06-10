@@ -15,6 +15,8 @@
 
 Copy `filename`, along with helper files, to `hostname`.
 
+**`export`**
+
 **`example`** Copy `filename` to `host`.
 ```shell
 run /helpers/scp.js [host] [filename]
@@ -37,7 +39,7 @@ run /helpers/hack.js [host] [file0] ... [filen]
 
 #### Defined in
 
-[helpers/scp.ts:19](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/scp.ts#L19)
+[helpers/scp.ts:20](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/scp.ts#L20)
 
 ## Importable
 
@@ -46,6 +48,8 @@ run /helpers/hack.js [host] [file0] ... [filen]
 ▸ **scp**(`ns`, `hostname`, `filenames`): `Promise`<`boolean`\>
 
 Copy `filenames`, along with helper scripts in `/helpers` to `hostname`.
+
+**`export`**
 
 **`async`**
 
@@ -65,4 +69,4 @@ Whether the files were copied over successfully.
 
 #### Defined in
 
-[helpers/scp.ts:37](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/scp.ts#L37)
+[helpers/scp.ts:39](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/scp.ts#L39)

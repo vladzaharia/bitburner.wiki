@@ -1,10 +1,10 @@
-# Module: node/ps-control-purchaser
+# Module: runners/purchaser
 
 ## Table of contents
 
 ### Functions
 
-- [main](../wiki/node.ps-control-purchaser#main)
+- [main](../wiki/runners.purchaser#main)
 
 ## Executable
 
@@ -18,6 +18,8 @@ Each cycle will:
  - Check for RAM upgrade based on available money.
  - If RAM needs upgrading, sell all purchased servers.
  - Fill available servers up to capacity in pools.
+
+**`export`**
 
 **`example`**
 ```shell
@@ -36,4 +38,4 @@ run /node/ps-control-purchaser.js
 
 #### Defined in
 
-[node/ps-control-purchaser.ts:27](https://github.com/vladzaharia/bitburner/blob/main/src/node/ps-control-purchaser.ts#L27)
+[runners/purchaser.ts:35](https://github.com/vladzaharia/bitburner/blob/main/src/runners/purchaser.ts#L35)
