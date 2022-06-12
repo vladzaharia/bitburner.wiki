@@ -1,10 +1,10 @@
-# Module: runners/purchaser
+# Module: runners/worker
 
 ## Table of contents
 
 ### Functions
 
-- [main](../wiki/runners.purchaser#main)
+- [main](../wiki/runners.worker#main)
 
 ## Executable
 
@@ -38,4 +38,4 @@ run /node/ps-control-purchaser.js
 
 #### Defined in
 
-[runners/purchaser.ts:35](https://github.com/vladzaharia/bitburner/blob/main/src/runners/purchaser.ts#L35)
+[runners/worker.ts:24](https://github.com/vladzaharia/bitburner/blob/main/src/runners/worker.ts#L24)

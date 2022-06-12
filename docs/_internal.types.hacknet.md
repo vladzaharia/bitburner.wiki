@@ -10,7 +10,7 @@
 
 ### HacknetUpgrade
 
-Ƭ **HacknetUpgrade**: ``"node"`` \| ``"level"`` \| ``"ram"`` \| ``"core"``
+Ƭ **HacknetUpgrade**: ``"node"`` \| ``"level"`` \| ``"ram"`` \| ``"cores"``
 
 All types of Hacknet upgrades possible.
 

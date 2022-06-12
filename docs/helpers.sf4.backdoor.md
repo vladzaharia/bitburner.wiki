@@ -68,4 +68,4 @@ Connect to a host chain using `route` and backdoor the last server.
 
 #### Defined in
 
-[helpers/sf4/backdoor.ts:45](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/sf4/backdoor.ts#L45)
+[helpers/sf4/backdoor.ts:49](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/sf4/backdoor.ts#L49)

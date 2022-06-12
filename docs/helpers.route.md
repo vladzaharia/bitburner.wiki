@@ -64,4 +64,4 @@ Print the route to a host.
 
 #### Defined in
 
-[helpers/route.ts:45](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/route.ts#L45)
+[helpers/route.ts:49](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/route.ts#L49)

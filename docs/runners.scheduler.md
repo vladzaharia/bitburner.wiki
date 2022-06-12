@@ -43,4 +43,4 @@ run /node/ps-control-scheduler.js
 
 #### Defined in
 
-[runners/scheduler.ts:59](https://github.com/vladzaharia/bitburner/blob/main/src/runners/scheduler.ts#L59)
+[runners/scheduler.ts:55](https://github.com/vladzaharia/bitburner/blob/main/src/runners/scheduler.ts#L55)

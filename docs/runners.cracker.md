@@ -33,4 +33,4 @@ run /node/ps-control-cracker.js
 
 #### Defined in
 
-[runners/cracker.ts:23](https://github.com/vladzaharia/bitburner/blob/main/src/runners/cracker.ts#L23)
+[runners/cracker.ts:19](https://github.com/vladzaharia/bitburner/blob/main/src/runners/cracker.ts#L19)

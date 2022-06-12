@@ -33,4 +33,4 @@ run /node/ps-control-backdoor.js
 
 #### Defined in
 
-[runners/sf4/backdoor-cracker.ts:24](https://github.com/vladzaharia/bitburner/blob/main/src/runners/sf4/backdoor-cracker.ts#L24)
+[runners/sf4/backdoor-cracker.ts:20](https://github.com/vladzaharia/bitburner/blob/main/src/runners/sf4/backdoor-cracker.ts#L20)
