@@ -41,7 +41,7 @@ Discovers and documents
 
 #### Defined in
 
-[_internal/classes/scanner.ts:20](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/scanner.ts#L20)
+[_internal/classes/scanner.ts:27](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/scanner.ts#L27)
 
 ## Properties
 
@@ -49,13 +49,15 @@ Discovers and documents
 
 • `Private` **\_hostMap**: `Object` = `{}`
 
+Mapping to `IHost` object containing information on the hosts.
+
 #### Index signature
 
 ▪ [key: `string`]: [`IHost`](../wiki/_internal.interfaces.host.IHost)
 
 #### Defined in
 
-[_internal/classes/scanner.ts:18](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/scanner.ts#L18)
+[_internal/classes/scanner.ts:22](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/scanner.ts#L22)
 
 ___
 
@@ -63,9 +65,11 @@ ___
 
 • `Private` **\_hostnames**: `string`[] = `[]`
 
+All known hostnames.
+
 #### Defined in
 
-[_internal/classes/scanner.ts:17](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/scanner.ts#L17)
+[_internal/classes/scanner.ts:19](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/scanner.ts#L19)
 
 ___
 
@@ -85,7 +89,7 @@ ___
 
 • `Private` **\_workers**: `string`[] = `[]`
 
-List of workers
+List of purchased workers.
 
 #### Defined in
 
@@ -114,7 +118,7 @@ Whether the hostname is a worker or other host.
 
 #### Defined in
 
-[_internal/classes/scanner.ts:174](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/scanner.ts#L174)
+[_internal/classes/scanner.ts:181](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/scanner.ts#L181)
 
 ___
 
@@ -139,7 +143,7 @@ Host object for `hostname`, after it is updated.
 
 #### Defined in
 
-[_internal/classes/scanner.ts:120](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/scanner.ts#L120)
+[_internal/classes/scanner.ts:127](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/scanner.ts#L127)
 
 ___
 
@@ -157,7 +161,7 @@ All discovered hostnames.
 
 #### Defined in
 
-[_internal/classes/scanner.ts:90](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/scanner.ts#L90)
+[_internal/classes/scanner.ts:97](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/scanner.ts#L97)
 
 ___
 
@@ -175,7 +179,7 @@ Current list of workers.
 
 #### Defined in
 
-[_internal/classes/scanner.ts:157](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/scanner.ts#L157)
+[_internal/classes/scanner.ts:164](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/scanner.ts#L164)
 
 ___
 
@@ -199,7 +203,7 @@ The host object for `hostname`.
 
 #### Defined in
 
-[_internal/classes/scanner.ts:36](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/scanner.ts#L36)
+[_internal/classes/scanner.ts:43](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/scanner.ts#L43)
 
 ___
 
@@ -223,7 +227,7 @@ All hostnames, according to the `scanType`.
 
 #### Defined in
 
-[_internal/classes/scanner.ts:81](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/scanner.ts#L81)
+[_internal/classes/scanner.ts:88](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/scanner.ts#L88)
 
 ___
 
@@ -247,4 +251,4 @@ All host objects, according to the `scanType`.
 
 #### Defined in
 
-[_internal/classes/scanner.ts:49](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/scanner.ts#L49)
+[_internal/classes/scanner.ts:56](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/scanner.ts#L56)

@@ -25,7 +25,8 @@ Abstract class representing an entity capable of purchasing and selling.
 
 ## Implements
 
-- [`IStore`](../wiki/_internal.interfaces.store.IStore)<`P`, `S`\>
+- [`IPurchaseable`](../wiki/_internal.interfaces.store.IPurchaseable)<`P`\>
+- [`ISellable`](../wiki/_internal.interfaces.store.ISellable)<`S`\>
 
 ## Table of contents
 
@@ -230,7 +231,7 @@ Whether this transaction is possible.
 
 #### Implementation of
 
-[IStore](../wiki/_internal.interfaces.store.IStore).[canPurchase](../wiki/_internal.interfaces.store.IStore#canpurchase)
+[IPurchaseable](../wiki/_internal.interfaces.store.IPurchaseable).[canPurchase](../wiki/_internal.interfaces.store.IPurchaseable#canpurchase)
 
 #### Defined in
 
@@ -252,7 +253,7 @@ Available money according to `this._budget`.
 
 #### Implementation of
 
-[IStore](../wiki/_internal.interfaces.store.IStore).[getAvailableMoney](../wiki/_internal.interfaces.store.IStore#getavailablemoney)
+[IPurchaseable](../wiki/_internal.interfaces.store.IPurchaseable).[getAvailableMoney](../wiki/_internal.interfaces.store.IPurchaseable#getavailablemoney)
 
 #### Defined in
 
@@ -282,7 +283,7 @@ Cost of the transaction.
 
 #### Implementation of
 
-[IStore](../wiki/_internal.interfaces.store.IStore).[getPurchaseCost](../wiki/_internal.interfaces.store.IStore#getpurchasecost)
+[IPurchaseable](../wiki/_internal.interfaces.store.IPurchaseable).[getPurchaseCost](../wiki/_internal.interfaces.store.IPurchaseable#getpurchasecost)
 
 #### Defined in
 
@@ -314,7 +315,7 @@ Whether the transaction was successful.
 
 #### Implementation of
 
-[IStore](../wiki/_internal.interfaces.store.IStore).[purchase](../wiki/_internal.interfaces.store.IStore#purchase)
+[IPurchaseable](../wiki/_internal.interfaces.store.IPurchaseable).[purchase](../wiki/_internal.interfaces.store.IPurchaseable#purchase)
 
 #### Defined in
 
@@ -344,7 +345,7 @@ Whether the transaction was successful.
 
 #### Implementation of
 
-[IStore](../wiki/_internal.interfaces.store.IStore).[sell](../wiki/_internal.interfaces.store.IStore#sell)
+[ISellable](../wiki/_internal.interfaces.store.ISellable).[sell](../wiki/_internal.interfaces.store.ISellable#sell)
 
 #### Defined in
 

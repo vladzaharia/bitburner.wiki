@@ -60,7 +60,7 @@ Creates a new Hacknet instance which allows for purchasing and upgrading nodes.
 
 #### Defined in
 
-[_internal/classes/store/worker.ts:45](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/worker.ts#L45)
+[_internal/classes/store/worker.ts:46](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/worker.ts#L46)
 
 ## Properties
 
@@ -130,7 +130,7 @@ Whether the parameters are valid.
 
 #### Defined in
 
-[_internal/classes/store/worker.ts:205](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/worker.ts#L205)
+[_internal/classes/store/worker.ts:206](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/worker.ts#L206)
 
 ___
 
@@ -148,7 +148,7 @@ The best available RAM purchase, based on available money.
 
 #### Defined in
 
-[_internal/classes/store/worker.ts:180](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/worker.ts#L180)
+[_internal/classes/store/worker.ts:181](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/worker.ts#L181)
 
 ___
 
@@ -162,7 +162,7 @@ ___
 
 #### Defined in
 
-[_internal/classes/store/worker.ts:234](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/worker.ts#L234)
+[_internal/classes/store/worker.ts:235](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/worker.ts#L235)
 
 ___
 
@@ -194,7 +194,7 @@ Whether the transaction was successful.
 
 #### Defined in
 
-[_internal/classes/store/worker.ts:97](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/worker.ts#L97)
+[_internal/classes/store/worker.ts:98](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/worker.ts#L98)
 
 ___
 
@@ -226,7 +226,7 @@ Whether the transaction was successful.
 
 #### Defined in
 
-[_internal/classes/store/worker.ts:126](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/worker.ts#L126)
+[_internal/classes/store/worker.ts:127](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/worker.ts#L127)
 
 ___
 
@@ -244,7 +244,7 @@ The RAM of the first worker if available, `this._currentRAM` otherwise.
 
 #### Defined in
 
-[_internal/classes/store/worker.ts:252](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/worker.ts#L252)
+[_internal/classes/store/worker.ts:253](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/worker.ts#L253)
 
 ___
 
@@ -262,7 +262,7 @@ The number of workers purchased.
 
 #### Defined in
 
-[_internal/classes/store/worker.ts:243](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/worker.ts#L243)
+[_internal/classes/store/worker.ts:244](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/worker.ts#L244)
 
 ___
 
@@ -330,7 +330,7 @@ Current RAM value based on available money.
 
 #### Defined in
 
-[_internal/classes/store/worker.ts:74](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/worker.ts#L74)
+[_internal/classes/store/worker.ts:75](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/worker.ts#L75)
 
 ___
 
@@ -360,7 +360,7 @@ Cost of the transaction.
 
 #### Defined in
 
-[_internal/classes/store/worker.ts:64](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/worker.ts#L64)
+[_internal/classes/store/worker.ts:65](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/worker.ts#L65)
 
 ___
 
@@ -378,7 +378,7 @@ All purchased workers.
 
 #### Defined in
 
-[_internal/classes/store/worker.ts:84](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/worker.ts#L84)
+[_internal/classes/store/worker.ts:85](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/worker.ts#L85)
 
 ___
 
@@ -460,4 +460,4 @@ Whether servers were sold.
 
 #### Defined in
 
-[_internal/classes/store/worker.ts:147](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/worker.ts#L147)
+[_internal/classes/store/worker.ts:148](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/worker.ts#L148)

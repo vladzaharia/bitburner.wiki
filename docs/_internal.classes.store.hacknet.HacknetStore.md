@@ -60,7 +60,7 @@ Creates a new Hacknet instance which allows for purchasing and upgrading nodes.
 
 #### Defined in
 
-[_internal/classes/store/hacknet.ts:41](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/hacknet.ts#L41)
+[_internal/classes/store/hacknet.ts:42](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/hacknet.ts#L42)
 
 ## Properties
 
@@ -145,7 +145,7 @@ Whether the parameters are valid.
 
 #### Defined in
 
-[_internal/classes/store/hacknet.ts:255](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/hacknet.ts#L255)
+[_internal/classes/store/hacknet.ts:256](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/hacknet.ts#L256)
 
 ___
 
@@ -177,7 +177,7 @@ Upgrade `upgrade` stat on `index` node by `levels` amount.
 
 #### Defined in
 
-[_internal/classes/store/hacknet.ts:110](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/hacknet.ts#L110)
+[_internal/classes/store/hacknet.ts:111](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/hacknet.ts#L111)
 
 ___
 
@@ -193,7 +193,7 @@ Purchase a new node.
 
 #### Defined in
 
-[_internal/classes/store/hacknet.ts:196](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/hacknet.ts#L196)
+[_internal/classes/store/hacknet.ts:197](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/hacknet.ts#L197)
 
 ___
 
@@ -243,7 +243,7 @@ The statistics of the base node.
 
 #### Defined in
 
-[_internal/classes/store/hacknet.ts:282](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/hacknet.ts#L282)
+[_internal/classes/store/hacknet.ts:283](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/hacknet.ts#L283)
 
 ___
 
@@ -261,7 +261,7 @@ The number of nodes purchased.
 
 #### Defined in
 
-[_internal/classes/store/hacknet.ts:273](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/hacknet.ts#L273)
+[_internal/classes/store/hacknet.ts:274](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/hacknet.ts#L274)
 
 ___
 
@@ -285,7 +285,7 @@ Upgrade node `index` to base node stats.
 
 #### Defined in
 
-[_internal/classes/store/hacknet.ts:213](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/hacknet.ts#L213)
+[_internal/classes/store/hacknet.ts:214](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/hacknet.ts#L214)
 
 ___
 
@@ -366,7 +366,7 @@ The price of the upgrade.
 
 #### Defined in
 
-[_internal/classes/store/hacknet.ts:68](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/hacknet.ts#L68)
+[_internal/classes/store/hacknet.ts:69](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/hacknet.ts#L69)
 
 ___
 
@@ -426,7 +426,7 @@ Whether the upgrades were successful.
 
 #### Defined in
 
-[_internal/classes/store/hacknet.ts:153](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/hacknet.ts#L153)
+[_internal/classes/store/hacknet.ts:154](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/hacknet.ts#L154)
 
 ___
 
@@ -474,4 +474,4 @@ Upgrade all nodes to base node stats, if needed.
 
 #### Defined in
 
-[_internal/classes/store/hacknet.ts:178](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/hacknet.ts#L178)
+[_internal/classes/store/hacknet.ts:179](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/hacknet.ts#L179)

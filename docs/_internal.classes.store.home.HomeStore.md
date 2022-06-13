@@ -54,7 +54,7 @@ Creates a new Home store which allows for upgrading RAM and purchasing darkweb u
 
 #### Defined in
 
-[_internal/classes/store/home.ts:30](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/home.ts#L30)
+[_internal/classes/store/home.ts:31](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/home.ts#L31)
 
 ## Properties
 
@@ -132,7 +132,7 @@ Whether the purchase was successful.
 
 #### Defined in
 
-[_internal/classes/store/home.ts:147](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/home.ts#L147)
+[_internal/classes/store/home.ts:148](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/home.ts#L148)
 
 ___
 
@@ -194,7 +194,7 @@ Whether the user can purchase this upgrade.
 
 #### Defined in
 
-[_internal/classes/store/home.ts:42](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/home.ts#L42)
+[_internal/classes/store/home.ts:43](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/home.ts#L43)
 
 ___
 
@@ -236,7 +236,7 @@ The cheapest upgrade, either "ram", "tor", or a program name. `null` if none is 
 
 #### Defined in
 
-[_internal/classes/store/home.ts:111](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/home.ts#L111)
+[_internal/classes/store/home.ts:112](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/home.ts#L112)
 
 ___
 
@@ -266,7 +266,7 @@ The cost of this upgrade.
 
 #### Defined in
 
-[_internal/classes/store/home.ts:80](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/home.ts#L80)
+[_internal/classes/store/home.ts:81](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/home.ts#L81)
 
 ___
 

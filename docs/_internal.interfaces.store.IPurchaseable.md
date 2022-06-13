@@ -1,17 +1,18 @@
-# Interface: IStore<P, S\>
+# Interface: IPurchaseable<P\>
 
-[_internal/interfaces/store](../wiki/_internal.interfaces.store).IStore
+[_internal/interfaces/store](../wiki/_internal.interfaces.store).IPurchaseable
 
 Represents a class capable of purchasing and selling, with a percentage of available money allocated to it.
 
 **`interface`**
+
+**`template`** The sell parameters for implementing classes.
 
 ## Type parameters
 
 | Name | Description |
 | :------ | :------ |
 | `P` | The purchase parameters for implementing classes. |
-| `S` | The sell parameters for implementing classes. |
 
 ## Implemented by
 
@@ -21,11 +22,10 @@ Represents a class capable of purchasing and selling, with a percentage of avail
 
 ### Methods
 
-- [canPurchase](../wiki/_internal.interfaces.store.IStore#canpurchase)
-- [getAvailableMoney](../wiki/_internal.interfaces.store.IStore#getavailablemoney)
-- [getPurchaseCost](../wiki/_internal.interfaces.store.IStore#getpurchasecost)
-- [purchase](../wiki/_internal.interfaces.store.IStore#purchase)
-- [sell](../wiki/_internal.interfaces.store.IStore#sell)
+- [canPurchase](../wiki/_internal.interfaces.store.IPurchaseable#canpurchase)
+- [getAvailableMoney](../wiki/_internal.interfaces.store.IPurchaseable#getavailablemoney)
+- [getPurchaseCost](../wiki/_internal.interfaces.store.IPurchaseable#getpurchasecost)
+- [purchase](../wiki/_internal.interfaces.store.IPurchaseable#purchase)
 
 ## Methods
 
@@ -116,27 +116,3 @@ Whether the transaction was successful.
 #### Defined in
 
 [_internal/interfaces/store.d.ts:37](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/store.d.ts#L37)
-
-___
-
-### sell
-
-▸ **sell**(`params`): `Promise`<`boolean`\>
-
-Sell an item with parameters `params`, if possible.
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `params` | `S` | Parameters for this transaction. |
-
-#### Returns
-
-`Promise`<`boolean`\>
-
-Whether the transaction was successful.
-
-#### Defined in
-
-[_internal/interfaces/store.d.ts:45](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/store.d.ts#L45)

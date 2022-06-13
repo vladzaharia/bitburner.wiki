@@ -4,6 +4,9 @@
 
 ### Modules
 
+- [\_internal/classes/focus/base](../wiki/_internal.classes.focus.base)
+- [\_internal/classes/focus/manager](../wiki/_internal.classes.focus.manager)
+- [\_internal/classes/focus/programs](../wiki/_internal.classes.focus.programs)
 - [\_internal/classes/scanner](../wiki/_internal.classes.scanner)
 - [\_internal/classes/store/base](../wiki/_internal.classes.store.base)
 - [\_internal/classes/store/hacknet](../wiki/_internal.classes.store.hacknet)
@@ -19,7 +22,9 @@
 - [\_internal/interfaces/city](../wiki/_internal.interfaces.city)
 - [\_internal/interfaces/company](../wiki/_internal.interfaces.company)
 - [\_internal/interfaces/faction](../wiki/_internal.interfaces.faction)
+- [\_internal/interfaces/focus](../wiki/_internal.interfaces.focus)
 - [\_internal/interfaces/host](../wiki/_internal.interfaces.host)
+- [\_internal/interfaces/program](../wiki/_internal.interfaces.program)
 - [\_internal/interfaces/requirements](../wiki/_internal.interfaces.requirements)
 - [\_internal/interfaces/store](../wiki/_internal.interfaces.store)
 - [\_internal/types/augmentations](../wiki/_internal.types.augmentations)
@@ -46,6 +51,7 @@
 - [runners/hacknet](../wiki/runners.hacknet)
 - [runners/scheduler](../wiki/runners.scheduler)
 - [runners/sf4/backdoor-cracker](../wiki/runners.sf4.backdoor-cracker)
+- [runners/sf4/focus](../wiki/runners.sf4.focus)
 - [runners/sf4/home](../wiki/runners.sf4.home)
 - [runners/watcher](../wiki/runners.watcher)
 - [runners/worker](../wiki/runners.worker)

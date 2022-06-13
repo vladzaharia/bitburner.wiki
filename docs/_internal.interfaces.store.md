@@ -4,4 +4,5 @@
 
 ### Interfaces
 
-- [IStore](../wiki/_internal.interfaces.store.IStore)
+- [IPurchaseable](../wiki/_internal.interfaces.store.IPurchaseable)
+- [ISellable](../wiki/_internal.interfaces.store.ISellable)

@@ -78,4 +78,4 @@ Whether the script was successfully run.
 
 #### Defined in
 
-[helpers/exec.ts:56](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/exec.ts#L56)
+[helpers/exec.ts:58](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/exec.ts#L58)
