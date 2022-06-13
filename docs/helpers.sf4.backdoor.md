@@ -39,7 +39,7 @@ run /helpers/backdor.js [host0] ... [hostn]
 
 #### Defined in
 
-[helpers/sf4/backdoor.ts:23](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/sf4/backdoor.ts#L23)
+[helpers/sf4/backdoor.ts:22](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/sf4/backdoor.ts#L22)
 
 ## Importable
 
@@ -68,4 +68,4 @@ Connect to a host chain using `route` and backdoor the last server.
 
 #### Defined in
 
-[helpers/sf4/backdoor.ts:49](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/sf4/backdoor.ts#L49)
+[helpers/sf4/backdoor.ts:48](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/sf4/backdoor.ts#L48)
