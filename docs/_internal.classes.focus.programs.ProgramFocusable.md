@@ -16,7 +16,6 @@
 
 ### Properties
 
-- [\_includeNonOpeners](../wiki/_internal.classes.focus.programs.ProgramFocusable#_includenonopeners)
 - [\_ns](../wiki/_internal.classes.focus.programs.ProgramFocusable#_ns)
 
 ### Methods
@@ -31,7 +30,7 @@
 
 ### constructor
 
-• **new ProgramFocusable**(`ns`, `includeNonOpeners?`, `priority?`)
+• **new ProgramFocusable**(`ns`, `priority?`)
 
 Creates a focuser that manages program creation.
 
@@ -40,7 +39,6 @@ Creates a focuser that manages program creation.
 | Name | Type | Default value | Description |
 | :------ | :------ | :------ | :------ |
 | `ns` | `NS` | `undefined` | The Netscript object. |
-| `includeNonOpeners` | `boolean` | `false` | Whether non-opener scripts should be created, defaults to `false`. |
 | `priority` | `number` | `1` | Priority this focuser should run at, defaults to `1`. |
 
 #### Overrides
@@ -49,21 +47,9 @@ Creates a focuser that manages program creation.
 
 #### Defined in
 
-[_internal/classes/focus/programs.ts:23](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/programs.ts#L23)
+[_internal/classes/focus/programs.ts:19](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/programs.ts#L19)
 
 ## Properties
-
-### \_includeNonOpeners
-
-• `Private` **\_includeNonOpeners**: `boolean`
-
-Whether non-opener scripts should be created, defaults to `false`.
-
-#### Defined in
-
-[_internal/classes/focus/programs.ts:13](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/programs.ts#L13)
-
-___
 
 ### \_ns
 
@@ -88,7 +74,6 @@ The Netscript object.
 Check if a program can be created. Returns `true` if:
 
 - Program doesn't exist on disk
-- Program is a port opener
 - Program's hacking level is below our current level
 - Program can't currently be bought on the darkweb
 
@@ -106,7 +91,7 @@ Whether the program exists on disk.
 
 #### Defined in
 
-[_internal/classes/focus/programs.ts:62](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/programs.ts#L62)
+[_internal/classes/focus/programs.ts:67](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/programs.ts#L67)
 
 ___
 
@@ -128,7 +113,7 @@ Time to sleep if a program was executed, false otherwise.
 
 #### Defined in
 
-[_internal/classes/focus/programs.ts:42](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/programs.ts#L42)
+[_internal/classes/focus/programs.ts:48](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/programs.ts#L48)
 
 ___
 
@@ -150,7 +135,7 @@ Whether we can currently create any program.
 
 #### Defined in
 
-[_internal/classes/focus/programs.ts:33](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/programs.ts#L33)
+[_internal/classes/focus/programs.ts:39](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/programs.ts#L39)
 
 ___
 
@@ -180,18 +165,18 @@ ___
 
 ▸ **getPriority**(): `number`
 
-Gets the current priority of the focusable action.
+Returns default priority if openers can be created, `Infinity` otherwise.
 
 #### Returns
 
 `number`
 
-Current priority, with 0 being the highest.
+The priority of the action.
 
-#### Inherited from
+#### Overrides
 
 [BaseFocusable](../wiki/_internal.classes.focus._base.BaseFocusable).[getPriority](../wiki/_internal.classes.focus._base.BaseFocusable#getpriority)
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:31](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L31)
+[_internal/classes/focus/programs.ts:28](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/programs.ts#L28)
