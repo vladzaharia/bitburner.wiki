@@ -23,7 +23,7 @@ Each cycle will:
 
 **`example`**
 ```shell
-run /node/ps-control-hacknet.js
+run /runner/hacknet.js
 ```
 
 #### Parameters

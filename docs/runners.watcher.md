@@ -18,7 +18,7 @@ Automatically report on hackable and personal servers.
 
 **`example`**
 ```shell
-run /node/ps-control-watcher.js
+run /runner/watcher.js
 ```
 
 #### Parameters

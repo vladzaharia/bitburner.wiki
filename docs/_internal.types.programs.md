@@ -23,7 +23,7 @@ ___
 
 ### Programs
 
-Ƭ **Programs**: ``"NUKE.exe"`` \| [`PortOpeners`](../wiki/_internal.types.programs#portopeners) \| ``"DeepscanV1.exe"`` \| ``"DeepscanV2.exe"`` \| ``"ServerProfiler.exe"`` \| ``"AutoLink.exe"`` \| ``"b1t_flum3.exe"`` \| ``"fl1ght.exe"``
+Ƭ **Programs**: ``"NUKE.exe"`` \| [`PortOpeners`](../wiki/_internal.types.programs#portopeners) \| ``"DeepscanV1.exe"`` \| ``"DeepscanV2.exe"`` \| ``"ServerProfiler.exe"`` \| ``"AutoLink.exe"`` \| ``"b1t_flum3.exe"`` \| ``"fl1ght.exe"`` \| ``"Formulas.exe"``
 
 All programs available.
 

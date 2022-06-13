@@ -28,7 +28,7 @@ Pools:
 
 **`example`**
 ```shell
-run /node/ps-control-scheduler.js
+run /runner/scheduler.js
 ```
 
 #### Parameters

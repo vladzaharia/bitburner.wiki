@@ -4,4 +4,4 @@
 
 ### Classes
 
-- [HacknetPurchaser](../wiki/_internal.classes.store.hacknet.HacknetPurchaser)
+- [HacknetStore](../wiki/_internal.classes.store.hacknet.HacknetStore)

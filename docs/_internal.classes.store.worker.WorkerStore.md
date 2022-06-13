@@ -130,7 +130,7 @@ Whether the parameters are valid.
 
 #### Defined in
 
-[_internal/classes/store/worker.ts:198](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/worker.ts#L198)
+[_internal/classes/store/worker.ts:205](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/worker.ts#L205)
 
 ___
 
@@ -148,7 +148,7 @@ The best available RAM purchase, based on available money.
 
 #### Defined in
 
-[_internal/classes/store/worker.ts:177](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/worker.ts#L177)
+[_internal/classes/store/worker.ts:180](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/worker.ts#L180)
 
 ___
 
@@ -162,7 +162,7 @@ ___
 
 #### Defined in
 
-[_internal/classes/store/worker.ts:227](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/worker.ts#L227)
+[_internal/classes/store/worker.ts:234](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/worker.ts#L234)
 
 ___
 
@@ -244,7 +244,7 @@ The RAM of the first worker if available, `this._currentRAM` otherwise.
 
 #### Defined in
 
-[_internal/classes/store/worker.ts:245](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/worker.ts#L245)
+[_internal/classes/store/worker.ts:252](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/worker.ts#L252)
 
 ___
 
@@ -262,7 +262,7 @@ The number of workers purchased.
 
 #### Defined in
 
-[_internal/classes/store/worker.ts:236](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/worker.ts#L236)
+[_internal/classes/store/worker.ts:243](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/worker.ts#L243)
 
 ___
 

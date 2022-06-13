@@ -17,7 +17,9 @@ Abstract class representing an entity capable of purchasing and selling.
 
 - **`Store`**
 
-  ↳ [`HacknetPurchaser`](../wiki/_internal.classes.store.hacknet.HacknetPurchaser)
+  ↳ [`HacknetStore`](../wiki/_internal.classes.store.hacknet.HacknetStore)
+
+  ↳ [`HomeStore`](../wiki/_internal.classes.store.home.HomeStore)
 
   ↳ [`WorkerStore`](../wiki/_internal.classes.store.worker.WorkerStore)
 

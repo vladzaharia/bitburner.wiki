@@ -23,7 +23,7 @@ Each cycle will:
 
 **`example`**
 ```shell
-run /node/ps-control-purchaser.js
+run /runner/worker.js
 ```
 
 #### Parameters

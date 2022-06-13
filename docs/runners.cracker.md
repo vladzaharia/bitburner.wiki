@@ -18,7 +18,7 @@ Automatically crack all available hosts.
 
 **`example`**
 ```shell
-run /node/ps-control-cracker.js
+run /runner/cracker.js
 ```
 
 #### Parameters

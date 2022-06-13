@@ -1,6 +1,6 @@
-# Class: HacknetPurchaser
+# Class: HacknetStore
 
-[_internal/classes/store/hacknet](../wiki/_internal.classes.store.hacknet).HacknetPurchaser
+[_internal/classes/store/hacknet](../wiki/_internal.classes.store.hacknet).HacknetStore
 
 Layer on top of `NS` and `Hacknet` to simplify node management.
 
@@ -8,43 +8,43 @@ Layer on top of `NS` and `Hacknet` to simplify node management.
 
 - [`Store`](../wiki/_internal.classes.store.base.Store)<`HacknetParams`, ``null``\>
 
-  ↳ **`HacknetPurchaser`**
+  ↳ **`HacknetStore`**
 
 ## Table of contents
 
 ### Constructors
 
-- [constructor](../wiki/_internal.classes.store.hacknet.HacknetPurchaser#constructor)
+- [constructor](../wiki/_internal.classes.store.hacknet.HacknetStore#constructor)
 
 ### Properties
 
-- [\_baseNode](../wiki/_internal.classes.store.hacknet.HacknetPurchaser#_basenode)
-- [\_hacknet](../wiki/_internal.classes.store.hacknet.HacknetPurchaser#_hacknet)
-- [\_ns](../wiki/_internal.classes.store.hacknet.HacknetPurchaser#_ns)
-- [\_numNodes](../wiki/_internal.classes.store.hacknet.HacknetPurchaser#_numnodes)
+- [\_baseNode](../wiki/_internal.classes.store.hacknet.HacknetStore#_basenode)
+- [\_hacknet](../wiki/_internal.classes.store.hacknet.HacknetStore#_hacknet)
+- [\_ns](../wiki/_internal.classes.store.hacknet.HacknetStore#_ns)
+- [\_numNodes](../wiki/_internal.classes.store.hacknet.HacknetStore#_numnodes)
 
 ### Methods
 
-- [\_checkParams](../wiki/_internal.classes.store.hacknet.HacknetPurchaser#_checkparams)
-- [\_purchase](../wiki/_internal.classes.store.hacknet.HacknetPurchaser#_purchase)
-- [\_purchaseNode](../wiki/_internal.classes.store.hacknet.HacknetPurchaser#_purchasenode)
-- [\_sell](../wiki/_internal.classes.store.hacknet.HacknetPurchaser#_sell)
-- [\_updateBaseNodeStats](../wiki/_internal.classes.store.hacknet.HacknetPurchaser#_updatebasenodestats)
-- [\_updateNumNodes](../wiki/_internal.classes.store.hacknet.HacknetPurchaser#_updatenumnodes)
-- [\_upgradeNodeToBaseline](../wiki/_internal.classes.store.hacknet.HacknetPurchaser#_upgradenodetobaseline)
-- [canPurchase](../wiki/_internal.classes.store.hacknet.HacknetPurchaser#canpurchase)
-- [getAvailableMoney](../wiki/_internal.classes.store.hacknet.HacknetPurchaser#getavailablemoney)
-- [getPurchaseCost](../wiki/_internal.classes.store.hacknet.HacknetPurchaser#getpurchasecost)
-- [purchase](../wiki/_internal.classes.store.hacknet.HacknetPurchaser#purchase)
-- [purchaseOnAllNodes](../wiki/_internal.classes.store.hacknet.HacknetPurchaser#purchaseonallnodes)
-- [sell](../wiki/_internal.classes.store.hacknet.HacknetPurchaser#sell)
-- [upgradeAllNodesToBaseline](../wiki/_internal.classes.store.hacknet.HacknetPurchaser#upgradeallnodestobaseline)
+- [\_checkParams](../wiki/_internal.classes.store.hacknet.HacknetStore#_checkparams)
+- [\_purchase](../wiki/_internal.classes.store.hacknet.HacknetStore#_purchase)
+- [\_purchaseNode](../wiki/_internal.classes.store.hacknet.HacknetStore#_purchasenode)
+- [\_sell](../wiki/_internal.classes.store.hacknet.HacknetStore#_sell)
+- [\_updateBaseNodeStats](../wiki/_internal.classes.store.hacknet.HacknetStore#_updatebasenodestats)
+- [\_updateNumNodes](../wiki/_internal.classes.store.hacknet.HacknetStore#_updatenumnodes)
+- [\_upgradeNodeToBaseline](../wiki/_internal.classes.store.hacknet.HacknetStore#_upgradenodetobaseline)
+- [canPurchase](../wiki/_internal.classes.store.hacknet.HacknetStore#canpurchase)
+- [getAvailableMoney](../wiki/_internal.classes.store.hacknet.HacknetStore#getavailablemoney)
+- [getPurchaseCost](../wiki/_internal.classes.store.hacknet.HacknetStore#getpurchasecost)
+- [purchase](../wiki/_internal.classes.store.hacknet.HacknetStore#purchase)
+- [purchaseOnAllNodes](../wiki/_internal.classes.store.hacknet.HacknetStore#purchaseonallnodes)
+- [sell](../wiki/_internal.classes.store.hacknet.HacknetStore#sell)
+- [upgradeAllNodesToBaseline](../wiki/_internal.classes.store.hacknet.HacknetStore#upgradeallnodestobaseline)
 
 ## Constructors
 
 ### constructor
 
-• **new HacknetPurchaser**(`ns`)
+• **new HacknetStore**(`ns`)
 
 Creates a new Hacknet instance which allows for purchasing and upgrading nodes.
 
