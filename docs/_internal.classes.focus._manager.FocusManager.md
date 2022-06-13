@@ -1,6 +1,6 @@
 # Class: FocusManager
 
-[_internal/classes/focus/manager](../wiki/_internal.classes.focus.manager).FocusManager
+[_internal/classes/focus/_manager](../wiki/_internal.classes.focus._manager).FocusManager
 
 Manages `IFocusable` objects, executing based on priority.
 
@@ -12,18 +12,18 @@ Manages `IFocusable` objects, executing based on priority.
 
 ### Constructors
 
-- [constructor](../wiki/_internal.classes.focus.manager.FocusManager#constructor)
+- [constructor](../wiki/_internal.classes.focus._manager.FocusManager#constructor)
 
 ### Properties
 
-- [\_registered](../wiki/_internal.classes.focus.manager.FocusManager#_registered)
+- [\_registered](../wiki/_internal.classes.focus._manager.FocusManager#_registered)
 
 ### Methods
 
-- [canFocus](../wiki/_internal.classes.focus.manager.FocusManager#canfocus)
-- [focus](../wiki/_internal.classes.focus.manager.FocusManager#focus)
-- [getPriority](../wiki/_internal.classes.focus.manager.FocusManager#getpriority)
-- [register](../wiki/_internal.classes.focus.manager.FocusManager#register)
+- [canFocus](../wiki/_internal.classes.focus._manager.FocusManager#canfocus)
+- [focus](../wiki/_internal.classes.focus._manager.FocusManager#focus)
+- [getPriority](../wiki/_internal.classes.focus._manager.FocusManager#getpriority)
+- [register](../wiki/_internal.classes.focus._manager.FocusManager#register)
 
 ## Constructors
 
@@ -41,7 +41,7 @@ All registered focus actions.
 
 #### Defined in
 
-[_internal/classes/focus/manager.ts:16](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/manager.ts#L16)
+[_internal/classes/focus/_manager.ts:16](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_manager.ts#L16)
 
 ## Methods
 
@@ -63,7 +63,7 @@ True if any registered actions are available, false otherwise.
 
 #### Defined in
 
-[_internal/classes/focus/manager.ts:40](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/manager.ts#L40)
+[_internal/classes/focus/_manager.ts:40](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_manager.ts#L40)
 
 ___
 
@@ -85,7 +85,7 @@ Whether the focus action was successful.
 
 #### Defined in
 
-[_internal/classes/focus/manager.ts:49](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/manager.ts#L49)
+[_internal/classes/focus/_manager.ts:49](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_manager.ts#L49)
 
 ___
 
@@ -105,7 +105,7 @@ Not applicable to the FocusManager.
 
 #### Defined in
 
-[_internal/classes/focus/manager.ts:21](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/manager.ts#L21)
+[_internal/classes/focus/_manager.ts:21](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_manager.ts#L21)
 
 ___
 
@@ -127,4 +127,4 @@ Registers a new `IFocusable` with this manager.
 
 #### Defined in
 
-[_internal/classes/focus/manager.ts:28](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/manager.ts#L28)
+[_internal/classes/focus/_manager.ts:28](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_manager.ts#L28)

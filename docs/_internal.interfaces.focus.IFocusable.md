@@ -4,8 +4,8 @@
 
 ## Implemented by
 
-- [`BaseFocusable`](../wiki/_internal.classes.focus.base.BaseFocusable)
-- [`FocusManager`](../wiki/_internal.classes.focus.manager.FocusManager)
+- [`BaseFocusable`](../wiki/_internal.classes.focus._base.BaseFocusable)
+- [`FocusManager`](../wiki/_internal.classes.focus._manager.FocusManager)
 
 ## Table of contents
 

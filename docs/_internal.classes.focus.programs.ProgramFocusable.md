@@ -4,7 +4,7 @@
 
 ## Hierarchy
 
-- [`BaseFocusable`](../wiki/_internal.classes.focus.base.BaseFocusable)
+- [`BaseFocusable`](../wiki/_internal.classes.focus._base.BaseFocusable)
 
   ↳ **`ProgramFocusable`**
 
@@ -45,11 +45,11 @@ Creates a focuser that manages program creation.
 
 #### Overrides
 
-[BaseFocusable](../wiki/_internal.classes.focus.base.BaseFocusable).[constructor](../wiki/_internal.classes.focus.base.BaseFocusable#constructor)
+[BaseFocusable](../wiki/_internal.classes.focus._base.BaseFocusable).[constructor](../wiki/_internal.classes.focus._base.BaseFocusable#constructor)
 
 #### Defined in
 
-[_internal/classes/focus/programs.ts:24](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/programs.ts#L24)
+[_internal/classes/focus/programs.ts:23](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/programs.ts#L23)
 
 ## Properties
 
@@ -61,7 +61,7 @@ Whether non-opener scripts should be created, defaults to `false`.
 
 #### Defined in
 
-[_internal/classes/focus/programs.ts:14](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/programs.ts#L14)
+[_internal/classes/focus/programs.ts:13](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/programs.ts#L13)
 
 ___
 
@@ -73,11 +73,11 @@ The Netscript object.
 
 #### Inherited from
 
-[BaseFocusable](../wiki/_internal.classes.focus.base.BaseFocusable).[_ns](../wiki/_internal.classes.focus.base.BaseFocusable#_ns)
+[BaseFocusable](../wiki/_internal.classes.focus._base.BaseFocusable).[_ns](../wiki/_internal.classes.focus._base.BaseFocusable#_ns)
 
 #### Defined in
 
-[_internal/classes/focus/base.ts:10](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/base.ts#L10)
+[_internal/classes/focus/_base.ts:10](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L10)
 
 ## Methods
 
@@ -106,7 +106,7 @@ Whether the program exists on disk.
 
 #### Defined in
 
-[_internal/classes/focus/programs.ts:63](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/programs.ts#L63)
+[_internal/classes/focus/programs.ts:62](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/programs.ts#L62)
 
 ___
 
@@ -124,11 +124,11 @@ Time to sleep if a program was executed, false otherwise.
 
 #### Overrides
 
-[BaseFocusable](../wiki/_internal.classes.focus.base.BaseFocusable).[_focus](../wiki/_internal.classes.focus.base.BaseFocusable#_focus)
+[BaseFocusable](../wiki/_internal.classes.focus._base.BaseFocusable).[_focus](../wiki/_internal.classes.focus._base.BaseFocusable#_focus)
 
 #### Defined in
 
-[_internal/classes/focus/programs.ts:43](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/programs.ts#L43)
+[_internal/classes/focus/programs.ts:42](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/programs.ts#L42)
 
 ___
 
@@ -146,11 +146,11 @@ Whether we can currently create any program.
 
 #### Overrides
 
-[BaseFocusable](../wiki/_internal.classes.focus.base.BaseFocusable).[canFocus](../wiki/_internal.classes.focus.base.BaseFocusable#canfocus)
+[BaseFocusable](../wiki/_internal.classes.focus._base.BaseFocusable).[canFocus](../wiki/_internal.classes.focus._base.BaseFocusable#canfocus)
 
 #### Defined in
 
-[_internal/classes/focus/programs.ts:34](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/programs.ts#L34)
+[_internal/classes/focus/programs.ts:33](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/programs.ts#L33)
 
 ___
 
@@ -168,11 +168,11 @@ Executes a focus action, returning a predefined sleep time.
 
 #### Inherited from
 
-[BaseFocusable](../wiki/_internal.classes.focus.base.BaseFocusable).[focus](../wiki/_internal.classes.focus.base.BaseFocusable#focus)
+[BaseFocusable](../wiki/_internal.classes.focus._base.BaseFocusable).[focus](../wiki/_internal.classes.focus._base.BaseFocusable#focus)
 
 #### Defined in
 
-[_internal/classes/focus/base.ts:47](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/base.ts#L47)
+[_internal/classes/focus/_base.ts:47](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L47)
 
 ___
 
@@ -190,8 +190,8 @@ Current priority, with 0 being the highest.
 
 #### Inherited from
 
-[BaseFocusable](../wiki/_internal.classes.focus.base.BaseFocusable).[getPriority](../wiki/_internal.classes.focus.base.BaseFocusable#getpriority)
+[BaseFocusable](../wiki/_internal.classes.focus._base.BaseFocusable).[getPriority](../wiki/_internal.classes.focus._base.BaseFocusable#getpriority)
 
 #### Defined in
 
-[_internal/classes/focus/base.ts:31](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/base.ts#L31)
+[_internal/classes/focus/_base.ts:31](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L31)

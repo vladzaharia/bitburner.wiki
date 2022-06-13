@@ -17,7 +17,7 @@ All openers to use.
 
 #### Defined in
 
-[_internal/constants/programs.ts:8](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/constants/programs.ts#L8)
+[_internal/constants/programs.ts:7](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/constants/programs.ts#L7)
 
 ___
 
@@ -27,4 +27,4 @@ ___
 
 #### Defined in
 
-[_internal/constants/programs.ts:16](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/constants/programs.ts#L16)
+[_internal/constants/programs.ts:15](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/constants/programs.ts#L15)

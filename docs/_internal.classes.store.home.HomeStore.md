@@ -8,7 +8,7 @@ Layer on top of `NS` and `Hacknet` to simplify upgrades on "home".
 
 ## Hierarchy
 
-- [`Store`](../wiki/_internal.classes.store.base.Store)<`HomeParams`, ``null``\>
+- [`Store`](../wiki/_internal.classes.store._base.Store)<`HomeParams`, ``null``\>
 
   ↳ **`HomeStore`**
 
@@ -50,7 +50,7 @@ Creates a new Home store which allows for upgrading RAM and purchasing darkweb u
 
 #### Overrides
 
-[Store](../wiki/_internal.classes.store.base.Store).[constructor](../wiki/_internal.classes.store.base.Store#constructor)
+[Store](../wiki/_internal.classes.store._base.Store).[constructor](../wiki/_internal.classes.store._base.Store#constructor)
 
 #### Defined in
 
@@ -66,11 +66,11 @@ The Netscript object.
 
 #### Inherited from
 
-[Store](../wiki/_internal.classes.store.base.Store).[_ns](../wiki/_internal.classes.store.base.Store#_ns)
+[Store](../wiki/_internal.classes.store._base.Store).[_ns](../wiki/_internal.classes.store._base.Store#_ns)
 
 #### Defined in
 
-[_internal/classes/store/base.ts:15](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/base.ts#L15)
+[_internal/classes/store/_base.ts:15](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/_base.ts#L15)
 
 ## Methods
 
@@ -96,11 +96,11 @@ Whether the parameters are valid.
 
 #### Inherited from
 
-[Store](../wiki/_internal.classes.store.base.Store).[_checkParams](../wiki/_internal.classes.store.base.Store#_checkparams)
+[Store](../wiki/_internal.classes.store._base.Store).[_checkParams](../wiki/_internal.classes.store._base.Store#_checkparams)
 
 #### Defined in
 
-[_internal/classes/store/base.ts:163](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/base.ts#L163)
+[_internal/classes/store/_base.ts:163](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/_base.ts#L163)
 
 ___
 
@@ -128,7 +128,7 @@ Whether the purchase was successful.
 
 #### Overrides
 
-[Store](../wiki/_internal.classes.store.base.Store).[_purchase](../wiki/_internal.classes.store.base.Store#_purchase)
+[Store](../wiki/_internal.classes.store._base.Store).[_purchase](../wiki/_internal.classes.store._base.Store#_purchase)
 
 #### Defined in
 
@@ -160,11 +160,11 @@ Whether the transaction was successful.
 
 #### Inherited from
 
-[Store](../wiki/_internal.classes.store.base.Store).[_sell](../wiki/_internal.classes.store.base.Store#_sell)
+[Store](../wiki/_internal.classes.store._base.Store).[_sell](../wiki/_internal.classes.store._base.Store#_sell)
 
 #### Defined in
 
-[_internal/classes/store/base.ts:137](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/base.ts#L137)
+[_internal/classes/store/_base.ts:137](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/_base.ts#L137)
 
 ___
 
@@ -190,7 +190,7 @@ Whether the user can purchase this upgrade.
 
 #### Overrides
 
-[Store](../wiki/_internal.classes.store.base.Store).[canPurchase](../wiki/_internal.classes.store.base.Store#canpurchase)
+[Store](../wiki/_internal.classes.store._base.Store).[canPurchase](../wiki/_internal.classes.store._base.Store#canpurchase)
 
 #### Defined in
 
@@ -212,11 +212,11 @@ Available money according to `this._budget`.
 
 #### Inherited from
 
-[Store](../wiki/_internal.classes.store.base.Store).[getAvailableMoney](../wiki/_internal.classes.store.base.Store#getavailablemoney)
+[Store](../wiki/_internal.classes.store._base.Store).[getAvailableMoney](../wiki/_internal.classes.store._base.Store#getavailablemoney)
 
 #### Defined in
 
-[_internal/classes/store/base.ts:41](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/base.ts#L41)
+[_internal/classes/store/_base.ts:41](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/_base.ts#L41)
 
 ___
 
@@ -262,7 +262,7 @@ The cost of this upgrade.
 
 #### Overrides
 
-[Store](../wiki/_internal.classes.store.base.Store).[getPurchaseCost](../wiki/_internal.classes.store.base.Store#getpurchasecost)
+[Store](../wiki/_internal.classes.store._base.Store).[getPurchaseCost](../wiki/_internal.classes.store._base.Store#getpurchasecost)
 
 #### Defined in
 
@@ -294,11 +294,11 @@ Whether the transaction was successful.
 
 #### Inherited from
 
-[Store](../wiki/_internal.classes.store.base.Store).[purchase](../wiki/_internal.classes.store.base.Store#purchase)
+[Store](../wiki/_internal.classes.store._base.Store).[purchase](../wiki/_internal.classes.store._base.Store#purchase)
 
 #### Defined in
 
-[_internal/classes/store/base.ts:85](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/base.ts#L85)
+[_internal/classes/store/_base.ts:85](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/_base.ts#L85)
 
 ___
 
@@ -324,8 +324,8 @@ Whether the transaction was successful.
 
 #### Inherited from
 
-[Store](../wiki/_internal.classes.store.base.Store).[sell](../wiki/_internal.classes.store.base.Store#sell)
+[Store](../wiki/_internal.classes.store._base.Store).[sell](../wiki/_internal.classes.store._base.Store#sell)
 
 #### Defined in
 
-[_internal/classes/store/base.ts:122](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/base.ts#L122)
+[_internal/classes/store/_base.ts:122](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/_base.ts#L122)

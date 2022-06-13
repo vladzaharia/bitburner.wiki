@@ -4,11 +4,11 @@
 
 ### Modules
 
-- [_internal/classes/focus/base](../wiki/_internal.classes.focus.base)
-- [_internal/classes/focus/manager](../wiki/_internal.classes.focus.manager)
+- [_internal/classes/focus/_base](../wiki/_internal.classes.focus._base)
+- [_internal/classes/focus/_manager](../wiki/_internal.classes.focus._manager)
 - [_internal/classes/focus/programs](../wiki/_internal.classes.focus.programs)
 - [_internal/classes/scanner](../wiki/_internal.classes.scanner)
-- [_internal/classes/store/base](../wiki/_internal.classes.store.base)
+- [_internal/classes/store/_base](../wiki/_internal.classes.store._base)
 - [_internal/classes/store/hacknet](../wiki/_internal.classes.store.hacknet)
 - [_internal/classes/store/home](../wiki/_internal.classes.store.home)
 - [_internal/classes/store/worker](../wiki/_internal.classes.store.worker)

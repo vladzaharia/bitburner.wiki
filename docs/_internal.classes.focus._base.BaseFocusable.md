@@ -1,6 +1,6 @@
 # Class: BaseFocusable
 
-[_internal/classes/focus/base](../wiki/_internal.classes.focus.base).BaseFocusable
+[_internal/classes/focus/_base](../wiki/_internal.classes.focus._base).BaseFocusable
 
 Abstract class handling priority and sleep returns.
 
@@ -20,20 +20,20 @@ Abstract class handling priority and sleep returns.
 
 ### Constructors
 
-- [constructor](../wiki/_internal.classes.focus.base.BaseFocusable#constructor)
+- [constructor](../wiki/_internal.classes.focus._base.BaseFocusable#constructor)
 
 ### Properties
 
-- [\_ns](../wiki/_internal.classes.focus.base.BaseFocusable#_ns)
-- [\_priority](../wiki/_internal.classes.focus.base.BaseFocusable#_priority)
-- [\_sleepTime](../wiki/_internal.classes.focus.base.BaseFocusable#_sleeptime)
+- [\_ns](../wiki/_internal.classes.focus._base.BaseFocusable#_ns)
+- [\_priority](../wiki/_internal.classes.focus._base.BaseFocusable#_priority)
+- [\_sleepTime](../wiki/_internal.classes.focus._base.BaseFocusable#_sleeptime)
 
 ### Methods
 
-- [\_focus](../wiki/_internal.classes.focus.base.BaseFocusable#_focus)
-- [canFocus](../wiki/_internal.classes.focus.base.BaseFocusable#canfocus)
-- [focus](../wiki/_internal.classes.focus.base.BaseFocusable#focus)
-- [getPriority](../wiki/_internal.classes.focus.base.BaseFocusable#getpriority)
+- [\_focus](../wiki/_internal.classes.focus._base.BaseFocusable#_focus)
+- [canFocus](../wiki/_internal.classes.focus._base.BaseFocusable#canfocus)
+- [focus](../wiki/_internal.classes.focus._base.BaseFocusable#focus)
+- [getPriority](../wiki/_internal.classes.focus._base.BaseFocusable#getpriority)
 
 ## Constructors
 
@@ -53,7 +53,7 @@ Constructs a new focusable action.
 
 #### Defined in
 
-[_internal/classes/focus/base.ts:25](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/base.ts#L25)
+[_internal/classes/focus/_base.ts:25](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L25)
 
 ## Properties
 
@@ -65,7 +65,7 @@ The Netscript object.
 
 #### Defined in
 
-[_internal/classes/focus/base.ts:10](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/base.ts#L10)
+[_internal/classes/focus/_base.ts:10](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L10)
 
 ___
 
@@ -77,7 +77,7 @@ Priority of this focusable.
 
 #### Defined in
 
-[_internal/classes/focus/base.ts:13](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/base.ts#L13)
+[_internal/classes/focus/_base.ts:13](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L13)
 
 ___
 
@@ -89,7 +89,7 @@ Time to sleep after a successful focus event.
 
 #### Defined in
 
-[_internal/classes/focus/base.ts:16](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/base.ts#L16)
+[_internal/classes/focus/_base.ts:16](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L16)
 
 ## Methods
 
@@ -107,7 +107,7 @@ Whether the focus action was successful.
 
 #### Defined in
 
-[_internal/classes/focus/base.ts:60](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/base.ts#L60)
+[_internal/classes/focus/_base.ts:60](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L60)
 
 ___
 
@@ -127,7 +127,7 @@ ___
 
 #### Defined in
 
-[_internal/classes/focus/base.ts:38](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/base.ts#L38)
+[_internal/classes/focus/_base.ts:38](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L38)
 
 ___
 
@@ -149,7 +149,7 @@ Executes a focus action, returning a predefined sleep time.
 
 #### Defined in
 
-[_internal/classes/focus/base.ts:47](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/base.ts#L47)
+[_internal/classes/focus/_base.ts:47](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L47)
 
 ___
 
@@ -171,4 +171,4 @@ Current priority, with 0 being the highest.
 
 #### Defined in
 
-[_internal/classes/focus/base.ts:31](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/base.ts#L31)
+[_internal/classes/focus/_base.ts:31](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L31)

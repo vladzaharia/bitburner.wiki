@@ -14,7 +14,7 @@ Represents a class capable of selling, with a percentage of available money allo
 
 ## Implemented by
 
-- [`Store`](../wiki/_internal.classes.store.base.Store)
+- [`Store`](../wiki/_internal.classes.store._base.Store)
 
 ## Table of contents
 

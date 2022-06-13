@@ -16,7 +16,7 @@ Represents a class capable of purchasing and selling, with a percentage of avail
 
 ## Implemented by
 
-- [`Store`](../wiki/_internal.classes.store.base.Store)
+- [`Store`](../wiki/_internal.classes.store._base.Store)
 
 ## Table of contents
 
