@@ -37,7 +37,7 @@ All augmenatations, as an object.
 
 #### Defined in
 
-[_internal/constants/augmentations.ts:1725](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/constants/augmentations.ts#L1725)
+[_internal/constants/augmentations.ts:1729](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/constants/augmentations.ts#L1729)
 
 ## Functions
 
@@ -67,4 +67,4 @@ Augmented list.
 
 #### Defined in
 
-[_internal/constants/augmentations.ts:1734](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/constants/augmentations.ts#L1734)
+[_internal/constants/augmentations.ts:1738](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/constants/augmentations.ts#L1738)

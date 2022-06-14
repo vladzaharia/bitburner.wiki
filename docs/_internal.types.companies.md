@@ -23,7 +23,7 @@ ___
 
 ### MegaCorporations
 
-Ƭ **MegaCorporations**: ``"ECorp"`` \| ``"MegaCorp"`` \| ``"KuaiGong International"`` \| ``"Four Sigma"`` \| ``"NWO"`` \| ``"Blade Industries"`` \| ``"OmniTek Incorporated"`` \| ``"Bachman & Associates"`` \| ``"Clarke Incorporated"`` \| ``"Fulcrum Technologies"``
+Ƭ **MegaCorporations**: ``"ECorp"`` \| ``"MegaCorp"`` \| ``"KuaiGong International"`` \| ``"Four Sigma"`` \| ``"NWO"`` \| ``"Blade Industries"`` \| ``"OmniTek Incorporated"`` \| ``"Bachman & Associates"`` \| ``"Clarke Incorporated"`` \| ``"Fulcrum Secret Technologies"``
 
 All MegaCorporations (companies w/ factions)
 
