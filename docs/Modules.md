@@ -6,6 +6,7 @@
 
 - [\_internal/classes/focus/\_base](../wiki/_internal.classes.focus._base)
 - [\_internal/classes/focus/\_manager](../wiki/_internal.classes.focus._manager)
+- [\_internal/classes/focus/factions](../wiki/_internal.classes.focus.factions)
 - [\_internal/classes/focus/programs](../wiki/_internal.classes.focus.programs)
 - [\_internal/classes/scanner](../wiki/_internal.classes.scanner)
 - [\_internal/classes/store/\_base](../wiki/_internal.classes.store._base)

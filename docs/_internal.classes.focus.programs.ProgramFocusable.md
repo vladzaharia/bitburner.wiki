@@ -2,6 +2,8 @@
 
 [_internal/classes/focus/programs](../wiki/_internal.classes.focus.programs).ProgramFocusable
 
+Focusable managing the creation of new programs.
+
 ## Hierarchy
 
 - [`BaseFocusable`](../wiki/_internal.classes.focus._base.BaseFocusable)
@@ -75,7 +77,7 @@ Check if a program can be created. Returns `true` if:
 
 - Program doesn't exist on disk
 - Program's hacking level is below our current level
-- Program can't currently be bought on the darkweb
+- If port opener, can't currently be bought on the darkweb
 
 #### Parameters
 

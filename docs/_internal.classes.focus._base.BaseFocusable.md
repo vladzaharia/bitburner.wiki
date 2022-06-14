@@ -10,6 +10,8 @@ Abstract class handling priority and sleep returns.
 
 - **`BaseFocusable`**
 
+  ↳ [`FactionFocusable`](../wiki/_internal.classes.focus.factions.FactionFocusable)
+
   ↳ [`ProgramFocusable`](../wiki/_internal.classes.focus.programs.ProgramFocusable)
 
 ## Implements

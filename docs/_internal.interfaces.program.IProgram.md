@@ -6,34 +6,47 @@
 
 ### Properties
 
-- [cost](../wiki/_internal.interfaces.program.IProgram#cost)
-- [hack](../wiki/_internal.interfaces.program.IProgram#hack)
+- [create](../wiki/_internal.interfaces.program.IProgram#create)
+- [darkweb](../wiki/_internal.interfaces.program.IProgram#darkweb)
 - [isOpener](../wiki/_internal.interfaces.program.IProgram#isopener)
 - [name](../wiki/_internal.interfaces.program.IProgram#name)
 
 ## Properties
 
-### cost
+### create
 
-• **cost**: `number`
+• **create**: `Object`
 
-Cost to purchase the program.
+Acquirable through creating.
 
-#### Defined in
+#### Type declaration
 
-[_internal/interfaces/program.d.ts:11](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/program.d.ts#L11)
-
-___
-
-### hack
-
-• **hack**: `number`
-
-Hacking level required to create the program.
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `skill` | `number` | Hacking level required to create the program. |
+| `time` | `number` | Time it takes to create this program. |
 
 #### Defined in
 
 [_internal/interfaces/program.d.ts:8](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/program.d.ts#L8)
+
+___
+
+### darkweb
+
+• **darkweb**: `Object`
+
+Acquirable through the darkweb.
+
+#### Type declaration
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `cost` | `number` | Cost to purchase the program. |
+
+#### Defined in
+
+[_internal/interfaces/program.d.ts:17](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/program.d.ts#L17)
 
 ___
 
@@ -45,7 +58,7 @@ Whether program is a port opener.
 
 #### Defined in
 
-[_internal/interfaces/program.d.ts:14](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/program.d.ts#L14)
+[_internal/interfaces/program.d.ts:23](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/program.d.ts#L23)
 
 ___
 
