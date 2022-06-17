@@ -4,7 +4,8 @@
 
 ### Modules
 
-- [_internal/classes/faction](../wiki/_internal.classes.faction)
+- [_internal/classes/faction/_base](../wiki/_internal.classes.faction._base)
+- [_internal/classes/faction/_manager](../wiki/_internal.classes.faction._manager)
 - [_internal/classes/focus/_base](../wiki/_internal.classes.focus._base)
 - [_internal/classes/focus/_manager](../wiki/_internal.classes.focus._manager)
 - [_internal/classes/focus/factions](../wiki/_internal.classes.focus.factions)
