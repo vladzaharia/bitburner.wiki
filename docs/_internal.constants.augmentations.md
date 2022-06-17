@@ -7,10 +7,6 @@
 - [AUGMENTATIONS](../wiki/_internal.constants.augmentations#augmentations)
 - [AUGMENTATIONS\_OBJ](../wiki/_internal.constants.augmentations#augmentations_obj)
 
-### Functions
-
-- [GetAugmentedList](../wiki/_internal.constants.augmentations#getaugmentedlist)
-
 ## Variables
 
 ### AUGMENTATIONS
@@ -21,7 +17,7 @@ All augmentations in the game.
 
 #### Defined in
 
-[_internal/constants/augmentations.ts:9](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/constants/augmentations.ts#L9)
+[_internal/constants/augmentations.ts:6](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/constants/augmentations.ts#L6)
 
 ___
 
@@ -37,34 +33,4 @@ All augmenatations, as an object.
 
 #### Defined in
 
-[_internal/constants/augmentations.ts:1729](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/constants/augmentations.ts#L1729)
-
-## Functions
-
-### GetAugmentedList
-
-▸ **GetAugmentedList**<`T`\>(`originalList`): `T`[]
-
-Augment list of faction-based entities with list of available augmentations.
-
-#### Type parameters
-
-| Name | Type |
-| :------ | :------ |
-| `T` | extends [`ICity`](../wiki/_internal.interfaces.city.ICity) \| [`IMegaCorporation`](../wiki/_internal.interfaces.company.IMegaCorporation) \| [`IFaction`](../wiki/_internal.interfaces.faction.IFaction) |
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `originalList` | `T`[] | Original list of Cities/MegaCorps/Factions. |
-
-#### Returns
-
-`T`[]
-
-Augmented list.
-
-#### Defined in
-
-[_internal/constants/augmentations.ts:1738](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/constants/augmentations.ts#L1738)
+[_internal/constants/augmentations.ts:1737](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/constants/augmentations.ts#L1737)

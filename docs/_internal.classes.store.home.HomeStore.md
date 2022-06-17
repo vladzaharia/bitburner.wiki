@@ -80,7 +80,7 @@ The Netscript object.
 
 Verify the purchase parameters, must be overridden by implementing classes.
 
-**`virtual`**
+**`virtual`** Must be overridden by implementing classes.
 
 #### Parameters
 
@@ -142,7 +142,7 @@ ___
 
 Sell an item with params `params`, must be overridden by implementing classes if supported.
 
-**`virtual`**
+**`virtual`** Must be overridden by implementing classes.
 
 **`async`**
 
@@ -276,7 +276,7 @@ ___
 
 Purchase an item with parameters `params` if there is money available.
 
-**`virtual`**
+**`virtual`** Must be overridden by implementing classes.
 
 **`async`**
 

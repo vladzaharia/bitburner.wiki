@@ -4,6 +4,7 @@
 
 ### Modules
 
+- [\_internal/classes/faction](../wiki/_internal.classes.faction)
 - [\_internal/classes/focus/\_base](../wiki/_internal.classes.focus._base)
 - [\_internal/classes/focus/\_manager](../wiki/_internal.classes.focus._manager)
 - [\_internal/classes/focus/factions](../wiki/_internal.classes.focus.factions)
@@ -54,6 +55,7 @@
 - [runners/sf4/backdoor-cracker](../wiki/runners.sf4.backdoor-cracker)
 - [runners/sf4/focus](../wiki/runners.sf4.focus)
 - [runners/sf4/home](../wiki/runners.sf4.home)
+- [runners/sf4/joiner](../wiki/runners.sf4.joiner)
 - [runners/watcher](../wiki/runners.watcher)
 - [runners/worker](../wiki/runners.worker)
 - [sync](../wiki/sync)

@@ -16,32 +16,76 @@ Manages `IFocusable` objects, executing based on priority.
 
 ### Properties
 
+- [\_ns](../wiki/_internal.classes.focus._manager.FocusManager#_ns)
 - [\_registered](../wiki/_internal.classes.focus._manager.FocusManager#_registered)
+- [name](../wiki/_internal.classes.focus._manager.FocusManager#name)
 
 ### Methods
 
 - [canFocus](../wiki/_internal.classes.focus._manager.FocusManager#canfocus)
 - [focus](../wiki/_internal.classes.focus._manager.FocusManager#focus)
+- [getFocusTime](../wiki/_internal.classes.focus._manager.FocusManager#getfocustime)
 - [getPriority](../wiki/_internal.classes.focus._manager.FocusManager#getpriority)
 - [register](../wiki/_internal.classes.focus._manager.FocusManager#register)
+- [shouldRunInBackground](../wiki/_internal.classes.focus._manager.FocusManager#shouldruninbackground)
 
 ## Constructors
 
 ### constructor
 
-• **new FocusManager**()
+• **new FocusManager**(`ns`)
+
+Creates a new manager capable of handling multiple `IFocusable`s.
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `ns` | `NS` | The Netscript object |
+
+#### Defined in
+
+[_internal/classes/focus/_manager.ts:25](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_manager.ts#L25)
 
 ## Properties
 
+### \_ns
+
+• `Private` **\_ns**: `NS`
+
+The Netscript object.
+
+#### Defined in
+
+[_internal/classes/focus/_manager.ts:14](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_manager.ts#L14)
+
+___
+
 ### \_registered
 
-• `Private` **\_registered**: `FocusableEntry`[] = `[]`
+• `Private` **\_registered**: [`IFocusable`](../wiki/_internal.interfaces.focus.IFocusable)[] = `[]`
 
 All registered focus actions.
 
 #### Defined in
 
-[_internal/classes/focus/_manager.ts:16](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_manager.ts#L16)
+[_internal/classes/focus/_manager.ts:17](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_manager.ts#L17)
+
+___
+
+### name
+
+• **name**: `string` = `"Manager"`
+
+The name of the focusable.
+
+#### Implementation of
+
+[IFocusable](../wiki/_internal.interfaces.focus.IFocusable).[name](../wiki/_internal.interfaces.focus.IFocusable#name)
+
+#### Defined in
+
+[_internal/classes/focus/_manager.ts:11](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_manager.ts#L11)
 
 ## Methods
 
@@ -63,7 +107,7 @@ True if any registered actions are available, false otherwise.
 
 #### Defined in
 
-[_internal/classes/focus/_manager.ts:40](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_manager.ts#L40)
+[_internal/classes/focus/_manager.ts:41](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_manager.ts#L41)
 
 ___
 
@@ -85,7 +129,27 @@ Whether the focus action was successful.
 
 #### Defined in
 
-[_internal/classes/focus/_manager.ts:49](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_manager.ts#L49)
+[_internal/classes/focus/_manager.ts:50](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_manager.ts#L50)
+
+___
+
+### getFocusTime
+
+▸ **getFocusTime**(): `number`
+
+Not applicable to the FocusManager.
+
+#### Returns
+
+`number`
+
+#### Implementation of
+
+[IFocusable](../wiki/_internal.interfaces.focus.IFocusable).[getFocusTime](../wiki/_internal.interfaces.focus.IFocusable#getfocustime)
+
+#### Defined in
+
+[_internal/classes/focus/_manager.ts:89](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_manager.ts#L89)
 
 ___
 
@@ -105,7 +169,7 @@ Not applicable to the FocusManager.
 
 #### Defined in
 
-[_internal/classes/focus/_manager.ts:21](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_manager.ts#L21)
+[_internal/classes/focus/_manager.ts:75](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_manager.ts#L75)
 
 ___
 
@@ -127,4 +191,24 @@ Registers a new `IFocusable` with this manager.
 
 #### Defined in
 
-[_internal/classes/focus/_manager.ts:28](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_manager.ts#L28)
+[_internal/classes/focus/_manager.ts:32](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_manager.ts#L32)
+
+___
+
+### shouldRunInBackground
+
+▸ **shouldRunInBackground**(): `boolean`
+
+Not applicable to the FocusManager.
+
+#### Returns
+
+`boolean`
+
+#### Implementation of
+
+[IFocusable](../wiki/_internal.interfaces.focus.IFocusable).[shouldRunInBackground](../wiki/_internal.interfaces.focus.IFocusable#shouldruninbackground)
+
+#### Defined in
+
+[_internal/classes/focus/_manager.ts:82](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_manager.ts#L82)

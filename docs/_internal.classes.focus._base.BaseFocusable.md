@@ -29,33 +29,37 @@ Abstract class handling priority and sleep returns.
 - [\_ns](../wiki/_internal.classes.focus._base.BaseFocusable#_ns)
 - [\_priority](../wiki/_internal.classes.focus._base.BaseFocusable#_priority)
 - [\_sleepTime](../wiki/_internal.classes.focus._base.BaseFocusable#_sleeptime)
+- [name](../wiki/_internal.classes.focus._base.BaseFocusable#name)
 
 ### Methods
 
 - [\_focus](../wiki/_internal.classes.focus._base.BaseFocusable#_focus)
 - [canFocus](../wiki/_internal.classes.focus._base.BaseFocusable#canfocus)
 - [focus](../wiki/_internal.classes.focus._base.BaseFocusable#focus)
+- [getFocusTime](../wiki/_internal.classes.focus._base.BaseFocusable#getfocustime)
 - [getPriority](../wiki/_internal.classes.focus._base.BaseFocusable#getpriority)
+- [shouldRunInBackground](../wiki/_internal.classes.focus._base.BaseFocusable#shouldruninbackground)
 
 ## Constructors
 
 ### constructor
 
-• **new BaseFocusable**(`ns`, `priority`, `sleepTime?`)
+• **new BaseFocusable**(`name`, `ns`, `priority`, `sleepTime?`)
 
-Constructs a new focusable action.
+Creates a new focusable action.
 
 #### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
+| `name` | `string` | The name of this focusable. |
 | `ns` | `NS` | The Netscript object. |
 | `priority` | `number` | Priority this action should run at, lower first. |
 | `sleepTime` | `number` | Time to sleep after a successful focus event, defaults to 15 minutes. |
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:25](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L25)
+[_internal/classes/focus/_base.ts:32](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L32)
 
 ## Properties
 
@@ -67,7 +71,7 @@ The Netscript object.
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:10](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L10)
+[_internal/classes/focus/_base.ts:15](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L15)
 
 ___
 
@@ -79,7 +83,7 @@ Priority of this focusable.
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:13](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L13)
+[_internal/classes/focus/_base.ts:18](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L18)
 
 ___
 
@@ -91,7 +95,23 @@ Time to sleep after a successful focus event.
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:16](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L16)
+[_internal/classes/focus/_base.ts:21](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L21)
+
+___
+
+### name
+
+• **name**: `string`
+
+The name of the focusable.
+
+#### Implementation of
+
+[IFocusable](../wiki/_internal.interfaces.focus.IFocusable).[name](../wiki/_internal.interfaces.focus.IFocusable#name)
+
+#### Defined in
+
+[_internal/classes/focus/_base.ts:12](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L12)
 
 ## Methods
 
@@ -99,7 +119,9 @@ Time to sleep after a successful focus event.
 
 ▸ `Protected` **_focus**(): `boolean`
 
-Execute focus using `ns.singularity`
+Execute focus using `ns.singularity`, must be implemented by subclass.
+
+**`virtual`** Must be overridden by implementing classes.
 
 #### Returns
 
@@ -109,7 +131,7 @@ Whether the focus action was successful.
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:60](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L60)
+[_internal/classes/focus/_base.ts:98](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L98)
 
 ___
 
@@ -129,7 +151,7 @@ ___
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:38](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L38)
+[_internal/classes/focus/_base.ts:51](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L51)
 
 ___
 
@@ -151,7 +173,29 @@ Executes a focus action, returning a predefined sleep time.
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:47](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L47)
+[_internal/classes/focus/_base.ts:60](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L60)
+
+___
+
+### getFocusTime
+
+▸ **getFocusTime**(): `number`
+
+Get time needed for task, defaults to `this._sleepTime`.
+
+#### Returns
+
+`number`
+
+The time to sleep before running the manager again.
+
+#### Implementation of
+
+[IFocusable](../wiki/_internal.interfaces.focus.IFocusable).[getFocusTime](../wiki/_internal.interfaces.focus.IFocusable#getfocustime)
+
+#### Defined in
+
+[_internal/classes/focus/_base.ts:88](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L88)
 
 ___
 
@@ -173,4 +217,26 @@ Current priority, with 0 being the highest.
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:31](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L31)
+[_internal/classes/focus/_base.ts:44](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L44)
+
+___
+
+### shouldRunInBackground
+
+▸ **shouldRunInBackground**(): `boolean`
+
+Checks if the action should run in the background, defaults to if priority is > 50.
+
+#### Returns
+
+`boolean`
+
+True if this can run in the background, False if it needs to be in the foreground.
+
+#### Implementation of
+
+[IFocusable](../wiki/_internal.interfaces.focus.IFocusable).[shouldRunInBackground](../wiki/_internal.interfaces.focus.IFocusable#shouldruninbackground)
+
+#### Defined in
+
+[_internal/classes/focus/_base.ts:79](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L79)

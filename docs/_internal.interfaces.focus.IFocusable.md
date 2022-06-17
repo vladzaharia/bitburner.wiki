@@ -9,11 +9,29 @@
 
 ## Table of contents
 
+### Properties
+
+- [name](../wiki/_internal.interfaces.focus.IFocusable#name)
+
 ### Methods
 
 - [canFocus](../wiki/_internal.interfaces.focus.IFocusable#canfocus)
 - [focus](../wiki/_internal.interfaces.focus.IFocusable#focus)
+- [getFocusTime](../wiki/_internal.interfaces.focus.IFocusable#getfocustime)
 - [getPriority](../wiki/_internal.interfaces.focus.IFocusable#getpriority)
+- [shouldRunInBackground](../wiki/_internal.interfaces.focus.IFocusable#shouldruninbackground)
+
+## Properties
+
+### name
+
+• **name**: `string`
+
+The name of the focusable.
+
+#### Defined in
+
+[_internal/interfaces/focus.d.ts:3](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/focus.d.ts#L3)
 
 ## Methods
 
@@ -31,7 +49,7 @@ Whether this action is available.
 
 #### Defined in
 
-[_internal/interfaces/focus.d.ts:14](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/focus.d.ts#L14)
+[_internal/interfaces/focus.d.ts:17](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/focus.d.ts#L17)
 
 ___
 
@@ -49,7 +67,25 @@ The time to sleep if successfully completed, `-1` otherwise.
 
 #### Defined in
 
-[_internal/interfaces/focus.d.ts:21](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/focus.d.ts#L21)
+[_internal/interfaces/focus.d.ts:24](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/focus.d.ts#L24)
+
+___
+
+### getFocusTime
+
+▸ **getFocusTime**(): `number`
+
+Gets the focus time to wait after running the action.
+
+#### Returns
+
+`number`
+
+The time to sleep before running the manager again.
+
+#### Defined in
+
+[_internal/interfaces/focus.d.ts:38](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/focus.d.ts#L38)
 
 ___
 
@@ -67,4 +103,22 @@ Current priority, with 0 being the highest.
 
 #### Defined in
 
-[_internal/interfaces/focus.d.ts:7](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/focus.d.ts#L7)
+[_internal/interfaces/focus.d.ts:10](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/focus.d.ts#L10)
+
+___
+
+### shouldRunInBackground
+
+▸ **shouldRunInBackground**(): `boolean`
+
+Determines whether this action should run in the background or be focused on.
+
+#### Returns
+
+`boolean`
+
+True if this can run in the background, False if it needs to be in the foreground.
+
+#### Defined in
+
+[_internal/interfaces/focus.d.ts:31](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/focus.d.ts#L31)

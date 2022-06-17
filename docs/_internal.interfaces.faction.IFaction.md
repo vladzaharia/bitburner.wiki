@@ -6,27 +6,18 @@ A faction and its requirements.
 
 **`interface`**
 
+## Indexable
+
+▪ [k: `string`]: `any`
+
 ## Table of contents
 
 ### Properties
 
-- [augmentations](../wiki/_internal.interfaces.faction.IFaction#augmentations)
 - [name](../wiki/_internal.interfaces.faction.IFaction#name)
 - [requirements](../wiki/_internal.interfaces.faction.IFaction#requirements)
 
 ## Properties
-
-### augmentations
-
-• **augmentations**: [`Augmentations`](../wiki/_internal.types.augmentations#augmentations)[]
-
-Augmentations available for purchase.
-
-#### Defined in
-
-[_internal/interfaces/faction.d.ts:17](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/faction.d.ts#L17)
-
-___
 
 ### name
 
@@ -36,7 +27,7 @@ The faction name.
 
 #### Defined in
 
-[_internal/interfaces/faction.d.ts:11](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/faction.d.ts#L11)
+[_internal/interfaces/faction.d.ts:13](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/faction.d.ts#L13)
 
 ___
 
@@ -48,4 +39,4 @@ The requirements to gain an invitation to this faction.
 
 #### Defined in
 
-[_internal/interfaces/faction.d.ts:14](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/faction.d.ts#L14)
+[_internal/interfaces/faction.d.ts:16](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/faction.d.ts#L16)

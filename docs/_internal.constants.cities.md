@@ -17,7 +17,7 @@ All cities in the game.
 
 #### Defined in
 
-[_internal/constants/cities.ts:7](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/constants/cities.ts#L7)
+[_internal/constants/cities.ts:6](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/constants/cities.ts#L6)
 
 ___
 
@@ -33,4 +33,4 @@ All cities, as an object.
 
 #### Defined in
 
-[_internal/constants/cities.ts:79](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/constants/cities.ts#L79)
+[_internal/constants/cities.ts:72](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/constants/cities.ts#L72)

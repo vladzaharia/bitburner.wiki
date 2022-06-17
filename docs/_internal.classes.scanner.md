@@ -34,7 +34,7 @@ Whether `hostname` can be cracked.
 
 #### Defined in
 
-[_internal/classes/scanner.ts:198](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/scanner.ts#L198)
+[_internal/classes/scanner.ts:204](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/scanner.ts#L204)
 
 ___
 
@@ -61,4 +61,4 @@ Whether `hostname` can be cracked.
 
 #### Defined in
 
-[_internal/classes/scanner.ts:210](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/scanner.ts#L210)
+[_internal/classes/scanner.ts:216](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/scanner.ts#L216)

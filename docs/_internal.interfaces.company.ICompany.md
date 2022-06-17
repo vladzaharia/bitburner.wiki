@@ -30,7 +30,7 @@ Hostname of the server, if available.
 
 #### Defined in
 
-[_internal/interfaces/company.d.ts:18](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/company.d.ts#L18)
+[_internal/interfaces/company.d.ts:17](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/company.d.ts#L17)
 
 ___
 
@@ -42,7 +42,7 @@ City the company is located in.
 
 #### Defined in
 
-[_internal/interfaces/company.d.ts:15](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/company.d.ts#L15)
+[_internal/interfaces/company.d.ts:14](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/company.d.ts#L14)
 
 ___
 
@@ -54,4 +54,4 @@ Name of the company.
 
 #### Defined in
 
-[_internal/interfaces/company.d.ts:12](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/company.d.ts#L12)
+[_internal/interfaces/company.d.ts:11](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/company.d.ts#L11)

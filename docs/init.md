@@ -28,4 +28,4 @@ Execute set of automated scripts, based on `RUNNERS`.
 
 #### Defined in
 
-[init.ts:25](https://github.com/vladzaharia/bitburner/blob/main/src/init.ts#L25)
+[init.ts:26](https://github.com/vladzaharia/bitburner/blob/main/src/init.ts#L26)

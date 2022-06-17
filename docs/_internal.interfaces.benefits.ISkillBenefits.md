@@ -29,7 +29,7 @@ Exp gain multiplier for skill.
 
 #### Defined in
 
-[_internal/interfaces/benefits.d.ts:84](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/benefits.d.ts#L84)
+[_internal/interfaces/benefits.d.ts:87](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/benefits.d.ts#L87)
 
 ___
 
@@ -41,4 +41,4 @@ Skill multiplier..
 
 #### Defined in
 
-[_internal/interfaces/benefits.d.ts:81](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/benefits.d.ts#L81)
+[_internal/interfaces/benefits.d.ts:84](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/benefits.d.ts#L84)

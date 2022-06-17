@@ -33,7 +33,7 @@ Player's hacking chance.
 
 #### Defined in
 
-[_internal/interfaces/benefits.d.ts:94](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/benefits.d.ts#L94)
+[_internal/interfaces/benefits.d.ts:97](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/benefits.d.ts#L97)
 
 ___
 
@@ -49,7 +49,7 @@ Exp gain multiplier for skill.
 
 #### Defined in
 
-[_internal/interfaces/benefits.d.ts:84](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/benefits.d.ts#L84)
+[_internal/interfaces/benefits.d.ts:87](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/benefits.d.ts#L87)
 
 ___
 
@@ -61,7 +61,7 @@ Improves grow() operation.
 
 #### Defined in
 
-[_internal/interfaces/benefits.d.ts:103](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/benefits.d.ts#L103)
+[_internal/interfaces/benefits.d.ts:106](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/benefits.d.ts#L106)
 
 ___
 
@@ -73,7 +73,7 @@ Money gained from hacking.
 
 #### Defined in
 
-[_internal/interfaces/benefits.d.ts:100](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/benefits.d.ts#L100)
+[_internal/interfaces/benefits.d.ts:103](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/benefits.d.ts#L103)
 
 ___
 
@@ -89,7 +89,7 @@ Skill multiplier..
 
 #### Defined in
 
-[_internal/interfaces/benefits.d.ts:81](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/benefits.d.ts#L81)
+[_internal/interfaces/benefits.d.ts:84](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/benefits.d.ts#L84)
 
 ___
 
@@ -101,4 +101,4 @@ Player's hacking speed.
 
 #### Defined in
 
-[_internal/interfaces/benefits.d.ts:97](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/benefits.d.ts#L97)
+[_internal/interfaces/benefits.d.ts:100](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/benefits.d.ts#L100)

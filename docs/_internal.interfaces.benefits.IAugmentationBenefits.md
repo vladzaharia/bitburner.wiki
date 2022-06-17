@@ -16,6 +16,7 @@ Benefits from purchasing an augmentation.
 - [def](../wiki/_internal.interfaces.benefits.IAugmentationBenefits#def)
 - [dex](../wiki/_internal.interfaces.benefits.IAugmentationBenefits#dex)
 - [endgame](../wiki/_internal.interfaces.benefits.IAugmentationBenefits#endgame)
+- [focus](../wiki/_internal.interfaces.benefits.IAugmentationBenefits#focus)
 - [hack](../wiki/_internal.interfaces.benefits.IAugmentationBenefits#hack)
 - [hacknet](../wiki/_internal.interfaces.benefits.IAugmentationBenefits#hacknet)
 - [programs](../wiki/_internal.interfaces.benefits.IAugmentationBenefits#programs)
@@ -101,6 +102,18 @@ Red pill gains access to endgame.
 #### Defined in
 
 [_internal/interfaces/benefits.d.ts:72](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/benefits.d.ts#L72)
+
+___
+
+### focus
+
+• `Optional` **focus**: `boolean`
+
+Removes penalty for not focusing.
+
+#### Defined in
+
+[_internal/interfaces/benefits.d.ts:75](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/benefits.d.ts#L75)
 
 ___
 

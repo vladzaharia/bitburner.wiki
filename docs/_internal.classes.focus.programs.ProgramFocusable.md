@@ -19,6 +19,7 @@ Focusable managing the creation of new programs.
 ### Properties
 
 - [\_ns](../wiki/_internal.classes.focus.programs.ProgramFocusable#_ns)
+- [name](../wiki/_internal.classes.focus.programs.ProgramFocusable#name)
 
 ### Methods
 
@@ -26,7 +27,9 @@ Focusable managing the creation of new programs.
 - [\_focus](../wiki/_internal.classes.focus.programs.ProgramFocusable#_focus)
 - [canFocus](../wiki/_internal.classes.focus.programs.ProgramFocusable#canfocus)
 - [focus](../wiki/_internal.classes.focus.programs.ProgramFocusable#focus)
+- [getFocusTime](../wiki/_internal.classes.focus.programs.ProgramFocusable#getfocustime)
 - [getPriority](../wiki/_internal.classes.focus.programs.ProgramFocusable#getpriority)
+- [shouldRunInBackground](../wiki/_internal.classes.focus.programs.ProgramFocusable#shouldruninbackground)
 
 ## Constructors
 
@@ -65,7 +68,23 @@ The Netscript object.
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:10](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L10)
+[_internal/classes/focus/_base.ts:15](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L15)
+
+___
+
+### name
+
+• **name**: `string`
+
+The name of the focusable.
+
+#### Inherited from
+
+[BaseFocusable](../wiki/_internal.classes.focus._base.BaseFocusable).[name](../wiki/_internal.classes.focus._base.BaseFocusable#name)
+
+#### Defined in
+
+[_internal/classes/focus/_base.ts:12](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L12)
 
 ## Methods
 
@@ -93,7 +112,7 @@ Whether the program exists on disk.
 
 #### Defined in
 
-[_internal/classes/focus/programs.ts:67](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/programs.ts#L67)
+[_internal/classes/focus/programs.ts:79](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/programs.ts#L79)
 
 ___
 
@@ -159,7 +178,29 @@ Executes a focus action, returning a predefined sleep time.
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:47](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L47)
+[_internal/classes/focus/_base.ts:60](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L60)
+
+___
+
+### getFocusTime
+
+▸ **getFocusTime**(): `number`
+
+Get time needed for task, defaults to `this._sleepTime`.
+
+#### Returns
+
+`number`
+
+The time to sleep before running the manager again.
+
+#### Inherited from
+
+[BaseFocusable](../wiki/_internal.classes.focus._base.BaseFocusable).[getFocusTime](../wiki/_internal.classes.focus._base.BaseFocusable#getfocustime)
+
+#### Defined in
+
+[_internal/classes/focus/_base.ts:88](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L88)
 
 ___
 
@@ -182,3 +223,25 @@ The priority of the action.
 #### Defined in
 
 [_internal/classes/focus/programs.ts:28](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/programs.ts#L28)
+
+___
+
+### shouldRunInBackground
+
+▸ **shouldRunInBackground**(): `boolean`
+
+Checks if the action should run in the background, defaults to if priority is > 50.
+
+#### Returns
+
+`boolean`
+
+True if this can run in the background, False if it needs to be in the foreground.
+
+#### Inherited from
+
+[BaseFocusable](../wiki/_internal.classes.focus._base.BaseFocusable).[shouldRunInBackground](../wiki/_internal.classes.focus._base.BaseFocusable#shouldruninbackground)
+
+#### Defined in
+
+[_internal/classes/focus/_base.ts:79](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L79)

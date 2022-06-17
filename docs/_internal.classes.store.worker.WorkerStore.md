@@ -388,7 +388,7 @@ ___
 
 Purchase an item with parameters `params` if there is money available.
 
-**`virtual`**
+**`virtual`** Must be overridden by implementing classes.
 
 **`async`**
 
