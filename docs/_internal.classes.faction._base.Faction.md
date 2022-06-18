@@ -86,7 +86,7 @@ Checks if faction requirements are met.
 
 #### Defined in
 
-[_internal/classes/faction/_base.ts:63](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/faction/_base.ts#L63)
+[_internal/classes/faction/_base.ts:64](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/faction/_base.ts#L64)
 
 ___
 
@@ -110,7 +110,7 @@ All augmentations offered by this faction.
 
 #### Defined in
 
-[_internal/classes/faction/_base.ts:223](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/faction/_base.ts#L223)
+[_internal/classes/faction/_base.ts:221](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/faction/_base.ts#L221)
 
 ___
 
@@ -136,7 +136,7 @@ Augmentations that are within reach of purchasing.
 
 #### Defined in
 
-[_internal/classes/faction/_base.ts:245](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/faction/_base.ts#L245)
+[_internal/classes/faction/_base.ts:243](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/faction/_base.ts#L243)
 
 ___
 
@@ -154,7 +154,7 @@ The location that we'd need to travel to to get an invitation, `null` if unneede
 
 #### Defined in
 
-[_internal/classes/faction/_base.ts:206](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/faction/_base.ts#L206)
+[_internal/classes/faction/_base.ts:204](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/faction/_base.ts#L204)
 
 ___
 
@@ -196,7 +196,7 @@ Augmentations that are not already owned.
 
 #### Defined in
 
-[_internal/classes/faction/_base.ts:232](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/faction/_base.ts#L232)
+[_internal/classes/faction/_base.ts:230](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/faction/_base.ts#L230)
 
 ___
 
@@ -220,7 +220,7 @@ Unique augmentations that are within reach of purchasing.
 
 #### Defined in
 
-[_internal/classes/faction/_base.ts:270](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/faction/_base.ts#L270)
+[_internal/classes/faction/_base.ts:268](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/faction/_base.ts#L268)
 
 ___
 
@@ -262,4 +262,4 @@ True if the faction has no enemies or more augmentations available than enemies.
 
 #### Defined in
 
-[_internal/classes/faction/_base.ts:170](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/faction/_base.ts#L170)
+[_internal/classes/faction/_base.ts:173](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/faction/_base.ts#L173)

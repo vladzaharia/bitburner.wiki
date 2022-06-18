@@ -169,7 +169,7 @@ Largest rep cost of the augmentations offered.
 
 #### Defined in
 
-[_internal/classes/focus/factions.ts:150](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/factions.ts#L150)
+[_internal/classes/focus/factions.ts:151](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/factions.ts#L151)
 
 ___
 
@@ -193,7 +193,7 @@ The augmentations which aren't purchased.
 
 #### Defined in
 
-[_internal/classes/focus/factions.ts:133](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/factions.ts#L133)
+[_internal/classes/focus/factions.ts:134](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/factions.ts#L134)
 
 ___
 

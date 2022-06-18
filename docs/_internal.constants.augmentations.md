@@ -33,4 +33,4 @@ All augmenatations, as an object.
 
 #### Defined in
 
-[_internal/constants/augmentations.ts:1737](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/constants/augmentations.ts#L1737)
+[_internal/constants/augmentations.ts:1795](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/constants/augmentations.ts#L1795)
