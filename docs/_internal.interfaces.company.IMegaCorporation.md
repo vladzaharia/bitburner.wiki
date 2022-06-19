@@ -20,6 +20,7 @@ A company with a faction.
 - [hostname](../wiki/_internal.interfaces.company.IMegaCorporation#hostname)
 - [location](../wiki/_internal.interfaces.company.IMegaCorporation#location)
 - [name](../wiki/_internal.interfaces.company.IMegaCorporation#name)
+- [positions](../wiki/_internal.interfaces.company.IMegaCorporation#positions)
 
 ## Properties
 
@@ -38,7 +39,7 @@ Faction-specific information for this company.
 
 #### Defined in
 
-[_internal/interfaces/company.d.ts:28](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/company.d.ts#L28)
+[_internal/interfaces/company.d.ts:30](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/company.d.ts#L30)
 
 ___
 
@@ -54,7 +55,7 @@ Hostname of the server, if available.
 
 #### Defined in
 
-[_internal/interfaces/company.d.ts:19](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/company.d.ts#L19)
+[_internal/interfaces/company.d.ts:21](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/company.d.ts#L21)
 
 ___
 
@@ -87,3 +88,17 @@ Name of the company.
 #### Defined in
 
 [_internal/interfaces/company.d.ts:13](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/company.d.ts#L13)
+
+___
+
+### positions
+
+• **positions**: [`Positions`](../wiki/_internal.types.positions#positions)[]
+
+#### Inherited from
+
+[ICompany](../wiki/_internal.interfaces.company.ICompany).[positions](../wiki/_internal.interfaces.company.ICompany#positions)
+
+#### Defined in
+
+[_internal/interfaces/company.d.ts:18](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/company.d.ts#L18)

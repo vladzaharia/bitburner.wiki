@@ -19,6 +19,7 @@ A company that can be worked at.
 - [hostname](../wiki/_internal.interfaces.company.ICompany#hostname)
 - [location](../wiki/_internal.interfaces.company.ICompany#location)
 - [name](../wiki/_internal.interfaces.company.ICompany#name)
+- [positions](../wiki/_internal.interfaces.company.ICompany#positions)
 
 ## Properties
 
@@ -30,7 +31,7 @@ Hostname of the server, if available.
 
 #### Defined in
 
-[_internal/interfaces/company.d.ts:19](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/company.d.ts#L19)
+[_internal/interfaces/company.d.ts:21](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/company.d.ts#L21)
 
 ___
 
@@ -55,3 +56,13 @@ Name of the company.
 #### Defined in
 
 [_internal/interfaces/company.d.ts:13](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/company.d.ts#L13)
+
+___
+
+### positions
+
+• **positions**: [`Positions`](../wiki/_internal.types.positions#positions)[]
+
+#### Defined in
+
+[_internal/interfaces/company.d.ts:18](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/company.d.ts#L18)

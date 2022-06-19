@@ -120,7 +120,7 @@ Whether the hostname is a worker or other host.
 
 #### Defined in
 
-[_internal/classes/scanner.ts:186](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/scanner.ts#L186)
+[_internal/classes/scanner.ts:188](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/scanner.ts#L188)
 
 ___
 
@@ -145,7 +145,7 @@ Host object for `hostname`, after it is updated.
 
 #### Defined in
 
-[_internal/classes/scanner.ts:132](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/scanner.ts#L132)
+[_internal/classes/scanner.ts:134](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/scanner.ts#L134)
 
 ___
 
@@ -181,7 +181,7 @@ Current list of workers.
 
 #### Defined in
 
-[_internal/classes/scanner.ts:169](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/scanner.ts#L169)
+[_internal/classes/scanner.ts:171](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/scanner.ts#L171)
 
 ___
 

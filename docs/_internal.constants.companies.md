@@ -18,7 +18,7 @@ All companies in the game.
 
 #### Defined in
 
-[_internal/constants/companies.ts:113](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/constants/companies.ts#L113)
+[_internal/constants/companies.ts:167](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/constants/companies.ts#L167)
 
 ___
 
@@ -34,7 +34,7 @@ All companies, as an object.
 
 #### Defined in
 
-[_internal/constants/companies.ts:233](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/constants/companies.ts#L233)
+[_internal/constants/companies.ts:381](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/constants/companies.ts#L381)
 
 ___
 
@@ -46,4 +46,4 @@ All MegaCorporations (companies with factions) in the game.
 
 #### Defined in
 
-[_internal/constants/companies.ts:6](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/constants/companies.ts#L6)
+[_internal/constants/companies.ts:14](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/constants/companies.ts#L14)
