@@ -18,6 +18,7 @@ Focusable managing the creation of new programs.
 
 ### Properties
 
+- [\_focusTime](../wiki/_internal.classes.focus.programs.ProgramFocusable#_focustime)
 - [\_ns](../wiki/_internal.classes.focus.programs.ProgramFocusable#_ns)
 - [name](../wiki/_internal.classes.focus.programs.ProgramFocusable#name)
 
@@ -52,9 +53,21 @@ Creates a focuser that manages program creation.
 
 #### Defined in
 
-[_internal/classes/focus/programs.ts:19](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/programs.ts#L19)
+[_internal/classes/focus/programs.ts:22](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/programs.ts#L22)
 
 ## Properties
+
+### \_focusTime
+
+• `Private` **\_focusTime**: `undefined` \| `number`
+
+Internal focus store.
+
+#### Defined in
+
+[_internal/classes/focus/programs.ts:13](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/programs.ts#L13)
+
+___
 
 ### \_ns
 
@@ -112,7 +125,7 @@ Whether the program exists on disk.
 
 #### Defined in
 
-[_internal/classes/focus/programs.ts:79](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/programs.ts#L79)
+[_internal/classes/focus/programs.ts:93](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/programs.ts#L93)
 
 ___
 
@@ -134,7 +147,7 @@ Time to sleep if a program was executed, false otherwise.
 
 #### Defined in
 
-[_internal/classes/focus/programs.ts:48](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/programs.ts#L48)
+[_internal/classes/focus/programs.ts:51](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/programs.ts#L51)
 
 ___
 
@@ -156,7 +169,7 @@ Whether we can currently create any program.
 
 #### Defined in
 
-[_internal/classes/focus/programs.ts:39](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/programs.ts#L39)
+[_internal/classes/focus/programs.ts:42](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/programs.ts#L42)
 
 ___
 
@@ -186,21 +199,21 @@ ___
 
 ▸ **getFocusTime**(): `number`
 
-Get time needed for task, defaults to `this._sleepTime`.
+Get time to focus, if set by program.
 
 #### Returns
 
 `number`
 
-The time to sleep before running the manager again.
+Time to focus, set by program or default.
 
-#### Inherited from
+#### Overrides
 
 [BaseFocusable](../wiki/_internal.classes.focus._base.BaseFocusable).[getFocusTime](../wiki/_internal.classes.focus._base.BaseFocusable#getfocustime)
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:92](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L92)
+[_internal/classes/focus/programs.ts:80](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/programs.ts#L80)
 
 ___
 
@@ -222,7 +235,7 @@ The priority of the action.
 
 #### Defined in
 
-[_internal/classes/focus/programs.ts:28](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/programs.ts#L28)
+[_internal/classes/focus/programs.ts:31](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/programs.ts#L31)
 
 ___
 
@@ -244,4 +257,4 @@ True if this can run in the background, False if it needs to be in the foregroun
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:83](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L83)
+[_internal/classes/focus/_base.ts:88](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L88)

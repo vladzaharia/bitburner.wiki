@@ -149,7 +149,7 @@ Not applicable to the FocusManager.
 
 #### Defined in
 
-[_internal/classes/focus/_manager.ts:89](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_manager.ts#L89)
+[_internal/classes/focus/_manager.ts:90](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_manager.ts#L90)
 
 ___
 
@@ -169,7 +169,7 @@ Not applicable to the FocusManager.
 
 #### Defined in
 
-[_internal/classes/focus/_manager.ts:75](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_manager.ts#L75)
+[_internal/classes/focus/_manager.ts:76](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_manager.ts#L76)
 
 ___
 
@@ -211,4 +211,4 @@ Not applicable to the FocusManager.
 
 #### Defined in
 
-[_internal/classes/focus/_manager.ts:82](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_manager.ts#L82)
+[_internal/classes/focus/_manager.ts:83](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_manager.ts#L83)

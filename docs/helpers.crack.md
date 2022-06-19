@@ -91,4 +91,4 @@ Port openers available.
 
 #### Defined in
 
-[helpers/crack.ts:63](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/crack.ts#L63)
+[helpers/crack.ts:64](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/crack.ts#L64)

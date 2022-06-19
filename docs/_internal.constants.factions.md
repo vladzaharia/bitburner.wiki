@@ -33,4 +33,4 @@ All factions, as an object.
 
 #### Defined in
 
-[_internal/constants/factions.ts:152](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/constants/factions.ts#L152)
+[_internal/constants/factions.ts:169](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/constants/factions.ts#L169)

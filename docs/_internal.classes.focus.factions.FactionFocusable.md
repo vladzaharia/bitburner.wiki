@@ -28,6 +28,7 @@ Focusable managing working for factions.
 - [\_getFocusableFactions](../wiki/_internal.classes.focus.factions.FactionFocusable#_getfocusablefactions)
 - [\_getMaxAugmentationRep](../wiki/_internal.classes.focus.factions.FactionFocusable#_getmaxaugmentationrep)
 - [\_getNeededAugmentations](../wiki/_internal.classes.focus.factions.FactionFocusable#_getneededaugmentations)
+- [\_getReachableNeededAugmentations](../wiki/_internal.classes.focus.factions.FactionFocusable#_getreachableneededaugmentations)
 - [canFocus](../wiki/_internal.classes.focus.factions.FactionFocusable#canfocus)
 - [focus](../wiki/_internal.classes.focus.factions.FactionFocusable#focus)
 - [getFocusTime](../wiki/_internal.classes.focus.factions.FactionFocusable#getfocustime)
@@ -169,7 +170,7 @@ Largest rep cost of the augmentations offered.
 
 #### Defined in
 
-[_internal/classes/focus/factions.ts:151](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/factions.ts#L151)
+[_internal/classes/focus/factions.ts:170](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/factions.ts#L170)
 
 ___
 
@@ -178,6 +179,30 @@ ___
 ▸ `Private` **_getNeededAugmentations**(`faction`): [`Augmentations`](../wiki/_internal.types.augmentations#augmentations)[]
 
 Gets unpurchased augmentations for `faction`.
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `faction` | [`IFaction`](../wiki/_internal.interfaces.faction.IFaction) | The faction to check. |
+
+#### Returns
+
+[`Augmentations`](../wiki/_internal.types.augmentations#augmentations)[]
+
+The augmentations which aren't purchased.
+
+#### Defined in
+
+[_internal/classes/focus/factions.ts:153](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/factions.ts#L153)
+
+___
+
+### \_getReachableNeededAugmentations
+
+▸ `Private` **_getReachableNeededAugmentations**(`faction`): [`Augmentations`](../wiki/_internal.types.augmentations#augmentations)[]
+
+Gets unpurchased augmentations for `faction` that are within reach.
 
 #### Parameters
 
@@ -261,7 +286,7 @@ The time to sleep before running the manager again.
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:92](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L92)
+[_internal/classes/focus/_base.ts:97](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L97)
 
 ___
 
@@ -305,4 +330,4 @@ True if this can run in the background, False if it needs to be in the foregroun
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:83](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L83)
+[_internal/classes/focus/_base.ts:88](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L88)

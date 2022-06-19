@@ -33,4 +33,4 @@ All cities, as an object.
 
 #### Defined in
 
-[_internal/constants/cities.ts:72](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/constants/cities.ts#L72)
+[_internal/constants/cities.ts:78](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/constants/cities.ts#L78)

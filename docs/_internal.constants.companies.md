@@ -18,7 +18,7 @@ All companies in the game.
 
 #### Defined in
 
-[_internal/constants/companies.ts:103](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/constants/companies.ts#L103)
+[_internal/constants/companies.ts:113](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/constants/companies.ts#L113)
 
 ___
 
@@ -34,7 +34,7 @@ All companies, as an object.
 
 #### Defined in
 
-[_internal/constants/companies.ts:223](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/constants/companies.ts#L223)
+[_internal/constants/companies.ts:233](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/constants/companies.ts#L233)
 
 ___
 

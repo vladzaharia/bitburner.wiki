@@ -37,6 +37,7 @@
 - [\_internal/types/hacknet](../wiki/_internal.types.hacknet)
 - [\_internal/types/programs](../wiki/_internal.types.programs)
 - [\_internal/types/scanner](../wiki/_internal.types.scanner)
+- [\_internal/types/work](../wiki/_internal.types.work)
 - [helpers/crack](../wiki/helpers.crack)
 - [helpers/discover](../wiki/helpers.discover)
 - [helpers/exec](../wiki/helpers.exec)

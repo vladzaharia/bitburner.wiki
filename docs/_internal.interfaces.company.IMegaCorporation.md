@@ -34,10 +34,11 @@ Faction-specific information for this company.
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `requirements` | [`IFactionRequirements`](../wiki/_internal.interfaces.requirements.IFactionRequirements) | The requirements to gain an invitation to this faction. |
+| `workOffered` | [`WorkTypes`](../wiki/_internal.types.work#worktypes)[] | Types of work offered by this faction. |
 
 #### Defined in
 
-[_internal/interfaces/company.d.ts:26](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/company.d.ts#L26)
+[_internal/interfaces/company.d.ts:28](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/company.d.ts#L28)
 
 ___
 
@@ -53,7 +54,7 @@ Hostname of the server, if available.
 
 #### Defined in
 
-[_internal/interfaces/company.d.ts:17](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/company.d.ts#L17)
+[_internal/interfaces/company.d.ts:19](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/company.d.ts#L19)
 
 ___
 
@@ -69,7 +70,7 @@ City the company is located in.
 
 #### Defined in
 
-[_internal/interfaces/company.d.ts:14](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/company.d.ts#L14)
+[_internal/interfaces/company.d.ts:16](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/company.d.ts#L16)
 
 ___
 
@@ -85,4 +86,4 @@ Name of the company.
 
 #### Defined in
 
-[_internal/interfaces/company.d.ts:11](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/company.d.ts#L11)
+[_internal/interfaces/company.d.ts:13](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/company.d.ts#L13)

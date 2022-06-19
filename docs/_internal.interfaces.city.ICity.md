@@ -27,10 +27,11 @@ Faction-specific information for this city.
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `requirements` | [`IFactionRequirements`](../wiki/_internal.interfaces.requirements.IFactionRequirements) | The requirements to gain an invitation to this faction. |
+| `workOffered` | [`WorkTypes`](../wiki/_internal.types.work#worktypes)[] | Types of work offered by this faction. |
 
 #### Defined in
 
-[_internal/interfaces/city.d.ts:16](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/city.d.ts#L16)
+[_internal/interfaces/city.d.ts:17](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/city.d.ts#L17)
 
 ___
 
@@ -42,7 +43,7 @@ The name of the city.
 
 #### Defined in
 
-[_internal/interfaces/city.d.ts:10](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/city.d.ts#L10)
+[_internal/interfaces/city.d.ts:11](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/city.d.ts#L11)
 
 ___
 
@@ -54,4 +55,4 @@ The enemies this city has.
 
 #### Defined in
 
-[_internal/interfaces/city.d.ts:13](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/city.d.ts#L13)
+[_internal/interfaces/city.d.ts:14](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/city.d.ts#L14)

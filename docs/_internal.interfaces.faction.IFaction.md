@@ -16,6 +16,7 @@ A faction and its requirements.
 
 - [name](../wiki/_internal.interfaces.faction.IFaction#name)
 - [requirements](../wiki/_internal.interfaces.faction.IFaction#requirements)
+- [workOffered](../wiki/_internal.interfaces.faction.IFaction#workoffered)
 
 ## Properties
 
@@ -27,7 +28,7 @@ The faction name.
 
 #### Defined in
 
-[_internal/interfaces/faction.d.ts:13](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/faction.d.ts#L13)
+[_internal/interfaces/faction.d.ts:14](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/faction.d.ts#L14)
 
 ___
 
@@ -39,4 +40,16 @@ The requirements to gain an invitation to this faction.
 
 #### Defined in
 
-[_internal/interfaces/faction.d.ts:16](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/faction.d.ts#L16)
+[_internal/interfaces/faction.d.ts:17](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/faction.d.ts#L17)
+
+___
+
+### workOffered
+
+• **workOffered**: [`WorkTypes`](../wiki/_internal.types.work#worktypes)[]
+
+Types of work offered by this faction.
+
+#### Defined in
+
+[_internal/interfaces/faction.d.ts:20](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/faction.d.ts#L20)

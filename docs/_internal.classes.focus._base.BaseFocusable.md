@@ -131,7 +131,7 @@ Whether the focus action was successful.
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:102](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L102)
+[_internal/classes/focus/_base.ts:107](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L107)
 
 ___
 
@@ -195,7 +195,7 @@ The time to sleep before running the manager again.
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:92](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L92)
+[_internal/classes/focus/_base.ts:97](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L97)
 
 ___
 
@@ -239,4 +239,4 @@ True if this can run in the background, False if it needs to be in the foregroun
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:83](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L83)
+[_internal/classes/focus/_base.ts:88](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L88)
