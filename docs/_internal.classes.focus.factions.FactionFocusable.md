@@ -56,7 +56,7 @@ Creates a focuser that manages faction focus.
 
 #### Defined in
 
-[_internal/classes/focus/factions.ts:35](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/factions.ts#L35)
+[_internal/classes/focus/factions.ts:36](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/factions.ts#L36)
 
 ## Properties
 
@@ -72,7 +72,7 @@ The Netscript object.
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:15](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L15)
+[_internal/classes/focus/_base.ts:16](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L16)
 
 ___
 
@@ -88,7 +88,7 @@ The name of the focusable.
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:12](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L12)
+[_internal/classes/focus/_base.ts:13](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L13)
 
 ## Methods
 
@@ -110,7 +110,7 @@ Whether the focus action was successful.
 
 #### Defined in
 
-[_internal/classes/focus/factions.ts:54](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/factions.ts#L54)
+[_internal/classes/focus/factions.ts:55](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/factions.ts#L55)
 
 ___
 
@@ -128,7 +128,7 @@ Faction with the most augmentations available.
 
 #### Defined in
 
-[_internal/classes/focus/factions.ts:68](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/factions.ts#L68)
+[_internal/classes/focus/factions.ts:69](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/factions.ts#L69)
 
 ___
 
@@ -146,7 +146,7 @@ All Factions which which are accepted and have rep needed to purchase augmentati
 
 #### Defined in
 
-[_internal/classes/focus/factions.ts:117](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/factions.ts#L117)
+[_internal/classes/focus/factions.ts:118](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/factions.ts#L118)
 
 ___
 
@@ -170,7 +170,7 @@ Largest rep cost of the augmentations offered.
 
 #### Defined in
 
-[_internal/classes/focus/factions.ts:170](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/factions.ts#L170)
+[_internal/classes/focus/factions.ts:171](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/factions.ts#L171)
 
 ___
 
@@ -194,7 +194,7 @@ The augmentations which aren't purchased.
 
 #### Defined in
 
-[_internal/classes/focus/factions.ts:153](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/factions.ts#L153)
+[_internal/classes/focus/factions.ts:154](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/factions.ts#L154)
 
 ___
 
@@ -218,7 +218,7 @@ The augmentations which aren't purchased.
 
 #### Defined in
 
-[_internal/classes/focus/factions.ts:134](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/factions.ts#L134)
+[_internal/classes/focus/factions.ts:135](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/factions.ts#L135)
 
 ___
 
@@ -242,7 +242,7 @@ Whether the user has factions with augmentations available and rep needed.
 
 #### Defined in
 
-[_internal/classes/focus/factions.ts:45](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/factions.ts#L45)
+[_internal/classes/focus/factions.ts:46](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/factions.ts#L46)
 
 ___
 
@@ -264,7 +264,7 @@ Executes a focus action, returning a predefined sleep time.
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:60](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L60)
+[_internal/classes/focus/_base.ts:61](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L61)
 
 ___
 
@@ -286,7 +286,7 @@ The time to sleep before running the manager again.
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:97](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L97)
+[_internal/classes/focus/_base.ts:98](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L98)
 
 ___
 
@@ -308,7 +308,7 @@ Current priority, with 0 being the highest.
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:44](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L44)
+[_internal/classes/focus/_base.ts:45](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L45)
 
 ___
 
@@ -330,4 +330,4 @@ True if this can run in the background, False if it needs to be in the foregroun
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:88](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L88)
+[_internal/classes/focus/_base.ts:89](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L89)

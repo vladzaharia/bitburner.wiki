@@ -1,0 +1,214 @@
+# Class: TemplateFocusable
+
+[_internal/classes/focus/_tmpl](../wiki/_internal.classes.focus._tmpl).TemplateFocusable
+
+Focusable managing <>.
+
+## Hierarchy
+
+- [`BaseFocusable`](../wiki/_internal.classes.focus._base.BaseFocusable)
+
+  ↳ **`TemplateFocusable`**
+
+## Table of contents
+
+### Constructors
+
+- [constructor](../wiki/_internal.classes.focus._tmpl.TemplateFocusable#constructor)
+
+### Properties
+
+- [\_ns](../wiki/_internal.classes.focus._tmpl.TemplateFocusable#_ns)
+- [name](../wiki/_internal.classes.focus._tmpl.TemplateFocusable#name)
+
+### Methods
+
+- [\_focus](../wiki/_internal.classes.focus._tmpl.TemplateFocusable#_focus)
+- [canFocus](../wiki/_internal.classes.focus._tmpl.TemplateFocusable#canfocus)
+- [focus](../wiki/_internal.classes.focus._tmpl.TemplateFocusable#focus)
+- [getFocusTime](../wiki/_internal.classes.focus._tmpl.TemplateFocusable#getfocustime)
+- [getPriority](../wiki/_internal.classes.focus._tmpl.TemplateFocusable#getpriority)
+- [shouldRunInBackground](../wiki/_internal.classes.focus._tmpl.TemplateFocusable#shouldruninbackground)
+
+## Constructors
+
+### constructor
+
+• **new TemplateFocusable**(`ns`, `priority?`)
+
+Creates a focuser that manages <>.
+
+#### Parameters
+
+| Name | Type | Default value | Description |
+| :------ | :------ | :------ | :------ |
+| `ns` | `NS` | `undefined` | The Netscript object. |
+| `priority` | `number` | `Infinity` | Priority this focuser should run at, defaults to `<>`. |
+
+#### Overrides
+
+[BaseFocusable](../wiki/_internal.classes.focus._base.BaseFocusable).[constructor](../wiki/_internal.classes.focus._base.BaseFocusable#constructor)
+
+#### Defined in
+
+[_internal/classes/focus/_tmpl.ts:18](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_tmpl.ts#L18)
+
+## Properties
+
+### \_ns
+
+• `Protected` **\_ns**: `NS`
+
+The Netscript object.
+
+#### Inherited from
+
+[BaseFocusable](../wiki/_internal.classes.focus._base.BaseFocusable).[_ns](../wiki/_internal.classes.focus._base.BaseFocusable#_ns)
+
+#### Defined in
+
+[_internal/classes/focus/_base.ts:16](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L16)
+
+___
+
+### name
+
+• **name**: `string`
+
+The name of the focusable.
+
+#### Inherited from
+
+[BaseFocusable](../wiki/_internal.classes.focus._base.BaseFocusable).[name](../wiki/_internal.classes.focus._base.BaseFocusable#name)
+
+#### Defined in
+
+[_internal/classes/focus/_base.ts:13](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L13)
+
+## Methods
+
+### \_focus
+
+▸ `Protected` **_focus**(): `boolean`
+
+Execute focus using `ns.singularity`, must be implemented by subclass.
+
+#### Returns
+
+`boolean`
+
+Whether the focus action was successful.
+
+#### Overrides
+
+[BaseFocusable](../wiki/_internal.classes.focus._base.BaseFocusable).[_focus](../wiki/_internal.classes.focus._base.BaseFocusable#_focus)
+
+#### Defined in
+
+[_internal/classes/focus/_tmpl.ts:30](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_tmpl.ts#L30)
+
+___
+
+### canFocus
+
+▸ **canFocus**(): `boolean`
+
+#### Returns
+
+`boolean`
+
+#### Overrides
+
+[BaseFocusable](../wiki/_internal.classes.focus._base.BaseFocusable).[canFocus](../wiki/_internal.classes.focus._base.BaseFocusable#canfocus)
+
+#### Defined in
+
+[_internal/classes/focus/_tmpl.ts:26](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_tmpl.ts#L26)
+
+___
+
+### focus
+
+▸ **focus**(): `number`
+
+Executes a focus action, returning a predefined sleep time.
+
+#### Returns
+
+`number`
+
+`_sleepTime` if successful, -1 otherwise.
+
+#### Inherited from
+
+[BaseFocusable](../wiki/_internal.classes.focus._base.BaseFocusable).[focus](../wiki/_internal.classes.focus._base.BaseFocusable#focus)
+
+#### Defined in
+
+[_internal/classes/focus/_base.ts:61](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L61)
+
+___
+
+### getFocusTime
+
+▸ **getFocusTime**(): `number`
+
+Get time needed for task, defaults to `this._sleepTime`.
+
+#### Returns
+
+`number`
+
+The time to sleep before running the manager again.
+
+#### Overrides
+
+[BaseFocusable](../wiki/_internal.classes.focus._base.BaseFocusable).[getFocusTime](../wiki/_internal.classes.focus._base.BaseFocusable#getfocustime)
+
+#### Defined in
+
+[_internal/classes/focus/_tmpl.ts:38](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_tmpl.ts#L38)
+
+___
+
+### getPriority
+
+▸ **getPriority**(): `number`
+
+Gets the current priority of the focusable action.
+
+#### Returns
+
+`number`
+
+Current priority, with 0 being the highest.
+
+#### Overrides
+
+[BaseFocusable](../wiki/_internal.classes.focus._base.BaseFocusable).[getPriority](../wiki/_internal.classes.focus._base.BaseFocusable#getpriority)
+
+#### Defined in
+
+[_internal/classes/focus/_tmpl.ts:22](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_tmpl.ts#L22)
+
+___
+
+### shouldRunInBackground
+
+▸ **shouldRunInBackground**(): `boolean`
+
+Checks if the action should run in the background, defaults to if priority is > 50.
+
+#### Returns
+
+`boolean`
+
+True if this can run in the background, False if it needs to be in the foreground.
+
+#### Overrides
+
+[BaseFocusable](../wiki/_internal.classes.focus._base.BaseFocusable).[shouldRunInBackground](../wiki/_internal.classes.focus._base.BaseFocusable#shouldruninbackground)
+
+#### Defined in
+
+[_internal/classes/focus/_tmpl.ts:34](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_tmpl.ts#L34)

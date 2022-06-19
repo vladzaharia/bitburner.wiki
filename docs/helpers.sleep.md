@@ -4,6 +4,7 @@
 
 ### Functions
 
+- [getHumanDuration](../wiki/helpers.sleep#gethumanduration)
 - [sleep](../wiki/helpers.sleep#sleep)
 
 ## Importable
@@ -35,3 +36,25 @@ Always returns true
 #### Defined in
 
 [helpers/sleep.ts:13](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/sleep.ts#L13)
+
+## Other
+
+### getHumanDuration
+
+▸ **getHumanDuration**(`duration`): `string`
+
+Converts a duration in ms to a human readable string like "1 hour".
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `duration` | `number` | Duration to convert, in ms. |
+
+#### Returns
+
+`string`
+
+#### Defined in
+
+[helpers/sleep.ts:34](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/sleep.ts#L34)
