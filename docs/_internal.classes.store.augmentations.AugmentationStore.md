@@ -112,7 +112,7 @@ Whether the parameters are valid.
 
 #### Defined in
 
-[_internal/classes/store/augmentations.ts:170](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/augmentations.ts#L170)
+[_internal/classes/store/augmentations.ts:174](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/augmentations.ts#L174)
 
 ___
 
@@ -136,7 +136,7 @@ True if user has enough rep, false otherwise.
 
 #### Defined in
 
-[_internal/classes/store/augmentations.ts:182](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/augmentations.ts#L182)
+[_internal/classes/store/augmentations.ts:186](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/augmentations.ts#L186)
 
 ___
 

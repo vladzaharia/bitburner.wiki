@@ -17,13 +17,13 @@ All companies, including MegaCorporations.
 
 #### Defined in
 
-[_internal/types/companies.ts:19](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/types/companies.ts#L19)
+[_internal/types/companies.ts:20](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/types/companies.ts#L20)
 
 ___
 
 ### MegaCorporations
 
-Ƭ **MegaCorporations**: ``"ECorp"`` \| ``"MegaCorp"`` \| ``"KuaiGong International"`` \| ``"Four Sigma"`` \| ``"NWO"`` \| ``"Blade Industries"`` \| ``"OmniTek Incorporated"`` \| ``"Bachman & Associates"`` \| ``"Clarke Incorporated"`` \| ``"Fulcrum Secret Technologies"``
+Ƭ **MegaCorporations**: ``"ECorp"`` \| ``"MegaCorp"`` \| ``"KuaiGong International"`` \| ``"Four Sigma"`` \| ``"NWO"`` \| ``"Blade Industries"`` \| ``"OmniTek Incorporated"`` \| ``"Bachman & Associates"`` \| ``"Clarke Incorporated"`` \| ``"Fulcrum Secret Technologies"`` \| ``"Fulcrum Technologies"``
 
 All MegaCorporations (companies w/ factions)
 

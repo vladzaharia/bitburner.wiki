@@ -55,7 +55,7 @@ Creates a focuser that manages training stats.
 
 #### Defined in
 
-[_internal/classes/focus/train.ts:25](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/train.ts#L25)
+[_internal/classes/focus/train.ts:26](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/train.ts#L26)
 
 ## Properties
 
@@ -67,7 +67,7 @@ Manager of factions
 
 #### Defined in
 
-[_internal/classes/focus/train.ts:16](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/train.ts#L16)
+[_internal/classes/focus/train.ts:17](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/train.ts#L17)
 
 ___
 
@@ -83,7 +83,7 @@ The Netscript object.
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:16](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L16)
+[_internal/classes/focus/_base.ts:17](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L17)
 
 ___
 
@@ -99,7 +99,7 @@ The name of the focusable.
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:13](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L13)
+[_internal/classes/focus/_base.ts:14](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L14)
 
 ## Methods
 
@@ -123,7 +123,7 @@ True if player meets requirement with all stats, false otherwise.
 
 #### Defined in
 
-[_internal/classes/focus/train.ts:143](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/train.ts#L143)
+[_internal/classes/focus/train.ts:160](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/train.ts#L160)
 
 ___
 
@@ -145,7 +145,7 @@ True if the focus was successful, false otherwise.
 
 #### Defined in
 
-[_internal/classes/focus/train.ts:48](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/train.ts#L48)
+[_internal/classes/focus/train.ts:65](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/train.ts#L65)
 
 ___
 
@@ -163,7 +163,7 @@ All factions which have combat requirement higher than current stats, sorted by 
 
 #### Defined in
 
-[_internal/classes/focus/train.ts:104](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/train.ts#L104)
+[_internal/classes/focus/train.ts:121](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/train.ts#L121)
 
 ___
 
@@ -181,7 +181,7 @@ All factions which have hacking requirement higher than current stats, sorted by
 
 #### Defined in
 
-[_internal/classes/focus/train.ts:123](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/train.ts#L123)
+[_internal/classes/focus/train.ts:140](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/train.ts#L140)
 
 ___
 
@@ -203,7 +203,7 @@ True if there's a faction which requires more combat or hacking experience.
 
 #### Defined in
 
-[_internal/classes/focus/train.ts:36](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/train.ts#L36)
+[_internal/classes/focus/train.ts:53](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/train.ts#L53)
 
 ___
 
@@ -225,7 +225,7 @@ Executes a focus action, returning a predefined sleep time.
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:61](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L61)
+[_internal/classes/focus/_base.ts:62](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L62)
 
 ___
 
@@ -247,7 +247,7 @@ The time to sleep before running the manager again.
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:94](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L94)
+[_internal/classes/focus/_base.ts:95](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L95)
 
 ___
 
@@ -255,21 +255,21 @@ ___
 
 ▸ **getPriority**(): `number`
 
-Gets the current priority of the focusable action.
+Returns priority 5 if multipliers make working within reach, default otherwise.
 
 #### Returns
 
 `number`
 
-Current priority, with 0 being the highest.
+Priority for task.
 
-#### Inherited from
+#### Overrides
 
 [BaseFocusable](../wiki/_internal.classes.focus._base.BaseFocusable).[getPriority](../wiki/_internal.classes.focus._base.BaseFocusable#getpriority)
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:45](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L45)
+[_internal/classes/focus/train.ts:37](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/train.ts#L37)
 
 ___
 
@@ -291,4 +291,4 @@ True if this can run in the background, False if it needs to be in the foregroun
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:80](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L80)
+[_internal/classes/focus/_base.ts:81](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L81)

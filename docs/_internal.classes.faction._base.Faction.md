@@ -46,7 +46,7 @@ Create a new faction from an `IFaction` or faction name.
 
 #### Defined in
 
-[_internal/classes/faction/_base.ts:30](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/faction/_base.ts#L30)
+[_internal/classes/faction/_base.ts:29](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/faction/_base.ts#L29)
 
 ## Properties
 
@@ -58,7 +58,7 @@ The faction this represents
 
 #### Defined in
 
-[_internal/classes/faction/_base.ts:21](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/faction/_base.ts#L21)
+[_internal/classes/faction/_base.ts:20](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/faction/_base.ts#L20)
 
 ___
 
@@ -70,7 +70,7 @@ The Netscript object.
 
 #### Defined in
 
-[_internal/classes/faction/_base.ts:18](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/faction/_base.ts#L18)
+[_internal/classes/faction/_base.ts:17](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/faction/_base.ts#L17)
 
 ## Methods
 
@@ -88,7 +88,7 @@ Checks if faction requirements are met.
 
 #### Defined in
 
-[_internal/classes/faction/_base.ts:66](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/faction/_base.ts#L66)
+[_internal/classes/faction/_base.ts:65](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/faction/_base.ts#L65)
 
 ___
 
@@ -112,7 +112,7 @@ All augmentations offered by this faction.
 
 #### Defined in
 
-[_internal/classes/faction/_base.ts:223](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/faction/_base.ts#L223)
+[_internal/classes/faction/_base.ts:222](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/faction/_base.ts#L222)
 
 ___
 
@@ -138,7 +138,7 @@ Augmentations that are within reach of purchasing.
 
 #### Defined in
 
-[_internal/classes/faction/_base.ts:265](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/faction/_base.ts#L265)
+[_internal/classes/faction/_base.ts:264](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/faction/_base.ts#L264)
 
 ___
 
@@ -156,25 +156,25 @@ The location that we'd need to travel to to get an invitation, `null` if unneede
 
 #### Defined in
 
-[_internal/classes/faction/_base.ts:206](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/faction/_base.ts#L206)
+[_internal/classes/faction/_base.ts:205](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/faction/_base.ts#L205)
 
 ___
 
 ### getName
 
-▸ **getName**(): [`Factions`](../wiki/_internal.types.factions#factions)
+▸ **getName**(): `string`
 
 Get the faction's name.
 
 #### Returns
 
-[`Factions`](../wiki/_internal.types.factions#factions)
+`string`
 
 Faction's name.
 
 #### Defined in
 
-[_internal/classes/faction/_base.ts:46](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/faction/_base.ts#L46)
+[_internal/classes/faction/_base.ts:45](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/faction/_base.ts#L45)
 
 ___
 
@@ -198,7 +198,7 @@ Augmentations that are not already owned.
 
 #### Defined in
 
-[_internal/classes/faction/_base.ts:252](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/faction/_base.ts#L252)
+[_internal/classes/faction/_base.ts:251](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/faction/_base.ts#L251)
 
 ___
 
@@ -216,7 +216,7 @@ Current reputation, as number.
 
 #### Defined in
 
-[_internal/classes/faction/_base.ts:241](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/faction/_base.ts#L241)
+[_internal/classes/faction/_base.ts:240](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/faction/_base.ts#L240)
 
 ___
 
@@ -234,7 +234,7 @@ All augmentations offered by this faction.
 
 #### Defined in
 
-[_internal/classes/faction/_base.ts:232](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/faction/_base.ts#L232)
+[_internal/classes/faction/_base.ts:231](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/faction/_base.ts#L231)
 
 ___
 
@@ -258,7 +258,7 @@ Unique augmentations that are within reach of purchasing.
 
 #### Defined in
 
-[_internal/classes/faction/_base.ts:290](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/faction/_base.ts#L290)
+[_internal/classes/faction/_base.ts:289](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/faction/_base.ts#L289)
 
 ___
 
@@ -282,7 +282,7 @@ True if faction has been joined, false otherwise.
 
 #### Defined in
 
-[_internal/classes/faction/_base.ts:56](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/faction/_base.ts#L56)
+[_internal/classes/faction/_base.ts:55](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/faction/_base.ts#L55)
 
 ___
 
@@ -300,4 +300,4 @@ True if the faction has no enemies or more augmentations available than enemies.
 
 #### Defined in
 
-[_internal/classes/faction/_base.ts:175](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/faction/_base.ts#L175)
+[_internal/classes/faction/_base.ts:174](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/faction/_base.ts#L174)

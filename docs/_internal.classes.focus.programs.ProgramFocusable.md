@@ -45,7 +45,7 @@ Creates a focuser that manages program creation.
 | Name | Type | Default value | Description |
 | :------ | :------ | :------ | :------ |
 | `ns` | `NS` | `undefined` | The Netscript object. |
-| `priority` | `number` | `1` | Priority this focuser should run at, defaults to `1`. |
+| `priority` | `number` | `LOW_PRIORITY` | Priority this focuser should run at, defaults to `1`. |
 
 #### Overrides
 
@@ -53,7 +53,7 @@ Creates a focuser that manages program creation.
 
 #### Defined in
 
-[_internal/classes/focus/programs.ts:23](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/programs.ts#L23)
+[_internal/classes/focus/programs.ts:24](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/programs.ts#L24)
 
 ## Properties
 
@@ -65,7 +65,7 @@ Internal focus store.
 
 #### Defined in
 
-[_internal/classes/focus/programs.ts:14](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/programs.ts#L14)
+[_internal/classes/focus/programs.ts:15](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/programs.ts#L15)
 
 ___
 
@@ -81,7 +81,7 @@ The Netscript object.
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:16](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L16)
+[_internal/classes/focus/_base.ts:17](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L17)
 
 ___
 
@@ -97,7 +97,7 @@ The name of the focusable.
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:13](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L13)
+[_internal/classes/focus/_base.ts:14](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L14)
 
 ## Methods
 
@@ -125,7 +125,7 @@ Whether the program exists on disk.
 
 #### Defined in
 
-[_internal/classes/focus/programs.ts:94](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/programs.ts#L94)
+[_internal/classes/focus/programs.ts:95](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/programs.ts#L95)
 
 ___
 
@@ -147,7 +147,7 @@ Time to sleep if a program was executed, false otherwise.
 
 #### Defined in
 
-[_internal/classes/focus/programs.ts:52](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/programs.ts#L52)
+[_internal/classes/focus/programs.ts:53](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/programs.ts#L53)
 
 ___
 
@@ -169,7 +169,7 @@ Whether we can currently create any program.
 
 #### Defined in
 
-[_internal/classes/focus/programs.ts:43](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/programs.ts#L43)
+[_internal/classes/focus/programs.ts:44](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/programs.ts#L44)
 
 ___
 
@@ -191,7 +191,7 @@ Executes a focus action, returning a predefined sleep time.
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:61](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L61)
+[_internal/classes/focus/_base.ts:62](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L62)
 
 ___
 
@@ -213,7 +213,7 @@ Time to focus, set by program or default.
 
 #### Defined in
 
-[_internal/classes/focus/programs.ts:81](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/programs.ts#L81)
+[_internal/classes/focus/programs.ts:82](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/programs.ts#L82)
 
 ___
 
@@ -235,7 +235,7 @@ The priority of the action.
 
 #### Defined in
 
-[_internal/classes/focus/programs.ts:32](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/programs.ts#L32)
+[_internal/classes/focus/programs.ts:33](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/programs.ts#L33)
 
 ___
 
@@ -257,4 +257,4 @@ True if this can run in the background, False if it needs to be in the foregroun
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:80](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L80)
+[_internal/classes/focus/_base.ts:81](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L81)

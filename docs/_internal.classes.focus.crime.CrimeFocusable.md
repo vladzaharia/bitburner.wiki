@@ -47,7 +47,7 @@ Creates a focuser that manages crime work.
 | Name | Type | Default value | Description |
 | :------ | :------ | :------ | :------ |
 | `ns` | `NS` | `undefined` | The Netscript object. |
-| `priority` | `number` | `50` | Priority this focuser should run at, defaults to `50`. |
+| `priority` | `number` | `150` | Priority this focuser should run at, defaults to `50`. |
 
 #### Overrides
 
@@ -83,7 +83,7 @@ The Netscript object.
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:16](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L16)
+[_internal/classes/focus/_base.ts:17](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L17)
 
 ___
 
@@ -99,7 +99,7 @@ The name of the focusable.
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:13](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L13)
+[_internal/classes/focus/_base.ts:14](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L14)
 
 ## Methods
 
@@ -225,7 +225,7 @@ Executes a focus action, returning a predefined sleep time.
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:61](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L61)
+[_internal/classes/focus/_base.ts:62](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L62)
 
 ___
 
@@ -269,7 +269,7 @@ Current priority, with 0 being the highest.
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:45](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L45)
+[_internal/classes/focus/_base.ts:46](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L46)
 
 ___
 

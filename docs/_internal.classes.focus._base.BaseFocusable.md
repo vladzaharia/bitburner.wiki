@@ -14,6 +14,8 @@ Abstract class handling priority and sleep returns.
 
   ↳ [`TemplateFocusable`](../wiki/_internal.classes.focus._tmpl.TemplateFocusable)
 
+  ↳ [`CompanyFocusable`](../wiki/_internal.classes.focus.companies.CompanyFocusable)
+
   ↳ [`CrimeFocusable`](../wiki/_internal.classes.focus.crime.CrimeFocusable)
 
   ↳ [`FactionFocusable`](../wiki/_internal.classes.focus.factions.FactionFocusable)
@@ -67,7 +69,7 @@ Creates a new focusable action.
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:33](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L33)
+[_internal/classes/focus/_base.ts:34](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L34)
 
 ## Properties
 
@@ -79,7 +81,7 @@ The Netscript object.
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:16](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L16)
+[_internal/classes/focus/_base.ts:17](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L17)
 
 ___
 
@@ -91,7 +93,7 @@ Priority of this focusable.
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:19](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L19)
+[_internal/classes/focus/_base.ts:20](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L20)
 
 ___
 
@@ -103,7 +105,7 @@ Time to sleep after a successful focus event.
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:22](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L22)
+[_internal/classes/focus/_base.ts:23](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L23)
 
 ___
 
@@ -119,7 +121,7 @@ The name of the focusable.
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:13](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L13)
+[_internal/classes/focus/_base.ts:14](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L14)
 
 ## Methods
 
@@ -139,7 +141,7 @@ Whether the focus action was successful.
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:104](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L104)
+[_internal/classes/focus/_base.ts:105](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L105)
 
 ___
 
@@ -159,7 +161,7 @@ ___
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:52](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L52)
+[_internal/classes/focus/_base.ts:53](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L53)
 
 ___
 
@@ -181,7 +183,7 @@ Executes a focus action, returning a predefined sleep time.
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:61](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L61)
+[_internal/classes/focus/_base.ts:62](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L62)
 
 ___
 
@@ -203,7 +205,7 @@ The time to sleep before running the manager again.
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:94](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L94)
+[_internal/classes/focus/_base.ts:95](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L95)
 
 ___
 
@@ -225,7 +227,7 @@ Current priority, with 0 being the highest.
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:45](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L45)
+[_internal/classes/focus/_base.ts:46](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L46)
 
 ___
 
@@ -247,4 +249,4 @@ True if this can run in the background, False if it needs to be in the foregroun
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:80](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L80)
+[_internal/classes/focus/_base.ts:81](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L81)
