@@ -4,6 +4,8 @@
 
 ### Variables
 
+- [DEFAULT\_CHECK\_INTERVAL](../wiki/_internal.constants.focus#default_check_interval)
+- [DEFAULT\_SLEEP\_TIME](../wiki/_internal.constants.focus#default_sleep_time)
 - [HIGH\_PRIORITY](../wiki/_internal.constants.focus#high_priority)
 - [LOWEST\_PRIORITY](../wiki/_internal.constants.focus#lowest_priority)
 - [LOW\_PRIORITY](../wiki/_internal.constants.focus#low_priority)
@@ -11,6 +13,30 @@
 - [TOP\_PRIORITY](../wiki/_internal.constants.focus#top_priority)
 
 ## Variables
+
+### DEFAULT\_CHECK\_INTERVAL
+
+• `Const` **DEFAULT\_CHECK\_INTERVAL**: `number`
+
+Default check interval for soft-sleep, 1 minute.
+
+#### Defined in
+
+[_internal/constants/focus.ts:20](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/constants/focus.ts#L20)
+
+___
+
+### DEFAULT\_SLEEP\_TIME
+
+• `Const` **DEFAULT\_SLEEP\_TIME**: `number`
+
+Default sleep time, 15 minutes.
+
+#### Defined in
+
+[_internal/constants/focus.ts:17](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/constants/focus.ts#L17)
+
+___
 
 ### HIGH\_PRIORITY
 

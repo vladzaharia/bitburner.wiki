@@ -26,6 +26,8 @@ Focusable managing <>.
 - [\_focus](../wiki/_internal.classes.focus._tmpl.TemplateFocusable#_focus)
 - [canFocus](../wiki/_internal.classes.focus._tmpl.TemplateFocusable#canfocus)
 - [focus](../wiki/_internal.classes.focus._tmpl.TemplateFocusable#focus)
+- [getCheckInterval](../wiki/_internal.classes.focus._tmpl.TemplateFocusable#getcheckinterval)
+- [getDetailText](../wiki/_internal.classes.focus._tmpl.TemplateFocusable#getdetailtext)
 - [getFocusTime](../wiki/_internal.classes.focus._tmpl.TemplateFocusable#getfocustime)
 - [getPriority](../wiki/_internal.classes.focus._tmpl.TemplateFocusable#getpriority)
 - [shouldRunInBackground](../wiki/_internal.classes.focus._tmpl.TemplateFocusable#shouldruninbackground)
@@ -67,7 +69,7 @@ The Netscript object.
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:17](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L17)
+[_internal/classes/focus/_base.ts:21](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L21)
 
 ___
 
@@ -83,7 +85,7 @@ The name of the focusable.
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:14](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L14)
+[_internal/classes/focus/_base.ts:18](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L18)
 
 ## Methods
 
@@ -145,7 +147,51 @@ Executes a focus action, returning a predefined sleep time.
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:62](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L62)
+[_internal/classes/focus/_base.ts:76](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L76)
+
+___
+
+### getCheckInterval
+
+▸ **getCheckInterval**(): `number`
+
+Gets how often to check for task completion, defaults to `this._checkInterval`.
+
+#### Returns
+
+`number`
+
+How often to check for task completion.
+
+#### Inherited from
+
+[BaseFocusable](../wiki/_internal.classes.focus._base.BaseFocusable).[getCheckInterval](../wiki/_internal.classes.focus._base.BaseFocusable#getcheckinterval)
+
+#### Defined in
+
+[_internal/classes/focus/_base.ts:118](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L118)
+
+___
+
+### getDetailText
+
+▸ **getDetailText**(): `string`
+
+Returns value from preset field.
+
+#### Returns
+
+`string`
+
+Value of `this._detailField` if set, "" otherwise
+
+#### Inherited from
+
+[BaseFocusable](../wiki/_internal.classes.focus._base.BaseFocusable).[getDetailText](../wiki/_internal.classes.focus._base.BaseFocusable#getdetailtext)
+
+#### Defined in
+
+[_internal/classes/focus/_base.ts:127](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L127)
 
 ___
 

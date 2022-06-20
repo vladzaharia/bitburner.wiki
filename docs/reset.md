@@ -21,6 +21,11 @@ Automatically purchase and install augmentations, or if endgame is available, tr
 run /reset.js
 ```
 
+**`example`** Skip Red Pill check
+```shell
+run /reset.js true
+```
+
 #### Parameters
 
 | Name | Type | Description |
@@ -33,4 +38,4 @@ run /reset.js
 
 #### Defined in
 
-[reset.ts:21](https://github.com/vladzaharia/bitburner/blob/main/src/reset.ts#L21)
+[reset.ts:26](https://github.com/vladzaharia/bitburner/blob/main/src/reset.ts#L26)

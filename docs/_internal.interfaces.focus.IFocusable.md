@@ -17,6 +17,8 @@
 
 - [canFocus](../wiki/_internal.interfaces.focus.IFocusable#canfocus)
 - [focus](../wiki/_internal.interfaces.focus.IFocusable#focus)
+- [getCheckInterval](../wiki/_internal.interfaces.focus.IFocusable#getcheckinterval)
+- [getDetailText](../wiki/_internal.interfaces.focus.IFocusable#getdetailtext)
 - [getFocusTime](../wiki/_internal.interfaces.focus.IFocusable#getfocustime)
 - [getPriority](../wiki/_internal.interfaces.focus.IFocusable#getpriority)
 - [shouldRunInBackground](../wiki/_internal.interfaces.focus.IFocusable#shouldruninbackground)
@@ -68,6 +70,42 @@ The time to sleep if successfully completed, `-1` otherwise.
 #### Defined in
 
 [_internal/interfaces/focus.d.ts:24](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/focus.d.ts#L24)
+
+___
+
+### getCheckInterval
+
+▸ **getCheckInterval**(): `number`
+
+Gets the check time while soft-sleeping.
+
+#### Returns
+
+`number`
+
+How often to check if the task is complete.
+
+#### Defined in
+
+[_internal/interfaces/focus.d.ts:45](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/focus.d.ts#L45)
+
+___
+
+### getDetailText
+
+▸ **getDetailText**(): `string`
+
+Gets the detail text used for text output.
+
+#### Returns
+
+`string`
+
+Text to use for logs and toasts for this focusable.
+
+#### Defined in
+
+[_internal/interfaces/focus.d.ts:52](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/focus.d.ts#L52)
 
 ___
 

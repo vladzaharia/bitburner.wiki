@@ -18,6 +18,7 @@ Focusable managing working for companies.
 
 ### Properties
 
+- [\_currentCompany](../wiki/_internal.classes.focus.companies.CompanyFocusable#_currentcompany)
 - [\_factionManager](../wiki/_internal.classes.focus.companies.CompanyFocusable#_factionmanager)
 - [\_ns](../wiki/_internal.classes.focus.companies.CompanyFocusable#_ns)
 - [name](../wiki/_internal.classes.focus.companies.CompanyFocusable#name)
@@ -28,6 +29,8 @@ Focusable managing working for companies.
 - [\_getUninvitedMegaCorps](../wiki/_internal.classes.focus.companies.CompanyFocusable#_getuninvitedmegacorps)
 - [canFocus](../wiki/_internal.classes.focus.companies.CompanyFocusable#canfocus)
 - [focus](../wiki/_internal.classes.focus.companies.CompanyFocusable#focus)
+- [getCheckInterval](../wiki/_internal.classes.focus.companies.CompanyFocusable#getcheckinterval)
+- [getDetailText](../wiki/_internal.classes.focus.companies.CompanyFocusable#getdetailtext)
 - [getFocusTime](../wiki/_internal.classes.focus.companies.CompanyFocusable#getfocustime)
 - [getPriority](../wiki/_internal.classes.focus.companies.CompanyFocusable#getpriority)
 - [shouldRunInBackground](../wiki/_internal.classes.focus.companies.CompanyFocusable#shouldruninbackground)
@@ -45,7 +48,7 @@ Creates a focuser that manages working for companies.
 | Name | Type | Default value | Description |
 | :------ | :------ | :------ | :------ |
 | `ns` | `NS` | `undefined` | The Netscript object. |
-| `priority` | `number` | `250` | Priority this focuser should run at, defaults to `<>`. |
+| `priority` | `number` | `150` | Priority this focuser should run at, defaults to `<>`. |
 
 #### Overrides
 
@@ -53,9 +56,21 @@ Creates a focuser that manages working for companies.
 
 #### Defined in
 
-[_internal/classes/focus/companies.ts:25](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/companies.ts#L25)
+[_internal/classes/focus/companies.ts:30](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/companies.ts#L30)
 
 ## Properties
+
+### \_currentCompany
+
+• `Private` **\_currentCompany**: `undefined` \| [`Companies`](../wiki/_internal.types.companies#companies)
+
+Current company being worked for.
+
+#### Defined in
+
+[_internal/classes/focus/companies.ts:21](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/companies.ts#L21)
+
+___
 
 ### \_factionManager
 
@@ -65,7 +80,7 @@ Faction manager.
 
 #### Defined in
 
-[_internal/classes/focus/companies.ts:16](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/companies.ts#L16)
+[_internal/classes/focus/companies.ts:18](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/companies.ts#L18)
 
 ___
 
@@ -81,7 +96,7 @@ The Netscript object.
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:17](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L17)
+[_internal/classes/focus/_base.ts:21](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L21)
 
 ___
 
@@ -97,7 +112,7 @@ The name of the focusable.
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:14](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L14)
+[_internal/classes/focus/_base.ts:18](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L18)
 
 ## Methods
 
@@ -105,13 +120,13 @@ The name of the focusable.
 
 ▸ `Protected` **_focus**(): `boolean`
 
-Execute focus using `ns.singularity`, must be implemented by subclass.
+Work for a company, applying if necessary.
 
 #### Returns
 
 `boolean`
 
-Whether the focus action was successful.
+Whether the focus was successful.
 
 #### Overrides
 
@@ -119,7 +134,7 @@ Whether the focus action was successful.
 
 #### Defined in
 
-[_internal/classes/focus/companies.ts:41](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/companies.ts#L41)
+[_internal/classes/focus/companies.ts:59](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/companies.ts#L59)
 
 ___
 
@@ -137,7 +152,7 @@ All megacorps which do not have a faction invite.
 
 #### Defined in
 
-[_internal/classes/focus/companies.ts:93](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/companies.ts#L93)
+[_internal/classes/focus/companies.ts:112](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/companies.ts#L112)
 
 ___
 
@@ -151,13 +166,15 @@ Check if there are any megacorps with unjoined factions.
 
 `boolean`
 
+True if there are megacorps available to focus on.
+
 #### Overrides
 
 [BaseFocusable](../wiki/_internal.classes.focus._base.BaseFocusable).[canFocus](../wiki/_internal.classes.focus._base.BaseFocusable#canfocus)
 
 #### Defined in
 
-[_internal/classes/focus/companies.ts:37](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/companies.ts#L37)
+[_internal/classes/focus/companies.ts:50](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/companies.ts#L50)
 
 ___
 
@@ -179,7 +196,51 @@ Executes a focus action, returning a predefined sleep time.
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:62](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L62)
+[_internal/classes/focus/_base.ts:76](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L76)
+
+___
+
+### getCheckInterval
+
+▸ **getCheckInterval**(): `number`
+
+Gets how often to check for task completion, defaults to `this._checkInterval`.
+
+#### Returns
+
+`number`
+
+How often to check for task completion.
+
+#### Inherited from
+
+[BaseFocusable](../wiki/_internal.classes.focus._base.BaseFocusable).[getCheckInterval](../wiki/_internal.classes.focus._base.BaseFocusable#getcheckinterval)
+
+#### Defined in
+
+[_internal/classes/focus/_base.ts:118](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L118)
+
+___
+
+### getDetailText
+
+▸ **getDetailText**(): `string`
+
+Returns value from preset field.
+
+#### Returns
+
+`string`
+
+Value of `this._detailField` if set, "" otherwise
+
+#### Inherited from
+
+[BaseFocusable](../wiki/_internal.classes.focus._base.BaseFocusable).[getDetailText](../wiki/_internal.classes.focus._base.BaseFocusable#getdetailtext)
+
+#### Defined in
+
+[_internal/classes/focus/_base.ts:127](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L127)
 
 ___
 
@@ -201,7 +262,7 @@ The time to sleep before running the manager again.
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:95](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L95)
+[_internal/classes/focus/_base.ts:109](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L109)
 
 ___
 
@@ -223,7 +284,7 @@ Current priority, with 0 being the highest.
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:46](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L46)
+[_internal/classes/focus/_base.ts:60](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L60)
 
 ___
 
@@ -245,4 +306,4 @@ True if this can run in the background, False if it needs to be in the foregroun
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:81](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L81)
+[_internal/classes/focus/_base.ts:95](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L95)

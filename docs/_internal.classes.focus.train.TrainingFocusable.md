@@ -30,6 +30,8 @@ Focusable managing training stats for faction requirements.
 - [\_getHackingFactions](../wiki/_internal.classes.focus.train.TrainingFocusable#_gethackingfactions)
 - [canFocus](../wiki/_internal.classes.focus.train.TrainingFocusable#canfocus)
 - [focus](../wiki/_internal.classes.focus.train.TrainingFocusable#focus)
+- [getCheckInterval](../wiki/_internal.classes.focus.train.TrainingFocusable#getcheckinterval)
+- [getDetailText](../wiki/_internal.classes.focus.train.TrainingFocusable#getdetailtext)
 - [getFocusTime](../wiki/_internal.classes.focus.train.TrainingFocusable#getfocustime)
 - [getPriority](../wiki/_internal.classes.focus.train.TrainingFocusable#getpriority)
 - [shouldRunInBackground](../wiki/_internal.classes.focus.train.TrainingFocusable#shouldruninbackground)
@@ -83,7 +85,7 @@ The Netscript object.
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:17](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L17)
+[_internal/classes/focus/_base.ts:21](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L21)
 
 ___
 
@@ -99,7 +101,7 @@ The name of the focusable.
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:14](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L14)
+[_internal/classes/focus/_base.ts:18](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L18)
 
 ## Methods
 
@@ -225,7 +227,51 @@ Executes a focus action, returning a predefined sleep time.
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:62](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L62)
+[_internal/classes/focus/_base.ts:76](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L76)
+
+___
+
+### getCheckInterval
+
+▸ **getCheckInterval**(): `number`
+
+Gets how often to check for task completion, defaults to `this._checkInterval`.
+
+#### Returns
+
+`number`
+
+How often to check for task completion.
+
+#### Inherited from
+
+[BaseFocusable](../wiki/_internal.classes.focus._base.BaseFocusable).[getCheckInterval](../wiki/_internal.classes.focus._base.BaseFocusable#getcheckinterval)
+
+#### Defined in
+
+[_internal/classes/focus/_base.ts:118](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L118)
+
+___
+
+### getDetailText
+
+▸ **getDetailText**(): `string`
+
+Returns value from preset field.
+
+#### Returns
+
+`string`
+
+Value of `this._detailField` if set, "" otherwise
+
+#### Inherited from
+
+[BaseFocusable](../wiki/_internal.classes.focus._base.BaseFocusable).[getDetailText](../wiki/_internal.classes.focus._base.BaseFocusable#getdetailtext)
+
+#### Defined in
+
+[_internal/classes/focus/_base.ts:127](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L127)
 
 ___
 
@@ -247,7 +293,7 @@ The time to sleep before running the manager again.
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:95](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L95)
+[_internal/classes/focus/_base.ts:109](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L109)
 
 ___
 
@@ -291,4 +337,4 @@ True if this can run in the background, False if it needs to be in the foregroun
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:81](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L81)
+[_internal/classes/focus/_base.ts:95](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L95)

@@ -18,6 +18,7 @@ Focusable managing working for factions.
 
 ### Properties
 
+- [\_currentFaction](../wiki/_internal.classes.focus.factions.FactionFocusable#_currentfaction)
 - [\_ns](../wiki/_internal.classes.focus.factions.FactionFocusable#_ns)
 - [name](../wiki/_internal.classes.focus.factions.FactionFocusable#name)
 
@@ -32,6 +33,8 @@ Focusable managing working for factions.
 - [\_getReachableNeededAugmentations](../wiki/_internal.classes.focus.factions.FactionFocusable#_getreachableneededaugmentations)
 - [canFocus](../wiki/_internal.classes.focus.factions.FactionFocusable#canfocus)
 - [focus](../wiki/_internal.classes.focus.factions.FactionFocusable#focus)
+- [getCheckInterval](../wiki/_internal.classes.focus.factions.FactionFocusable#getcheckinterval)
+- [getDetailText](../wiki/_internal.classes.focus.factions.FactionFocusable#getdetailtext)
 - [getFocusTime](../wiki/_internal.classes.focus.factions.FactionFocusable#getfocustime)
 - [getPriority](../wiki/_internal.classes.focus.factions.FactionFocusable#getpriority)
 - [shouldRunInBackground](../wiki/_internal.classes.focus.factions.FactionFocusable#shouldruninbackground)
@@ -57,9 +60,21 @@ Creates a focuser that manages faction focus.
 
 #### Defined in
 
-[_internal/classes/focus/factions.ts:37](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/factions.ts#L37)
+[_internal/classes/focus/factions.ts:40](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/factions.ts#L40)
 
 ## Properties
+
+### \_currentFaction
+
+• `Private` **\_currentFaction**: `undefined` \| [`Factions`](../wiki/_internal.types.factions#factions)
+
+Current faction being worked for.
+
+#### Defined in
+
+[_internal/classes/focus/factions.ts:31](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/factions.ts#L31)
+
+___
 
 ### \_ns
 
@@ -73,7 +88,7 @@ The Netscript object.
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:17](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L17)
+[_internal/classes/focus/_base.ts:21](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L21)
 
 ___
 
@@ -89,7 +104,7 @@ The name of the focusable.
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:14](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L14)
+[_internal/classes/focus/_base.ts:18](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L18)
 
 ## Methods
 
@@ -111,7 +126,7 @@ Whether the focus action was successful.
 
 #### Defined in
 
-[_internal/classes/focus/factions.ts:68](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/factions.ts#L68)
+[_internal/classes/focus/factions.ts:78](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/factions.ts#L78)
 
 ___
 
@@ -129,7 +144,7 @@ Faction with the most augmentations available.
 
 #### Defined in
 
-[_internal/classes/focus/factions.ts:82](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/factions.ts#L82)
+[_internal/classes/focus/factions.ts:94](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/factions.ts#L94)
 
 ___
 
@@ -147,7 +162,7 @@ All Factions which which are accepted and have rep needed to purchase augmentati
 
 #### Defined in
 
-[_internal/classes/focus/factions.ts:115](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/factions.ts#L115)
+[_internal/classes/focus/factions.ts:127](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/factions.ts#L127)
 
 ___
 
@@ -171,7 +186,7 @@ Largest rep cost of the augmentations offered.
 
 #### Defined in
 
-[_internal/classes/focus/factions.ts:193](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/factions.ts#L193)
+[_internal/classes/focus/factions.ts:205](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/factions.ts#L205)
 
 ___
 
@@ -195,7 +210,7 @@ The augmentations which aren't purchased.
 
 #### Defined in
 
-[_internal/classes/focus/factions.ts:176](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/factions.ts#L176)
+[_internal/classes/focus/factions.ts:188](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/factions.ts#L188)
 
 ___
 
@@ -213,7 +228,7 @@ All Factions which which are accepted and have priority augmentations available.
 
 #### Defined in
 
-[_internal/classes/focus/factions.ts:137](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/factions.ts#L137)
+[_internal/classes/focus/factions.ts:149](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/factions.ts#L149)
 
 ___
 
@@ -237,7 +252,7 @@ The augmentations which aren't purchased.
 
 #### Defined in
 
-[_internal/classes/focus/factions.ts:157](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/factions.ts#L157)
+[_internal/classes/focus/factions.ts:169](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/factions.ts#L169)
 
 ___
 
@@ -261,7 +276,7 @@ Whether the user has factions with augmentations available and rep needed.
 
 #### Defined in
 
-[_internal/classes/focus/factions.ts:59](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/factions.ts#L59)
+[_internal/classes/focus/factions.ts:69](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/factions.ts#L69)
 
 ___
 
@@ -283,7 +298,51 @@ Executes a focus action, returning a predefined sleep time.
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:62](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L62)
+[_internal/classes/focus/_base.ts:76](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L76)
+
+___
+
+### getCheckInterval
+
+▸ **getCheckInterval**(): `number`
+
+Gets how often to check for task completion, defaults to `this._checkInterval`.
+
+#### Returns
+
+`number`
+
+How often to check for task completion.
+
+#### Inherited from
+
+[BaseFocusable](../wiki/_internal.classes.focus._base.BaseFocusable).[getCheckInterval](../wiki/_internal.classes.focus._base.BaseFocusable#getcheckinterval)
+
+#### Defined in
+
+[_internal/classes/focus/_base.ts:118](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L118)
+
+___
+
+### getDetailText
+
+▸ **getDetailText**(): `string`
+
+Returns value from preset field.
+
+#### Returns
+
+`string`
+
+Value of `this._detailField` if set, "" otherwise
+
+#### Inherited from
+
+[BaseFocusable](../wiki/_internal.classes.focus._base.BaseFocusable).[getDetailText](../wiki/_internal.classes.focus._base.BaseFocusable#getdetailtext)
+
+#### Defined in
+
+[_internal/classes/focus/_base.ts:127](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L127)
 
 ___
 
@@ -305,7 +364,7 @@ The time to sleep before running the manager again.
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:95](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L95)
+[_internal/classes/focus/_base.ts:109](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L109)
 
 ___
 
@@ -313,7 +372,7 @@ ___
 
 ▸ **getPriority**(): `number`
 
-Returns high priority if priority factions are available, default otherwise.
+Returns high priority if priority factions are available, medium if there's a lot of factions to focus on, default otherwise.
 
 **`override`**
 
@@ -329,7 +388,7 @@ Whether the user has factions with augmentations available and rep needed.
 
 #### Defined in
 
-[_internal/classes/focus/factions.ts:47](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/factions.ts#L47)
+[_internal/classes/focus/factions.ts:50](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/factions.ts#L50)
 
 ___
 
@@ -351,4 +410,4 @@ True if this can run in the background, False if it needs to be in the foregroun
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:81](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L81)
+[_internal/classes/focus/_base.ts:95](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L95)

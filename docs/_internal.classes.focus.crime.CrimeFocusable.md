@@ -19,6 +19,7 @@ Focusable managing crime.
 ### Properties
 
 - [\_crimeTime](../wiki/_internal.classes.focus.crime.CrimeFocusable#_crimetime)
+- [\_currentCrime](../wiki/_internal.classes.focus.crime.CrimeFocusable#_currentcrime)
 - [\_ns](../wiki/_internal.classes.focus.crime.CrimeFocusable#_ns)
 - [name](../wiki/_internal.classes.focus.crime.CrimeFocusable#name)
 
@@ -30,6 +31,8 @@ Focusable managing crime.
 - [\_shouldExecute](../wiki/_internal.classes.focus.crime.CrimeFocusable#_shouldexecute)
 - [canFocus](../wiki/_internal.classes.focus.crime.CrimeFocusable#canfocus)
 - [focus](../wiki/_internal.classes.focus.crime.CrimeFocusable#focus)
+- [getCheckInterval](../wiki/_internal.classes.focus.crime.CrimeFocusable#getcheckinterval)
+- [getDetailText](../wiki/_internal.classes.focus.crime.CrimeFocusable#getdetailtext)
 - [getFocusTime](../wiki/_internal.classes.focus.crime.CrimeFocusable#getfocustime)
 - [getPriority](../wiki/_internal.classes.focus.crime.CrimeFocusable#getpriority)
 - [shouldRunInBackground](../wiki/_internal.classes.focus.crime.CrimeFocusable#shouldruninbackground)
@@ -55,7 +58,7 @@ Creates a focuser that manages crime work.
 
 #### Defined in
 
-[_internal/classes/focus/crime.ts:34](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/crime.ts#L34)
+[_internal/classes/focus/crime.ts:37](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/crime.ts#L37)
 
 ## Properties
 
@@ -71,6 +74,18 @@ Time to sleep, set when executing a task.
 
 ___
 
+### \_currentCrime
+
+• `Private` **\_currentCrime**: `undefined` \| [`Crimes`](../wiki/_internal.types.crimes#crimes)
+
+Current crime being worked.
+
+#### Defined in
+
+[_internal/classes/focus/crime.ts:28](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/crime.ts#L28)
+
+___
+
 ### \_ns
 
 • `Protected` **\_ns**: `NS`
@@ -83,7 +98,7 @@ The Netscript object.
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:17](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L17)
+[_internal/classes/focus/_base.ts:21](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L21)
 
 ___
 
@@ -99,7 +114,7 @@ The name of the focusable.
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:14](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L14)
+[_internal/classes/focus/_base.ts:18](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L18)
 
 ## Methods
 
@@ -121,7 +136,7 @@ True if crime was successful, false otherwise.
 
 #### Defined in
 
-[_internal/classes/focus/crime.ts:52](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/crime.ts#L52)
+[_internal/classes/focus/crime.ts:55](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/crime.ts#L55)
 
 ___
 
@@ -139,7 +154,7 @@ True if we still need to kill for a faction invitation.
 
 #### Defined in
 
-[_internal/classes/focus/crime.ts:106](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/crime.ts#L106)
+[_internal/classes/focus/crime.ts:111](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/crime.ts#L111)
 
 ___
 
@@ -157,7 +172,7 @@ True if we still need to lose karma for a faction invitation.
 
 #### Defined in
 
-[_internal/classes/focus/crime.ts:120](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/crime.ts#L120)
+[_internal/classes/focus/crime.ts:125](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/crime.ts#L125)
 
 ___
 
@@ -181,7 +196,7 @@ True if there's a good chance to succeed, false otherwise.
 
 #### Defined in
 
-[_internal/classes/focus/crime.ts:95](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/crime.ts#L95)
+[_internal/classes/focus/crime.ts:100](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/crime.ts#L100)
 
 ___
 
@@ -203,7 +218,7 @@ True if we need to kill or lose karma.
 
 #### Defined in
 
-[_internal/classes/focus/crime.ts:43](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/crime.ts#L43)
+[_internal/classes/focus/crime.ts:46](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/crime.ts#L46)
 
 ___
 
@@ -225,7 +240,51 @@ Executes a focus action, returning a predefined sleep time.
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:62](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L62)
+[_internal/classes/focus/_base.ts:76](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L76)
+
+___
+
+### getCheckInterval
+
+▸ **getCheckInterval**(): `number`
+
+Gets how often to check for task completion, defaults to `this._checkInterval`.
+
+#### Returns
+
+`number`
+
+How often to check for task completion.
+
+#### Inherited from
+
+[BaseFocusable](../wiki/_internal.classes.focus._base.BaseFocusable).[getCheckInterval](../wiki/_internal.classes.focus._base.BaseFocusable#getcheckinterval)
+
+#### Defined in
+
+[_internal/classes/focus/_base.ts:118](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L118)
+
+___
+
+### getDetailText
+
+▸ **getDetailText**(): `string`
+
+Returns value from preset field.
+
+#### Returns
+
+`string`
+
+Value of `this._detailField` if set, "" otherwise
+
+#### Inherited from
+
+[BaseFocusable](../wiki/_internal.classes.focus._base.BaseFocusable).[getDetailText](../wiki/_internal.classes.focus._base.BaseFocusable#getdetailtext)
+
+#### Defined in
+
+[_internal/classes/focus/_base.ts:127](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L127)
 
 ___
 
@@ -247,7 +306,7 @@ Time needed to focus, 0 if not commiting a crime.
 
 #### Defined in
 
-[_internal/classes/focus/crime.ts:85](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/crime.ts#L85)
+[_internal/classes/focus/crime.ts:90](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/crime.ts#L90)
 
 ___
 
@@ -269,7 +328,7 @@ Current priority, with 0 being the highest.
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:46](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L46)
+[_internal/classes/focus/_base.ts:60](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L60)
 
 ___
 
@@ -291,4 +350,4 @@ Always false.
 
 #### Defined in
 
-[_internal/classes/focus/crime.ts:76](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/crime.ts#L76)
+[_internal/classes/focus/crime.ts:81](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/crime.ts#L81)
