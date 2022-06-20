@@ -70,7 +70,7 @@ The Netscript object.
 
 #### Defined in
 
-[_internal/classes/store/_base.ts:16](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/_base.ts#L16)
+[_internal/classes/store/_base.ts:15](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/_base.ts#L15)
 
 ## Methods
 
@@ -100,7 +100,7 @@ Whether the parameters are valid.
 
 #### Defined in
 
-[_internal/classes/store/_base.ts:164](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/_base.ts#L164)
+[_internal/classes/store/_base.ts:163](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/_base.ts#L163)
 
 ___
 
@@ -164,7 +164,7 @@ Whether the transaction was successful.
 
 #### Defined in
 
-[_internal/classes/store/_base.ts:138](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/_base.ts#L138)
+[_internal/classes/store/_base.ts:137](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/_base.ts#L137)
 
 ___
 
@@ -216,7 +216,7 @@ Available money according to `this._budget`.
 
 #### Defined in
 
-[_internal/classes/store/_base.ts:42](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/_base.ts#L42)
+[_internal/classes/store/_base.ts:41](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/_base.ts#L41)
 
 ___
 
@@ -298,7 +298,7 @@ Whether the transaction was successful.
 
 #### Defined in
 
-[_internal/classes/store/_base.ts:86](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/_base.ts#L86)
+[_internal/classes/store/_base.ts:85](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/_base.ts#L85)
 
 ___
 
@@ -328,4 +328,4 @@ Whether the transaction was successful.
 
 #### Defined in
 
-[_internal/classes/store/_base.ts:123](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/_base.ts#L123)
+[_internal/classes/store/_base.ts:122](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/_base.ts#L122)

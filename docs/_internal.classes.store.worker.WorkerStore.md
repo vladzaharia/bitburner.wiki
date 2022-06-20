@@ -88,7 +88,7 @@ The Netscript object.
 
 #### Defined in
 
-[_internal/classes/store/_base.ts:16](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/_base.ts#L16)
+[_internal/classes/store/_base.ts:15](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/_base.ts#L15)
 
 ___
 
@@ -290,7 +290,7 @@ Whether this transaction is possible.
 
 #### Defined in
 
-[_internal/classes/store/_base.ts:60](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/_base.ts#L60)
+[_internal/classes/store/_base.ts:59](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/_base.ts#L59)
 
 ___
 
@@ -312,7 +312,7 @@ Available money according to `this._budget`.
 
 #### Defined in
 
-[_internal/classes/store/_base.ts:42](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/_base.ts#L42)
+[_internal/classes/store/_base.ts:41](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/_base.ts#L41)
 
 ___
 
@@ -410,7 +410,7 @@ Whether the transaction was successful.
 
 #### Defined in
 
-[_internal/classes/store/_base.ts:86](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/_base.ts#L86)
+[_internal/classes/store/_base.ts:85](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/_base.ts#L85)
 
 ___
 
@@ -440,7 +440,7 @@ Whether the transaction was successful.
 
 #### Defined in
 
-[_internal/classes/store/_base.ts:123](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/_base.ts#L123)
+[_internal/classes/store/_base.ts:122](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/_base.ts#L122)
 
 ___
 

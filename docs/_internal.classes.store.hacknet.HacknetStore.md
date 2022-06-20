@@ -60,7 +60,7 @@ Creates a new Hacknet instance which allows for purchasing and upgrading nodes.
 
 #### Defined in
 
-[_internal/classes/store/hacknet.ts:43](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/hacknet.ts#L43)
+[_internal/classes/store/hacknet.ts:42](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/hacknet.ts#L42)
 
 ## Properties
 
@@ -72,7 +72,7 @@ Base node (index 0) to use for upgrades.
 
 #### Defined in
 
-[_internal/classes/store/hacknet.ts:35](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/hacknet.ts#L35)
+[_internal/classes/store/hacknet.ts:34](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/hacknet.ts#L34)
 
 ___
 
@@ -84,7 +84,7 @@ Hacknet object within NS.
 
 #### Defined in
 
-[_internal/classes/store/hacknet.ts:29](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/hacknet.ts#L29)
+[_internal/classes/store/hacknet.ts:28](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/hacknet.ts#L28)
 
 ___
 
@@ -100,7 +100,7 @@ The Netscript object.
 
 #### Defined in
 
-[_internal/classes/store/_base.ts:16](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/_base.ts#L16)
+[_internal/classes/store/_base.ts:15](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/_base.ts#L15)
 
 ___
 
@@ -112,7 +112,7 @@ Current number of nodes purchased.
 
 #### Defined in
 
-[_internal/classes/store/hacknet.ts:32](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/hacknet.ts#L32)
+[_internal/classes/store/hacknet.ts:31](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/hacknet.ts#L31)
 
 ## Methods
 
@@ -145,7 +145,7 @@ Whether the parameters are valid.
 
 #### Defined in
 
-[_internal/classes/store/hacknet.ts:258](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/hacknet.ts#L258)
+[_internal/classes/store/hacknet.ts:257](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/hacknet.ts#L257)
 
 ___
 
@@ -177,7 +177,7 @@ Upgrade `upgrade` stat on `index` node by `levels` amount.
 
 #### Defined in
 
-[_internal/classes/store/hacknet.ts:112](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/hacknet.ts#L112)
+[_internal/classes/store/hacknet.ts:111](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/hacknet.ts#L111)
 
 ___
 
@@ -193,7 +193,7 @@ Purchase a new node.
 
 #### Defined in
 
-[_internal/classes/store/hacknet.ts:199](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/hacknet.ts#L199)
+[_internal/classes/store/hacknet.ts:198](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/hacknet.ts#L198)
 
 ___
 
@@ -225,7 +225,7 @@ Whether the transaction was successful.
 
 #### Defined in
 
-[_internal/classes/store/_base.ts:138](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/_base.ts#L138)
+[_internal/classes/store/_base.ts:137](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/_base.ts#L137)
 
 ___
 
@@ -243,7 +243,7 @@ The statistics of the base node.
 
 #### Defined in
 
-[_internal/classes/store/hacknet.ts:285](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/hacknet.ts#L285)
+[_internal/classes/store/hacknet.ts:284](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/hacknet.ts#L284)
 
 ___
 
@@ -261,7 +261,7 @@ The number of nodes purchased.
 
 #### Defined in
 
-[_internal/classes/store/hacknet.ts:276](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/hacknet.ts#L276)
+[_internal/classes/store/hacknet.ts:275](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/hacknet.ts#L275)
 
 ___
 
@@ -285,7 +285,7 @@ Upgrade node `index` to base node stats.
 
 #### Defined in
 
-[_internal/classes/store/hacknet.ts:216](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/hacknet.ts#L216)
+[_internal/classes/store/hacknet.ts:215](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/hacknet.ts#L215)
 
 ___
 
@@ -313,7 +313,7 @@ Whether this transaction is possible.
 
 #### Defined in
 
-[_internal/classes/store/_base.ts:60](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/_base.ts#L60)
+[_internal/classes/store/_base.ts:59](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/_base.ts#L59)
 
 ___
 
@@ -335,7 +335,7 @@ Available money according to `this._budget`.
 
 #### Defined in
 
-[_internal/classes/store/_base.ts:42](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/_base.ts#L42)
+[_internal/classes/store/_base.ts:41](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/_base.ts#L41)
 
 ___
 
@@ -366,7 +366,7 @@ The price of the upgrade.
 
 #### Defined in
 
-[_internal/classes/store/hacknet.ts:70](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/hacknet.ts#L70)
+[_internal/classes/store/hacknet.ts:69](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/hacknet.ts#L69)
 
 ___
 
@@ -398,7 +398,7 @@ Whether the transaction was successful.
 
 #### Defined in
 
-[_internal/classes/store/_base.ts:86](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/_base.ts#L86)
+[_internal/classes/store/_base.ts:85](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/_base.ts#L85)
 
 ___
 
@@ -426,7 +426,7 @@ Whether the upgrades were successful.
 
 #### Defined in
 
-[_internal/classes/store/hacknet.ts:156](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/hacknet.ts#L156)
+[_internal/classes/store/hacknet.ts:155](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/hacknet.ts#L155)
 
 ___
 
@@ -456,7 +456,7 @@ Whether the transaction was successful.
 
 #### Defined in
 
-[_internal/classes/store/_base.ts:123](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/_base.ts#L123)
+[_internal/classes/store/_base.ts:122](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/_base.ts#L122)
 
 ___
 
@@ -474,4 +474,4 @@ Upgrade all nodes to base node stats, if needed.
 
 #### Defined in
 
-[_internal/classes/store/hacknet.ts:181](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/hacknet.ts#L181)
+[_internal/classes/store/hacknet.ts:180](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/hacknet.ts#L180)

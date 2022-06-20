@@ -39,4 +39,4 @@ run /runner/sf4/home.js
 
 #### Defined in
 
-[runners/sf4/home.ts:26](https://github.com/vladzaharia/bitburner/blob/main/src/runners/sf4/home.ts#L26)
+[runners/sf4/home.ts:25](https://github.com/vladzaharia/bitburner/blob/main/src/runners/sf4/home.ts#L25)
