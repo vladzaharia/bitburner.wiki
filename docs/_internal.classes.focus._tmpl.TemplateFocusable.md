@@ -30,6 +30,7 @@ Focusable managing <>.
 - [getDetailText](../wiki/_internal.classes.focus._tmpl.TemplateFocusable#getdetailtext)
 - [getFocusTime](../wiki/_internal.classes.focus._tmpl.TemplateFocusable#getfocustime)
 - [getPriority](../wiki/_internal.classes.focus._tmpl.TemplateFocusable#getpriority)
+- [shouldContinueRunning](../wiki/_internal.classes.focus._tmpl.TemplateFocusable#shouldcontinuerunning)
 - [shouldRunInBackground](../wiki/_internal.classes.focus._tmpl.TemplateFocusable#shouldruninbackground)
 
 ## Constructors
@@ -191,7 +192,7 @@ Value of `this._detailField` if set, "" otherwise
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:127](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L127)
+[_internal/classes/focus/_base.ts:137](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L137)
 
 ___
 
@@ -236,6 +237,30 @@ Current priority, with 0 being the highest.
 #### Defined in
 
 [_internal/classes/focus/_tmpl.ts:22](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_tmpl.ts#L22)
+
+___
+
+### shouldContinueRunning
+
+▸ **shouldContinueRunning**(): `boolean`
+
+Checks if the player is still working.
+
+**`virtual`** Can be overridden, but run `super.shouldContinueRunning` if you do.
+
+#### Returns
+
+`boolean`
+
+True if user is still working, false otherwise.
+
+#### Inherited from
+
+[BaseFocusable](../wiki/_internal.classes.focus._base.BaseFocusable).[shouldContinueRunning](../wiki/_internal.classes.focus._base.BaseFocusable#shouldcontinuerunning)
+
+#### Defined in
+
+[_internal/classes/focus/_base.ts:128](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L128)
 
 ___
 

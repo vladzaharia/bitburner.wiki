@@ -37,6 +37,7 @@ Focusable managing working for factions.
 - [getDetailText](../wiki/_internal.classes.focus.factions.FactionFocusable#getdetailtext)
 - [getFocusTime](../wiki/_internal.classes.focus.factions.FactionFocusable#getfocustime)
 - [getPriority](../wiki/_internal.classes.focus.factions.FactionFocusable#getpriority)
+- [shouldContinueRunning](../wiki/_internal.classes.focus.factions.FactionFocusable#shouldcontinuerunning)
 - [shouldRunInBackground](../wiki/_internal.classes.focus.factions.FactionFocusable#shouldruninbackground)
 
 ## Constructors
@@ -60,7 +61,7 @@ Creates a focuser that manages faction focus.
 
 #### Defined in
 
-[_internal/classes/focus/factions.ts:40](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/factions.ts#L40)
+[_internal/classes/focus/factions.ts:42](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/factions.ts#L42)
 
 ## Properties
 
@@ -72,7 +73,7 @@ Current faction being worked for.
 
 #### Defined in
 
-[_internal/classes/focus/factions.ts:31](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/factions.ts#L31)
+[_internal/classes/focus/factions.ts:33](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/factions.ts#L33)
 
 ___
 
@@ -126,7 +127,7 @@ Whether the focus action was successful.
 
 #### Defined in
 
-[_internal/classes/focus/factions.ts:78](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/factions.ts#L78)
+[_internal/classes/focus/factions.ts:111](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/factions.ts#L111)
 
 ___
 
@@ -144,7 +145,7 @@ Faction with the most augmentations available.
 
 #### Defined in
 
-[_internal/classes/focus/factions.ts:94](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/factions.ts#L94)
+[_internal/classes/focus/factions.ts:127](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/factions.ts#L127)
 
 ___
 
@@ -162,7 +163,7 @@ All Factions which which are accepted and have rep needed to purchase augmentati
 
 #### Defined in
 
-[_internal/classes/focus/factions.ts:127](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/factions.ts#L127)
+[_internal/classes/focus/factions.ts:160](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/factions.ts#L160)
 
 ___
 
@@ -186,7 +187,7 @@ Largest rep cost of the augmentations offered.
 
 #### Defined in
 
-[_internal/classes/focus/factions.ts:205](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/factions.ts#L205)
+[_internal/classes/focus/factions.ts:238](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/factions.ts#L238)
 
 ___
 
@@ -210,7 +211,7 @@ The augmentations which aren't purchased.
 
 #### Defined in
 
-[_internal/classes/focus/factions.ts:188](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/factions.ts#L188)
+[_internal/classes/focus/factions.ts:221](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/factions.ts#L221)
 
 ___
 
@@ -228,7 +229,7 @@ All Factions which which are accepted and have priority augmentations available.
 
 #### Defined in
 
-[_internal/classes/focus/factions.ts:149](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/factions.ts#L149)
+[_internal/classes/focus/factions.ts:182](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/factions.ts#L182)
 
 ___
 
@@ -252,7 +253,7 @@ The augmentations which aren't purchased.
 
 #### Defined in
 
-[_internal/classes/focus/factions.ts:169](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/factions.ts#L169)
+[_internal/classes/focus/factions.ts:202](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/factions.ts#L202)
 
 ___
 
@@ -276,7 +277,7 @@ Whether the user has factions with augmentations available and rep needed.
 
 #### Defined in
 
-[_internal/classes/focus/factions.ts:69](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/factions.ts#L69)
+[_internal/classes/focus/factions.ts:73](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/factions.ts#L73)
 
 ___
 
@@ -342,7 +343,7 @@ Value of `this._detailField` if set, "" otherwise
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:127](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L127)
+[_internal/classes/focus/_base.ts:137](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L137)
 
 ___
 
@@ -388,7 +389,29 @@ Whether the user has factions with augmentations available and rep needed.
 
 #### Defined in
 
-[_internal/classes/focus/factions.ts:50](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/factions.ts#L50)
+[_internal/classes/focus/factions.ts:52](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/factions.ts#L52)
+
+___
+
+### shouldContinueRunning
+
+▸ **shouldContinueRunning**(): `boolean`
+
+Check if we have enough rep for the most expensive augmentation.
+
+#### Returns
+
+`boolean`
+
+True if we need to keep working, false otherwise..
+
+#### Overrides
+
+[BaseFocusable](../wiki/_internal.classes.focus._base.BaseFocusable).[shouldContinueRunning](../wiki/_internal.classes.focus._base.BaseFocusable#shouldcontinuerunning)
+
+#### Defined in
+
+[_internal/classes/focus/factions.ts:82](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/factions.ts#L82)
 
 ___
 

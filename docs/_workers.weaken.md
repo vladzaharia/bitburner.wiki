@@ -1,11 +1,11 @@
-# Module: helpers/weaken
+# Module: \_workers/weaken
 
 ## Table of contents
 
 ### Functions
 
-- [main](../wiki/helpers.weaken#main)
-- [weaken](../wiki/helpers.weaken#weaken)
+- [main](../wiki/_workers.weaken#main)
+- [weaken](../wiki/_workers.weaken#weaken)
 
 ## Executable
 
@@ -39,7 +39,7 @@ run /helpers/weaken.js [host0] ... [hostn]
 
 #### Defined in
 
-[helpers/weaken.ts:20](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/weaken.ts#L20)
+[_workers/weaken.ts:20](https://github.com/vladzaharia/bitburner/blob/main/src/_workers/weaken.ts#L20)
 
 ## Importable
 
@@ -68,4 +68,4 @@ The amount by which the server's security level was decreased.
 
 #### Defined in
 
-[helpers/weaken.ts:44](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/weaken.ts#L44)
+[_workers/weaken.ts:44](https://github.com/vladzaharia/bitburner/blob/main/src/_workers/weaken.ts#L44)

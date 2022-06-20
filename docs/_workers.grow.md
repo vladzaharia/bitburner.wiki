@@ -1,11 +1,11 @@
-# Module: helpers/grow
+# Module: \_workers/grow
 
 ## Table of contents
 
 ### Functions
 
-- [grow](../wiki/helpers.grow#grow)
-- [main](../wiki/helpers.grow#main)
+- [grow](../wiki/_workers.grow#grow)
+- [main](../wiki/_workers.grow#main)
 
 ## Executable
 
@@ -39,7 +39,7 @@ run /helpers/grow.js [host0] ... [hostn]
 
 #### Defined in
 
-[helpers/grow.ts:20](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/grow.ts#L20)
+[_workers/grow.ts:20](https://github.com/vladzaharia/bitburner/blob/main/src/_workers/grow.ts#L20)
 
 ## Importable
 
@@ -68,4 +68,4 @@ Grow host on `hostname`.
 
 #### Defined in
 
-[helpers/grow.ts:44](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/grow.ts#L44)
+[_workers/grow.ts:44](https://github.com/vladzaharia/bitburner/blob/main/src/_workers/grow.ts#L44)

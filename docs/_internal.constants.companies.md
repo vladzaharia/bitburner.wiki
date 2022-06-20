@@ -7,6 +7,7 @@
 - [COMPANIES](../wiki/_internal.constants.companies#companies)
 - [COMPANIES\_OBJ](../wiki/_internal.constants.companies#companies_obj)
 - [MEGACORPS](../wiki/_internal.constants.companies#megacorps)
+- [MEGACORPS\_OBJS](../wiki/_internal.constants.companies#megacorps_objs)
 
 ## Variables
 
@@ -47,3 +48,19 @@ All MegaCorporations (companies with factions) in the game.
 #### Defined in
 
 [_internal/constants/companies.ts:14](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/constants/companies.ts#L14)
+
+___
+
+### MEGACORPS\_OBJS
+
+• `Const` **MEGACORPS\_OBJS**: `Object`
+
+All MegaCorporations, as an object.
+
+#### Index signature
+
+▪ [key: `string`]: [`IMegaCorporation`](../wiki/_internal.interfaces.company.IMegaCorporation)
+
+#### Defined in
+
+[_internal/constants/companies.ts:389](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/constants/companies.ts#L389)

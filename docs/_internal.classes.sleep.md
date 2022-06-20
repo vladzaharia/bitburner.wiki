@@ -1,11 +1,15 @@
-# Module: helpers/sleep
+# Module: \_internal/classes/sleep
 
 ## Table of contents
 
+### Classes
+
+- [Sleep](../wiki/_internal.classes.sleep.Sleep)
+
 ### Functions
 
-- [getHumanDuration](../wiki/helpers.sleep#gethumanduration)
-- [sleep](../wiki/helpers.sleep#sleep)
+- [getHumanDuration](../wiki/_internal.classes.sleep#gethumanduration)
+- [sleep](../wiki/_internal.classes.sleep#sleep)
 
 ## Importable
 
@@ -35,7 +39,7 @@ Always returns true
 
 #### Defined in
 
-[helpers/sleep.ts:13](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/sleep.ts#L13)
+[_internal/classes/sleep.ts:118](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/sleep.ts#L118)
 
 ## Other
 
@@ -57,4 +61,4 @@ Converts a duration in ms to a human readable string like "1 hour".
 
 #### Defined in
 
-[helpers/sleep.ts:34](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/sleep.ts#L34)
+[_internal/classes/sleep.ts:133](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/sleep.ts#L133)

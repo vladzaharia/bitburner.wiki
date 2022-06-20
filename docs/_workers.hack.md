@@ -1,11 +1,11 @@
-# Module: helpers/hack
+# Module: \_workers/hack
 
 ## Table of contents
 
 ### Functions
 
-- [hack](../wiki/helpers.hack#hack)
-- [main](../wiki/helpers.hack#main)
+- [hack](../wiki/_workers.hack#hack)
+- [main](../wiki/_workers.hack#main)
 
 ## Executable
 
@@ -39,7 +39,7 @@ run /helpers/hack.js [host0] ... [hostn]
 
 #### Defined in
 
-[helpers/hack.ts:20](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/hack.ts#L20)
+[_workers/hack.ts:20](https://github.com/vladzaharia/bitburner/blob/main/src/_workers/hack.ts#L20)
 
 ## Importable
 
@@ -68,4 +68,4 @@ The amount of money that was hacked.
 
 #### Defined in
 
-[helpers/hack.ts:44](https://github.com/vladzaharia/bitburner/blob/main/src/helpers/hack.ts#L44)
+[_workers/hack.ts:44](https://github.com/vladzaharia/bitburner/blob/main/src/_workers/hack.ts#L44)

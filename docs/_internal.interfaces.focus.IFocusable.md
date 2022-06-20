@@ -21,6 +21,7 @@
 - [getDetailText](../wiki/_internal.interfaces.focus.IFocusable#getdetailtext)
 - [getFocusTime](../wiki/_internal.interfaces.focus.IFocusable#getfocustime)
 - [getPriority](../wiki/_internal.interfaces.focus.IFocusable#getpriority)
+- [shouldContinueRunning](../wiki/_internal.interfaces.focus.IFocusable#shouldcontinuerunning)
 - [shouldRunInBackground](../wiki/_internal.interfaces.focus.IFocusable#shouldruninbackground)
 
 ## Properties
@@ -87,7 +88,7 @@ How often to check if the task is complete.
 
 #### Defined in
 
-[_internal/interfaces/focus.d.ts:45](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/focus.d.ts#L45)
+[_internal/interfaces/focus.d.ts:52](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/focus.d.ts#L52)
 
 ___
 
@@ -105,7 +106,7 @@ Text to use for logs and toasts for this focusable.
 
 #### Defined in
 
-[_internal/interfaces/focus.d.ts:52](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/focus.d.ts#L52)
+[_internal/interfaces/focus.d.ts:59](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/focus.d.ts#L59)
 
 ___
 
@@ -123,7 +124,7 @@ The time to sleep before running the manager again.
 
 #### Defined in
 
-[_internal/interfaces/focus.d.ts:38](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/focus.d.ts#L38)
+[_internal/interfaces/focus.d.ts:45](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/focus.d.ts#L45)
 
 ___
 
@@ -142,6 +143,24 @@ Current priority, with 0 being the highest.
 #### Defined in
 
 [_internal/interfaces/focus.d.ts:10](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/focus.d.ts#L10)
+
+___
+
+### shouldContinueRunning
+
+▸ **shouldContinueRunning**(): `boolean`
+
+Checks whether the task should keep on running.
+
+#### Returns
+
+`boolean`
+
+True if this should continue running, false otherwise.
+
+#### Defined in
+
+[_internal/interfaces/focus.d.ts:38](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/focus.d.ts#L38)
 
 ___
 

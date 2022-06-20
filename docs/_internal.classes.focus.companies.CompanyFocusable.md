@@ -33,6 +33,7 @@ Focusable managing working for companies.
 - [getDetailText](../wiki/_internal.classes.focus.companies.CompanyFocusable#getdetailtext)
 - [getFocusTime](../wiki/_internal.classes.focus.companies.CompanyFocusable#getfocustime)
 - [getPriority](../wiki/_internal.classes.focus.companies.CompanyFocusable#getpriority)
+- [shouldContinueRunning](../wiki/_internal.classes.focus.companies.CompanyFocusable#shouldcontinuerunning)
 - [shouldRunInBackground](../wiki/_internal.classes.focus.companies.CompanyFocusable#shouldruninbackground)
 
 ## Constructors
@@ -56,7 +57,7 @@ Creates a focuser that manages working for companies.
 
 #### Defined in
 
-[_internal/classes/focus/companies.ts:30](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/companies.ts#L30)
+[_internal/classes/focus/companies.ts:35](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/companies.ts#L35)
 
 ## Properties
 
@@ -68,7 +69,7 @@ Current company being worked for.
 
 #### Defined in
 
-[_internal/classes/focus/companies.ts:21](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/companies.ts#L21)
+[_internal/classes/focus/companies.ts:26](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/companies.ts#L26)
 
 ___
 
@@ -80,7 +81,7 @@ Faction manager.
 
 #### Defined in
 
-[_internal/classes/focus/companies.ts:18](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/companies.ts#L18)
+[_internal/classes/focus/companies.ts:23](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/companies.ts#L23)
 
 ___
 
@@ -134,7 +135,7 @@ Whether the focus was successful.
 
 #### Defined in
 
-[_internal/classes/focus/companies.ts:59](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/companies.ts#L59)
+[_internal/classes/focus/companies.ts:64](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/companies.ts#L64)
 
 ___
 
@@ -152,7 +153,7 @@ All megacorps which do not have a faction invite.
 
 #### Defined in
 
-[_internal/classes/focus/companies.ts:112](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/companies.ts#L112)
+[_internal/classes/focus/companies.ts:165](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/companies.ts#L165)
 
 ___
 
@@ -174,7 +175,7 @@ True if there are megacorps available to focus on.
 
 #### Defined in
 
-[_internal/classes/focus/companies.ts:50](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/companies.ts#L50)
+[_internal/classes/focus/companies.ts:55](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/companies.ts#L55)
 
 ___
 
@@ -240,7 +241,7 @@ Value of `this._detailField` if set, "" otherwise
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:127](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L127)
+[_internal/classes/focus/_base.ts:137](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L137)
 
 ___
 
@@ -285,6 +286,28 @@ Current priority, with 0 being the highest.
 #### Defined in
 
 [_internal/classes/focus/_base.ts:60](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L60)
+
+___
+
+### shouldContinueRunning
+
+▸ **shouldContinueRunning**(): `boolean`
+
+Check if we have enough rep to stop working early.
+
+#### Returns
+
+`boolean`
+
+True if we should continue working, false if we have enough rep.
+
+#### Overrides
+
+[BaseFocusable](../wiki/_internal.classes.focus._base.BaseFocusable).[shouldContinueRunning](../wiki/_internal.classes.focus._base.BaseFocusable#shouldcontinuerunning)
+
+#### Defined in
+
+[_internal/classes/focus/companies.ts:123](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/companies.ts#L123)
 
 ___
 

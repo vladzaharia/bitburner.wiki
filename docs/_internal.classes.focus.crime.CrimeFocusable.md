@@ -35,6 +35,7 @@ Focusable managing crime.
 - [getDetailText](../wiki/_internal.classes.focus.crime.CrimeFocusable#getdetailtext)
 - [getFocusTime](../wiki/_internal.classes.focus.crime.CrimeFocusable#getfocustime)
 - [getPriority](../wiki/_internal.classes.focus.crime.CrimeFocusable#getpriority)
+- [shouldContinueRunning](../wiki/_internal.classes.focus.crime.CrimeFocusable#shouldcontinuerunning)
 - [shouldRunInBackground](../wiki/_internal.classes.focus.crime.CrimeFocusable#shouldruninbackground)
 
 ## Constructors
@@ -284,7 +285,7 @@ Value of `this._detailField` if set, "" otherwise
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:127](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L127)
+[_internal/classes/focus/_base.ts:137](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L137)
 
 ___
 
@@ -329,6 +330,30 @@ Current priority, with 0 being the highest.
 #### Defined in
 
 [_internal/classes/focus/_base.ts:60](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L60)
+
+___
+
+### shouldContinueRunning
+
+▸ **shouldContinueRunning**(): `boolean`
+
+Checks if the player is still working.
+
+**`virtual`** Can be overridden, but run `super.shouldContinueRunning` if you do.
+
+#### Returns
+
+`boolean`
+
+True if user is still working, false otherwise.
+
+#### Inherited from
+
+[BaseFocusable](../wiki/_internal.classes.focus._base.BaseFocusable).[shouldContinueRunning](../wiki/_internal.classes.focus._base.BaseFocusable#shouldcontinuerunning)
+
+#### Defined in
+
+[_internal/classes/focus/_base.ts:128](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L128)
 
 ___
 

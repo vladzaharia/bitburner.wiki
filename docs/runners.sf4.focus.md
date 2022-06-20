@@ -43,4 +43,4 @@ run /runner/sf4/focus.js
 
 #### Defined in
 
-[runners/sf4/focus.ts:34](https://github.com/vladzaharia/bitburner/blob/main/src/runners/sf4/focus.ts#L34)
+[runners/sf4/focus.ts:35](https://github.com/vladzaharia/bitburner/blob/main/src/runners/sf4/focus.ts#L35)

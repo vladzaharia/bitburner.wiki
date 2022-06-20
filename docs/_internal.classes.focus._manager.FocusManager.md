@@ -36,6 +36,7 @@ Manages `IFocusable` objects, executing based on priority.
 - [getPriority](../wiki/_internal.classes.focus._manager.FocusManager#getpriority)
 - [isWorking](../wiki/_internal.classes.focus._manager.FocusManager#isworking)
 - [register](../wiki/_internal.classes.focus._manager.FocusManager#register)
+- [shouldContinueRunning](../wiki/_internal.classes.focus._manager.FocusManager#shouldcontinuerunning)
 - [shouldRunInBackground](../wiki/_internal.classes.focus._manager.FocusManager#shouldruninbackground)
 
 ## Constructors
@@ -244,7 +245,7 @@ Not applicable to the FocusManager.
 
 #### Defined in
 
-[_internal/classes/focus/_manager.ts:136](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_manager.ts#L136)
+[_internal/classes/focus/_manager.ts:145](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_manager.ts#L145)
 
 ___
 
@@ -286,7 +287,7 @@ Not applicable to the FocusManager.
 
 #### Defined in
 
-[_internal/classes/focus/_manager.ts:143](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_manager.ts#L143)
+[_internal/classes/focus/_manager.ts:152](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_manager.ts#L152)
 
 ___
 
@@ -330,6 +331,28 @@ Registers a new `IFocusable` with this manager.
 
 ___
 
+### shouldContinueRunning
+
+▸ **shouldContinueRunning**(): `boolean`
+
+Check if current focusable needs to continue running.
+
+#### Returns
+
+`boolean`
+
+True if it should continue, false otherwise.
+
+#### Implementation of
+
+[IFocusable](../wiki/_internal.interfaces.focus.IFocusable).[shouldContinueRunning](../wiki/_internal.interfaces.focus.IFocusable#shouldcontinuerunning)
+
+#### Defined in
+
+[_internal/classes/focus/_manager.ts:138](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_manager.ts#L138)
+
+___
+
 ### shouldRunInBackground
 
 ▸ **shouldRunInBackground**(): `boolean`
@@ -346,4 +369,4 @@ Not applicable to the FocusManager.
 
 #### Defined in
 
-[_internal/classes/focus/_manager.ts:150](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_manager.ts#L150)
+[_internal/classes/focus/_manager.ts:159](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_manager.ts#L159)

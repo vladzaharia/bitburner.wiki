@@ -52,6 +52,7 @@ Abstract class handling priority and sleep returns.
 - [getDetailText](../wiki/_internal.classes.focus._base.BaseFocusable#getdetailtext)
 - [getFocusTime](../wiki/_internal.classes.focus._base.BaseFocusable#getfocustime)
 - [getPriority](../wiki/_internal.classes.focus._base.BaseFocusable#getpriority)
+- [shouldContinueRunning](../wiki/_internal.classes.focus._base.BaseFocusable#shouldcontinuerunning)
 - [shouldRunInBackground](../wiki/_internal.classes.focus._base.BaseFocusable#shouldruninbackground)
 
 ## Constructors
@@ -171,7 +172,7 @@ Whether the focus action was successful.
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:141](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L141)
+[_internal/classes/focus/_base.ts:151](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L151)
 
 ___
 
@@ -257,7 +258,7 @@ Value of `this._detailField` if set, "" otherwise
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:127](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L127)
+[_internal/classes/focus/_base.ts:137](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L137)
 
 ___
 
@@ -302,6 +303,30 @@ Current priority, with 0 being the highest.
 #### Defined in
 
 [_internal/classes/focus/_base.ts:60](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L60)
+
+___
+
+### shouldContinueRunning
+
+▸ **shouldContinueRunning**(): `boolean`
+
+Checks if the player is still working.
+
+**`virtual`** Can be overridden, but run `super.shouldContinueRunning` if you do.
+
+#### Returns
+
+`boolean`
+
+True if user is still working, false otherwise.
+
+#### Implementation of
+
+[IFocusable](../wiki/_internal.interfaces.focus.IFocusable).[shouldContinueRunning](../wiki/_internal.interfaces.focus.IFocusable#shouldcontinuerunning)
+
+#### Defined in
+
+[_internal/classes/focus/_base.ts:128](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L128)
 
 ___
 

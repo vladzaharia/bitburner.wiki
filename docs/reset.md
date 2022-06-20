@@ -38,4 +38,4 @@ run /reset.js true
 
 #### Defined in
 
-[reset.ts:26](https://github.com/vladzaharia/bitburner/blob/main/src/reset.ts#L26)
+[reset.ts:27](https://github.com/vladzaharia/bitburner/blob/main/src/reset.ts#L27)

@@ -43,4 +43,4 @@ run /runner/scheduler.js
 
 #### Defined in
 
-[runners/scheduler.ts:55](https://github.com/vladzaharia/bitburner/blob/main/src/runners/scheduler.ts#L55)
+[runners/scheduler.ts:46](https://github.com/vladzaharia/bitburner/blob/main/src/runners/scheduler.ts#L46)

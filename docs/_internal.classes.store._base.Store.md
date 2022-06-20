@@ -75,7 +75,7 @@ Abstract class representing an entity capable of purchasing and selling.
 
 #### Defined in
 
-[_internal/classes/store/_base.ts:31](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/_base.ts#L31)
+[_internal/classes/store/_base.ts:32](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/_base.ts#L32)
 
 ## Properties
 
@@ -91,7 +91,7 @@ Budget available to this purchaser.
 
 #### Defined in
 
-[_internal/classes/store/_base.ts:24](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/_base.ts#L24)
+[_internal/classes/store/_base.ts:25](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/_base.ts#L25)
 
 ___
 
@@ -103,7 +103,7 @@ The Netscript object.
 
 #### Defined in
 
-[_internal/classes/store/_base.ts:15](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/_base.ts#L15)
+[_internal/classes/store/_base.ts:16](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/_base.ts#L16)
 
 ## Methods
 
@@ -129,7 +129,7 @@ Whether the parameters are valid.
 
 #### Defined in
 
-[_internal/classes/store/_base.ts:163](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/_base.ts#L163)
+[_internal/classes/store/_base.ts:164](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/_base.ts#L164)
 
 ___
 
@@ -153,7 +153,7 @@ Whether the parameters are valid.
 
 #### Defined in
 
-[_internal/classes/store/_base.ts:147](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/_base.ts#L147)
+[_internal/classes/store/_base.ts:148](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/_base.ts#L148)
 
 ___
 
@@ -181,7 +181,7 @@ Whether the transaction was successful.
 
 #### Defined in
 
-[_internal/classes/store/_base.ts:110](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/_base.ts#L110)
+[_internal/classes/store/_base.ts:111](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/_base.ts#L111)
 
 ___
 
@@ -209,7 +209,7 @@ Whether the transaction was successful.
 
 #### Defined in
 
-[_internal/classes/store/_base.ts:137](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/_base.ts#L137)
+[_internal/classes/store/_base.ts:138](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/_base.ts#L138)
 
 ___
 
@@ -237,7 +237,7 @@ Whether this transaction is possible.
 
 #### Defined in
 
-[_internal/classes/store/_base.ts:59](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/_base.ts#L59)
+[_internal/classes/store/_base.ts:60](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/_base.ts#L60)
 
 ___
 
@@ -259,7 +259,7 @@ Available money according to `this._budget`.
 
 #### Defined in
 
-[_internal/classes/store/_base.ts:41](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/_base.ts#L41)
+[_internal/classes/store/_base.ts:42](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/_base.ts#L42)
 
 ___
 
@@ -289,7 +289,7 @@ Cost of the transaction.
 
 #### Defined in
 
-[_internal/classes/store/_base.ts:73](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/_base.ts#L73)
+[_internal/classes/store/_base.ts:74](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/_base.ts#L74)
 
 ___
 
@@ -321,7 +321,7 @@ Whether the transaction was successful.
 
 #### Defined in
 
-[_internal/classes/store/_base.ts:85](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/_base.ts#L85)
+[_internal/classes/store/_base.ts:86](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/_base.ts#L86)
 
 ___
 
@@ -351,4 +351,4 @@ Whether the transaction was successful.
 
 #### Defined in
 
-[_internal/classes/store/_base.ts:122](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/_base.ts#L122)
+[_internal/classes/store/_base.ts:123](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/_base.ts#L123)
