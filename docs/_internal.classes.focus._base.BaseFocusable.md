@@ -20,6 +20,8 @@ Abstract class handling priority and sleep returns.
 
   ↳ [`ProgramFocusable`](../wiki/_internal.classes.focus.programs.ProgramFocusable)
 
+  ↳ [`TrainingFocusable`](../wiki/_internal.classes.focus.train.TrainingFocusable)
+
 ## Implements
 
 - [`IFocusable`](../wiki/_internal.interfaces.focus.IFocusable)
@@ -137,7 +139,7 @@ Whether the focus action was successful.
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:108](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L108)
+[_internal/classes/focus/_base.ts:104](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L104)
 
 ___
 
@@ -201,7 +203,7 @@ The time to sleep before running the manager again.
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:98](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L98)
+[_internal/classes/focus/_base.ts:94](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L94)
 
 ___
 
@@ -245,4 +247,4 @@ True if this can run in the background, False if it needs to be in the foregroun
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:89](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L89)
+[_internal/classes/focus/_base.ts:80](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L80)

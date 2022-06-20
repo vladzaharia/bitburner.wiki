@@ -257,4 +257,4 @@ True if this can run in the background, False if it needs to be in the foregroun
 
 #### Defined in
 
-[_internal/classes/focus/_base.ts:89](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L89)
+[_internal/classes/focus/_base.ts:80](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_base.ts#L80)

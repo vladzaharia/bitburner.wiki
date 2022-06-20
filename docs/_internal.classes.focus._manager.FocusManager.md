@@ -27,6 +27,7 @@ Manages `IFocusable` objects, executing based on priority.
 
 - [canFocus](../wiki/_internal.classes.focus._manager.FocusManager#canfocus)
 - [clearFocus](../wiki/_internal.classes.focus._manager.FocusManager#clearfocus)
+- [decrementFocusTime](../wiki/_internal.classes.focus._manager.FocusManager#decrementfocustime)
 - [focus](../wiki/_internal.classes.focus._manager.FocusManager#focus)
 - [getFocusTime](../wiki/_internal.classes.focus._manager.FocusManager#getfocustime)
 - [getPriority](../wiki/_internal.classes.focus._manager.FocusManager#getpriority)
@@ -142,6 +143,24 @@ Clear current focus.
 
 ___
 
+### decrementFocusTime
+
+▸ **decrementFocusTime**(): `number`
+
+Decrement focus time and return the new value.
+
+#### Returns
+
+`number`
+
+New focus time after decrementing.
+
+#### Defined in
+
+[_internal/classes/focus/_manager.ts:99](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_manager.ts#L99)
+
+___
+
 ### focus
 
 ▸ **focus**(): `number`
@@ -180,7 +199,7 @@ Not applicable to the FocusManager.
 
 #### Defined in
 
-[_internal/classes/focus/_manager.ts:111](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_manager.ts#L111)
+[_internal/classes/focus/_manager.ts:121](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_manager.ts#L121)
 
 ___
 
@@ -200,7 +219,7 @@ Not applicable to the FocusManager.
 
 #### Defined in
 
-[_internal/classes/focus/_manager.ts:97](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_manager.ts#L97)
+[_internal/classes/focus/_manager.ts:107](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_manager.ts#L107)
 
 ___
 
@@ -260,4 +279,4 @@ Not applicable to the FocusManager.
 
 #### Defined in
 
-[_internal/classes/focus/_manager.ts:104](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_manager.ts#L104)
+[_internal/classes/focus/_manager.ts:114](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/focus/_manager.ts#L114)

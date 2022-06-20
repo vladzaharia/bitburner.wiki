@@ -112,7 +112,7 @@ Whether the parameters are valid.
 
 #### Defined in
 
-[_internal/classes/store/augmentations.ts:145](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/augmentations.ts#L145)
+[_internal/classes/store/augmentations.ts:170](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/augmentations.ts#L170)
 
 ___
 
@@ -136,7 +136,7 @@ True if user has enough rep, false otherwise.
 
 #### Defined in
 
-[_internal/classes/store/augmentations.ts:155](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/augmentations.ts#L155)
+[_internal/classes/store/augmentations.ts:182](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/augmentations.ts#L182)
 
 ___
 
@@ -168,7 +168,7 @@ Whether the transaction was successful.
 
 #### Defined in
 
-[_internal/classes/store/augmentations.ts:123](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/augmentations.ts#L123)
+[_internal/classes/store/augmentations.ts:149](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/augmentations.ts#L149)
 
 ___
 
@@ -210,6 +210,8 @@ ___
 
 Check if user has enough money and reputation to purchase this augmentation.
 
+**`override`**
+
 #### Parameters
 
 | Name | Type | Description |
@@ -228,7 +230,7 @@ True if user can purchase, false otherwise.
 
 #### Defined in
 
-[_internal/classes/store/augmentations.ts:54](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/augmentations.ts#L54)
+[_internal/classes/store/augmentations.ts:55](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/augmentations.ts#L55)
 
 ___
 
@@ -246,7 +248,7 @@ Augmentation to purchase, null if none are available.
 
 #### Defined in
 
-[_internal/classes/store/augmentations.ts:77](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/augmentations.ts#L77)
+[_internal/classes/store/augmentations.ts:78](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/augmentations.ts#L78)
 
 ___
 
@@ -298,7 +300,7 @@ Cost of the transaction.
 
 #### Defined in
 
-[_internal/classes/store/augmentations.ts:66](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/augmentations.ts#L66)
+[_internal/classes/store/augmentations.ts:67](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/classes/store/augmentations.ts#L67)
 
 ___
 

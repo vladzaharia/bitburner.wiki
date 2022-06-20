@@ -20,10 +20,10 @@ Requirements to gain access to a faction.
 - [backdoor](../wiki/_internal.interfaces.requirements.IFactionRequirements#backdoor)
 - [clevel](../wiki/_internal.interfaces.requirements.IFactionRequirements#clevel)
 - [combat](../wiki/_internal.interfaces.requirements.IFactionRequirements#combat)
+- [hack](../wiki/_internal.interfaces.requirements.IFactionRequirements#hack)
 - [hacknet](../wiki/_internal.interfaces.requirements.IFactionRequirements#hacknet)
 - [karma](../wiki/_internal.interfaces.requirements.IFactionRequirements#karma)
 - [killed](../wiki/_internal.interfaces.requirements.IFactionRequirements#killed)
-- [level](../wiki/_internal.interfaces.requirements.IFactionRequirements#level)
 - [location](../wiki/_internal.interfaces.requirements.IFactionRequirements#location)
 - [money](../wiki/_internal.interfaces.requirements.IFactionRequirements#money)
 - [notGov](../wiki/_internal.interfaces.requirements.IFactionRequirements#notgov)
@@ -79,6 +79,18 @@ Combat level (Str, Def, Agi, Dex) needed.
 
 ___
 
+### hack
+
+• `Optional` **hack**: `number`
+
+Hacking level needed.
+
+#### Defined in
+
+[_internal/interfaces/requirements.d.ts:22](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/requirements.d.ts#L22)
+
+___
+
 ### hacknet
 
 • `Optional` **hacknet**: `boolean`
@@ -112,18 +124,6 @@ Number of people killed.
 #### Defined in
 
 [_internal/interfaces/requirements.d.ts:40](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/requirements.d.ts#L40)
-
-___
-
-### level
-
-• `Optional` **level**: `number`
-
-Hacking level needed.
-
-#### Defined in
-
-[_internal/interfaces/requirements.d.ts:22](https://github.com/vladzaharia/bitburner/blob/main/src/_internal/interfaces/requirements.d.ts#L22)
 
 ___
 
